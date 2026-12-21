@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-21T06:52:30.292Z",
+  "updatedAt": "2026-12-21T06:52:46.026Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -104,6 +104,26 @@
           "path": "mycode/2747-count-zero-request-servers/2747-count-zero-request-servers.cpp",
           "sha": "2d4c0640310b23418e46b5570f4c014a1959dd4b",
           "lastSyncedAt": "2026-12-21T06:47:49.976Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2913",
+      "title": "Subarrays Distinct Element Sum of Squares I",
+      "slug": "subarrays-distinct-element-sum-of-squares-i",
+      "problemName": "2913-subarrays-distinct-element-sum-of-squares-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/",
+      "folderPath": "mycode/2913-subarrays-distinct-element-sum-of-squares-i/",
+      "readmePath": "mycode/2913-subarrays-distinct-element-sum-of-squares-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2913-subarrays-distinct-element-sum-of-squares-i.cpp",
+          "path": "mycode/2913-subarrays-distinct-element-sum-of-squares-i/2913-subarrays-distinct-element-sum-of-squares-i.cpp",
+          "sha": "e4a42bb5696724a7257dbef82dd35b6fd3d68f12",
+          "lastSyncedAt": "2026-12-21T06:52:46.026Z"
         }
       ]
     },
