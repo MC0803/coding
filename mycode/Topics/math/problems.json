@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-21T07:02:04.573Z",
+  "updatedAt": "2026-12-21T07:04:55.256Z",
   "problems": [
     {
       "frontendId": "29",
@@ -24,6 +24,26 @@
           "path": "mycode/0029-divide-two-integers/0029-divide-two-integers.cpp",
           "sha": "92ad1612f8bcd842cfb68d485e411f689b8e0502",
           "lastSyncedAt": "2026-12-21T07:00:25.714Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "48",
+      "title": "Rotate Image",
+      "slug": "rotate-image",
+      "problemName": "0048-rotate-image",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-image/",
+      "folderPath": "mycode/0048-rotate-image/",
+      "readmePath": "mycode/0048-rotate-image/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0048-rotate-image.cpp",
+          "path": "mycode/0048-rotate-image/0048-rotate-image.cpp",
+          "sha": "234915014abb03256381d72c7798d06eb5eb3a9a",
+          "lastSyncedAt": "2026-12-21T07:04:55.256Z"
         }
       ]
     },
