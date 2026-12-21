@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T06:49:53.378Z",
+  "updatedAt": "2026-12-21T06:50:11.178Z",
   "problems": [
     {
       "frontendId": "453",
@@ -564,6 +564,26 @@
           "path": "mycode/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.cpp",
           "sha": "9f41656237b783fca930ce8bd99e1cf059b9e988",
           "lastSyncedAt": "2026-12-21T06:48:17.210Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3619",
+      "title": "Count Islands With Total Value Divisible by K",
+      "slug": "count-islands-with-total-value-divisible-by-k",
+      "problemName": "3619-count-islands-with-total-value-divisible-by-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/",
+      "folderPath": "mycode/3619-count-islands-with-total-value-divisible-by-k/",
+      "readmePath": "mycode/3619-count-islands-with-total-value-divisible-by-k/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3619-count-islands-with-total-value-divisible-by-k.cpp",
+          "path": "mycode/3619-count-islands-with-total-value-divisible-by-k/3619-count-islands-with-total-value-divisible-by-k.cpp",
+          "sha": "e72cf4133368a145bfd18be092279d4a91778677",
+          "lastSyncedAt": "2026-12-21T06:50:11.178Z"
         }
       ]
     },
