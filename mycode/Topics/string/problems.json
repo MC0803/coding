@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T07:11:47.043Z",
+  "updatedAt": "2026-12-21T07:13:12.272Z",
   "problems": [
     {
       "frontendId": "20",
@@ -44,6 +44,26 @@
           "path": "mycode/0022-generate-parentheses/0022-generate-parentheses.cpp",
           "sha": "ddd63986ded1008ab0e6560c083249b774363809",
           "lastSyncedAt": "2026-12-21T06:54:11.051Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "28",
+      "title": "Find the Index of the First Occurrence in a String",
+      "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+      "problemName": "0028-find-the-index-of-the-first-occurrence-in-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/",
+      "folderPath": "mycode/0028-find-the-index-of-the-first-occurrence-in-a-string/",
+      "readmePath": "mycode/0028-find-the-index-of-the-first-occurrence-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0028-find-the-index-of-the-first-occurrence-in-a-string.cpp",
+          "path": "mycode/0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.cpp",
+          "sha": "c2bd015ca661bdb19e0de1fea0c0e4fc4e722669",
+          "lastSyncedAt": "2026-12-21T07:13:12.272Z"
         }
       ]
     },
