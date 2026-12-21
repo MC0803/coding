@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-21T06:41:36.276Z",
+  "updatedAt": "2026-12-21T06:44:37.991Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -84,6 +84,26 @@
           "path": "mycode/2097-valid-arrangement-of-pairs/2097-valid-arrangement-of-pairs.cpp",
           "sha": "36339773264c246239b5c118da069c3d56006860",
           "lastSyncedAt": "2026-12-21T06:40:31.744Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3331",
+      "title": "Find Subtree Sizes After Changes",
+      "slug": "find-subtree-sizes-after-changes",
+      "problemName": "3331-find-subtree-sizes-after-changes",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-subtree-sizes-after-changes/",
+      "folderPath": "mycode/3331-find-subtree-sizes-after-changes/",
+      "readmePath": "mycode/3331-find-subtree-sizes-after-changes/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3331-find-subtree-sizes-after-changes.cpp",
+          "path": "mycode/3331-find-subtree-sizes-after-changes/3331-find-subtree-sizes-after-changes.cpp",
+          "sha": "bad08b89fd1b1fadd1aec8d195c064b29a02d4da",
+          "lastSyncedAt": "2026-12-21T06:44:37.991Z"
         }
       ]
     }
