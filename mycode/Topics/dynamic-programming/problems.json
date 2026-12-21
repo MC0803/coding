@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-21T06:35:49.196Z",
+  "updatedAt": "2026-12-21T06:36:15.022Z",
   "problems": [
     {
       "frontendId": "2060",
@@ -44,6 +44,26 @@
           "path": "mycode/3500-minimum-cost-to-divide-array-into-subarrays/3500-minimum-cost-to-divide-array-into-subarrays.cpp",
           "sha": "ed07f8164db4b5d410a49082af3cb5d311eb5f34",
           "lastSyncedAt": "2026-12-21T06:35:49.196Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3738",
+      "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+      "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "problemName": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
+      "folderPath": "mycode/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
+      "readmePath": "mycode/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.cpp",
+          "path": "mycode/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.cpp",
+          "sha": "d96d1a86f10320c06f790e523280d6935bb8e04e",
+          "lastSyncedAt": "2026-12-21T06:36:15.022Z"
         }
       ]
     }
