@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-21T06:48:17.210Z",
+  "updatedAt": "2026-12-21T06:48:59.831Z",
   "problems": [
     {
       "frontendId": "1524",
@@ -164,6 +164,26 @@
           "path": "mycode/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.cpp",
           "sha": "9f41656237b783fca930ce8bd99e1cf059b9e988",
           "lastSyncedAt": "2026-12-21T06:48:17.210Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3665",
+      "title": "Twisted Mirror Path Count",
+      "slug": "twisted-mirror-path-count",
+      "problemName": "3665-twisted-mirror-path-count",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/twisted-mirror-path-count/",
+      "folderPath": "mycode/3665-twisted-mirror-path-count/",
+      "readmePath": "mycode/3665-twisted-mirror-path-count/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3665-twisted-mirror-path-count.cpp",
+          "path": "mycode/3665-twisted-mirror-path-count/3665-twisted-mirror-path-count.cpp",
+          "sha": "ab3495973d976654dc62b778edbc2a1e12e1d154",
+          "lastSyncedAt": "2026-12-21T06:48:59.831Z"
         }
       ]
     },
