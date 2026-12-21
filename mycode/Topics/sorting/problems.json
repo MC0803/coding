@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-21T07:04:37.883Z",
+  "updatedAt": "2026-12-21T07:08:00.066Z",
   "problems": [
     {
       "frontendId": "15",
@@ -324,6 +324,26 @@
           "path": "mycode/2410-maximum-matching-of-players-with-trainers/2410-maximum-matching-of-players-with-trainers.cpp",
           "sha": "3dca772911c5c828b7751f635aefbc549ae18978",
           "lastSyncedAt": "2026-12-21T07:01:25.094Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2418",
+      "title": "Sort the People",
+      "slug": "sort-the-people",
+      "problemName": "2418-sort-the-people",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-the-people/",
+      "folderPath": "mycode/2418-sort-the-people/",
+      "readmePath": "mycode/2418-sort-the-people/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2418-sort-the-people.cpp",
+          "path": "mycode/2418-sort-the-people/2418-sort-the-people.cpp",
+          "sha": "71450adde711c84643b96aa3af906cc8fafb46d1",
+          "lastSyncedAt": "2026-12-21T07:08:00.066Z"
         }
       ]
     },
