@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-21T06:49:26.336Z",
+  "updatedAt": "2026-12-21T06:49:53.378Z",
   "problems": [
     {
       "frontendId": "3841",
@@ -24,6 +24,26 @@
           "path": "mycode/3841-palindromic-path-queries-in-a-tree/3841-palindromic-path-queries-in-a-tree.cpp",
           "sha": "cd1362191de298804837f9922d3263cb27285ba5",
           "lastSyncedAt": "2026-12-21T06:49:26.336Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3882",
+      "title": "Minimum XOR Path in a Grid",
+      "slug": "minimum-xor-path-in-a-grid",
+      "problemName": "3882-minimum-xor-path-in-a-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-xor-path-in-a-grid/",
+      "folderPath": "mycode/3882-minimum-xor-path-in-a-grid/",
+      "readmePath": "mycode/3882-minimum-xor-path-in-a-grid/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3882-minimum-xor-path-in-a-grid.cpp",
+          "path": "mycode/3882-minimum-xor-path-in-a-grid/3882-minimum-xor-path-in-a-grid.cpp",
+          "sha": "8ccf82fada813a5172f53e3b5f279c997463e23c",
+          "lastSyncedAt": "2026-12-21T06:49:53.378Z"
         }
       ]
     }
