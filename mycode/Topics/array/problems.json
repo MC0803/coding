@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T07:10:18.191Z",
+  "updatedAt": "2026-12-21T07:10:28.725Z",
   "problems": [
     {
       "frontendId": "11",
@@ -1044,6 +1044,26 @@
           "path": "mycode/2161-partition-array-according-to-given-pivot/2161-partition-array-according-to-given-pivot.cpp",
           "sha": "51f76fb1b100ab6c30d2ffc4979103d1ed2f1bbc",
           "lastSyncedAt": "2026-12-21T07:08:21.616Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2200",
+      "title": "Find All K-Distant Indices in an Array",
+      "slug": "find-all-k-distant-indices-in-an-array",
+      "problemName": "2200-find-all-k-distant-indices-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-k-distant-indices-in-an-array/",
+      "folderPath": "mycode/2200-find-all-k-distant-indices-in-an-array/",
+      "readmePath": "mycode/2200-find-all-k-distant-indices-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "2200-find-all-k-distant-indices-in-an-array.py",
+          "path": "mycode/2200-find-all-k-distant-indices-in-an-array/2200-find-all-k-distant-indices-in-an-array.py",
+          "sha": "bdcf33c61187e42f84fb864042f25c16a4358920",
+          "lastSyncedAt": "2026-12-21T07:10:28.725Z"
         }
       ]
     },
