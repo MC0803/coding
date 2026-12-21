@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T06:53:38.771Z",
+  "updatedAt": "2026-12-21T06:55:20.429Z",
   "problems": [
     {
       "frontendId": "453",
@@ -64,6 +64,26 @@
           "path": "mycode/1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.cpp",
           "sha": "a8734048d80eaf6df4287265f6dc72d57cd55ccc",
           "lastSyncedAt": "2026-12-21T06:41:36.276Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1250",
+      "title": "Check If It Is a Good Array",
+      "slug": "check-if-it-is-a-good-array",
+      "problemName": "1250-check-if-it-is-a-good-array",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-it-is-a-good-array/",
+      "folderPath": "mycode/1250-check-if-it-is-a-good-array/",
+      "readmePath": "mycode/1250-check-if-it-is-a-good-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1250-check-if-it-is-a-good-array.cpp",
+          "path": "mycode/1250-check-if-it-is-a-good-array/1250-check-if-it-is-a-good-array.cpp",
+          "sha": "d46d410a2699a653465658e68a50cca3d88b7c1b",
+          "lastSyncedAt": "2026-12-21T06:55:20.429Z"
         }
       ]
     },
