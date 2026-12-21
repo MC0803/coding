@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-21T06:35:13.738Z",
+  "updatedAt": "2026-12-21T06:35:49.196Z",
   "problems": [
     {
       "frontendId": "2060",
@@ -24,6 +24,26 @@
           "path": "mycode/2060-check-if-an-original-string-exists-given-two-encoded-strings/2060-check-if-an-original-string-exists-given-two-encoded-strings.cpp",
           "sha": "9be44ae3721aeeb9bc85d4c625cf04a060c08d61",
           "lastSyncedAt": "2026-12-21T06:35:13.738Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3500",
+      "title": "Minimum Cost to Divide Array Into Subarrays",
+      "slug": "minimum-cost-to-divide-array-into-subarrays",
+      "problemName": "3500-minimum-cost-to-divide-array-into-subarrays",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/",
+      "folderPath": "mycode/3500-minimum-cost-to-divide-array-into-subarrays/",
+      "readmePath": "mycode/3500-minimum-cost-to-divide-array-into-subarrays/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3500-minimum-cost-to-divide-array-into-subarrays.cpp",
+          "path": "mycode/3500-minimum-cost-to-divide-array-into-subarrays/3500-minimum-cost-to-divide-array-into-subarrays.cpp",
+          "sha": "ed07f8164db4b5d410a49082af3cb5d311eb5f34",
+          "lastSyncedAt": "2026-12-21T06:35:49.196Z"
         }
       ]
     }
