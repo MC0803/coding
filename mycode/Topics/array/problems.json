@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "array",
+    "name": "Array",
+    "tagId": "5"
+  },
+  "updatedAt": "2026-12-21T06:35:18.400Z",
+  "problems": [
+    {
+      "frontendId": "2104",
+      "title": "Sum of Subarray Ranges",
+      "slug": "sum-of-subarray-ranges",
+      "problemName": "2104-sum-of-subarray-ranges",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+      "folderPath": "mycode/2104-sum-of-subarray-ranges/",
+      "readmePath": "mycode/2104-sum-of-subarray-ranges/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2104-sum-of-subarray-ranges.cpp",
+          "path": "mycode/2104-sum-of-subarray-ranges/2104-sum-of-subarray-ranges.cpp",
+          "sha": "cfc34bf531a1d8351cd92ac273e486f6e3ad148a",
+          "lastSyncedAt": "2026-12-21T06:35:18.400Z"
+        }
+      ]
+    }
+  ]
+}
