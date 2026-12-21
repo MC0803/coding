@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T06:36:24.074Z",
+  "updatedAt": "2026-12-21T06:36:41.911Z",
   "problems": [
     {
       "frontendId": "1961",
@@ -44,6 +44,26 @@
           "path": "mycode/1992-find-all-groups-of-farmland/1992-find-all-groups-of-farmland.cpp",
           "sha": "5898a8191e273f269a1b1f752dc3c057fa4094f6",
           "lastSyncedAt": "2026-12-21T06:36:24.074Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2088",
+      "title": "Count Fertile Pyramids in a Land",
+      "slug": "count-fertile-pyramids-in-a-land",
+      "problemName": "2088-count-fertile-pyramids-in-a-land",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/",
+      "folderPath": "mycode/2088-count-fertile-pyramids-in-a-land/",
+      "readmePath": "mycode/2088-count-fertile-pyramids-in-a-land/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2088-count-fertile-pyramids-in-a-land.cpp",
+          "path": "mycode/2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.cpp",
+          "sha": "1af8f69b715cfb216a8b2b8307e36d6af684b1a8",
+          "lastSyncedAt": "2026-12-21T06:36:41.911Z"
         }
       ]
     },
