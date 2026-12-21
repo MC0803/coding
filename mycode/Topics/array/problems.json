@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T07:03:07.093Z",
+  "updatedAt": "2026-12-21T07:03:49.549Z",
   "problems": [
     {
       "frontendId": "11",
@@ -484,6 +484,26 @@
           "path": "mycode/1606-find-servers-that-handled-most-number-of-requests/1606-find-servers-that-handled-most-number-of-requests.cpp",
           "sha": "85b97e20543fd0ed2989bea369558614e3e73504",
           "lastSyncedAt": "2026-12-21T06:47:04.716Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1751",
+      "title": "Maximum Number of Events That Can Be Attended II",
+      "slug": "maximum-number-of-events-that-can-be-attended-ii",
+      "problemName": "1751-maximum-number-of-events-that-can-be-attended-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended-ii/",
+      "folderPath": "mycode/1751-maximum-number-of-events-that-can-be-attended-ii/",
+      "readmePath": "mycode/1751-maximum-number-of-events-that-can-be-attended-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1751-maximum-number-of-events-that-can-be-attended-ii.cpp",
+          "path": "mycode/1751-maximum-number-of-events-that-can-be-attended-ii/1751-maximum-number-of-events-that-can-be-attended-ii.cpp",
+          "sha": "039897d6b8ca48dd5e6f926eebfe22cb74c97c17",
+          "lastSyncedAt": "2026-12-21T07:03:49.549Z"
         }
       ]
     },
