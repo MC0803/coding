@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T06:49:26.336Z",
+  "updatedAt": "2026-12-21T06:49:53.378Z",
   "problems": [
     {
       "frontendId": "453",
@@ -704,6 +704,26 @@
           "path": "mycode/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/3872-longest-arithmetic-sequence-after-changing-at-most-one-element.cpp",
           "sha": "cf0d04b6c9819445d8e1846182f047f1c6d1fa8e",
           "lastSyncedAt": "2026-12-21T06:38:51.988Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3882",
+      "title": "Minimum XOR Path in a Grid",
+      "slug": "minimum-xor-path-in-a-grid",
+      "problemName": "3882-minimum-xor-path-in-a-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-xor-path-in-a-grid/",
+      "folderPath": "mycode/3882-minimum-xor-path-in-a-grid/",
+      "readmePath": "mycode/3882-minimum-xor-path-in-a-grid/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3882-minimum-xor-path-in-a-grid.cpp",
+          "path": "mycode/3882-minimum-xor-path-in-a-grid/3882-minimum-xor-path-in-a-grid.cpp",
+          "sha": "8ccf82fada813a5172f53e3b5f279c997463e23c",
+          "lastSyncedAt": "2026-12-21T06:49:53.378Z"
         }
       ]
     },
