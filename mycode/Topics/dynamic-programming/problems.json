@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-21T07:07:46.532Z",
+  "updatedAt": "2026-12-21T07:08:33.399Z",
   "problems": [
     {
       "frontendId": "22",
@@ -64,6 +64,26 @@
           "path": "mycode/0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.cpp",
           "sha": "e9d8109b11c4e9750a0e22f1aad8f4bbfbb0c6a4",
           "lastSyncedAt": "2026-12-21T06:56:10.991Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "152",
+      "title": "Maximum Product Subarray",
+      "slug": "maximum-product-subarray",
+      "problemName": "0152-maximum-product-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-subarray/",
+      "folderPath": "mycode/0152-maximum-product-subarray/",
+      "readmePath": "mycode/0152-maximum-product-subarray/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0152-maximum-product-subarray.cpp",
+          "path": "mycode/0152-maximum-product-subarray/0152-maximum-product-subarray.cpp",
+          "sha": "fcb89ab87c9750955ffd0a1015596305bb4092f6",
+          "lastSyncedAt": "2026-12-21T07:08:33.399Z"
         }
       ]
     },
