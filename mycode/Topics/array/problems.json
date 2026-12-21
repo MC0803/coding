@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T06:50:48.253Z",
+  "updatedAt": "2026-12-21T06:50:56.643Z",
   "problems": [
     {
       "frontendId": "453",
@@ -204,6 +204,26 @@
           "path": "mycode/1606-find-servers-that-handled-most-number-of-requests/1606-find-servers-that-handled-most-number-of-requests.cpp",
           "sha": "85b97e20543fd0ed2989bea369558614e3e73504",
           "lastSyncedAt": "2026-12-21T06:47:04.716Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1752",
+      "title": "Check if Array Is Sorted and Rotated",
+      "slug": "check-if-array-is-sorted-and-rotated",
+      "problemName": "1752-check-if-array-is-sorted-and-rotated",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/",
+      "folderPath": "mycode/1752-check-if-array-is-sorted-and-rotated/",
+      "readmePath": "mycode/1752-check-if-array-is-sorted-and-rotated/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1752-check-if-array-is-sorted-and-rotated.cpp",
+          "path": "mycode/1752-check-if-array-is-sorted-and-rotated/1752-check-if-array-is-sorted-and-rotated.cpp",
+          "sha": "283809ea3f24296232f89b23e3f076387a3a0549",
+          "lastSyncedAt": "2026-12-21T06:50:56.643Z"
         }
       ]
     },
