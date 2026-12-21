@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T07:06:39.769Z",
+  "updatedAt": "2026-12-21T07:06:51.517Z",
   "problems": [
     {
       "frontendId": "11",
@@ -604,6 +604,26 @@
           "path": "mycode/1569-number-of-ways-to-reorder-array-to-get-same-bst/1569-number-of-ways-to-reorder-array-to-get-same-bst.cpp",
           "sha": "cdda33a5ea036942bd603930c782a998fc1be274",
           "lastSyncedAt": "2026-12-21T06:51:40.986Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1572",
+      "title": "Matrix Diagonal Sum",
+      "slug": "matrix-diagonal-sum",
+      "problemName": "1572-matrix-diagonal-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/matrix-diagonal-sum/",
+      "folderPath": "mycode/1572-matrix-diagonal-sum/",
+      "readmePath": "mycode/1572-matrix-diagonal-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1572-matrix-diagonal-sum.cpp",
+          "path": "mycode/1572-matrix-diagonal-sum/1572-matrix-diagonal-sum.cpp",
+          "sha": "46b6b66f50b105ba3aa3336ba7e8df8b5795f8c9",
+          "lastSyncedAt": "2026-12-21T07:06:51.517Z"
         }
       ]
     },
