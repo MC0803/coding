@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-21T07:09:15.140Z",
+  "updatedAt": "2026-12-21T07:10:18.191Z",
   "problems": [
     {
       "frontendId": "33",
@@ -184,6 +184,26 @@
           "path": "mycode/1751-maximum-number-of-events-that-can-be-attended-ii/1751-maximum-number-of-events-that-can-be-attended-ii.cpp",
           "sha": "039897d6b8ca48dd5e6f926eebfe22cb74c97c17",
           "lastSyncedAt": "2026-12-21T07:03:49.549Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2040",
+      "title": "Kth Smallest Product of Two Sorted Arrays",
+      "slug": "kth-smallest-product-of-two-sorted-arrays",
+      "problemName": "2040-kth-smallest-product-of-two-sorted-arrays",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-smallest-product-of-two-sorted-arrays/",
+      "folderPath": "mycode/2040-kth-smallest-product-of-two-sorted-arrays/",
+      "readmePath": "mycode/2040-kth-smallest-product-of-two-sorted-arrays/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2040-kth-smallest-product-of-two-sorted-arrays.cpp",
+          "path": "mycode/2040-kth-smallest-product-of-two-sorted-arrays/2040-kth-smallest-product-of-two-sorted-arrays.cpp",
+          "sha": "4a7eaf9bef1b65c40713f1111afeaecda344ada6",
+          "lastSyncedAt": "2026-12-21T07:10:18.191Z"
         }
       ]
     },
