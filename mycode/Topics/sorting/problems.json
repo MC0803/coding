@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-21T07:01:25.094Z",
+  "updatedAt": "2026-12-21T07:01:42.077Z",
   "problems": [
     {
       "frontendId": "15",
@@ -204,6 +204,26 @@
           "path": "mycode/2333-minimum-sum-of-squared-difference/2333-minimum-sum-of-squared-difference.cpp",
           "sha": "b0917fe545a911e7b5d29efe79fd572eb4303866",
           "lastSyncedAt": "2026-12-21T06:53:38.771Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2402",
+      "title": "Meeting Rooms III",
+      "slug": "meeting-rooms-iii",
+      "problemName": "2402-meeting-rooms-iii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/meeting-rooms-iii/",
+      "folderPath": "mycode/2402-meeting-rooms-iii/",
+      "readmePath": "mycode/2402-meeting-rooms-iii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2402-meeting-rooms-iii.cpp",
+          "path": "mycode/2402-meeting-rooms-iii/2402-meeting-rooms-iii.cpp",
+          "sha": "c389bbfa16902a7fe2bb131eed06d089630e3589",
+          "lastSyncedAt": "2026-12-21T07:01:42.077Z"
         }
       ]
     },
