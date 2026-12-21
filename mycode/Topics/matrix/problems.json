@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-21T06:47:19.879Z",
+  "updatedAt": "2026-12-21T06:48:59.831Z",
   "problems": [
     {
       "frontendId": "1267",
@@ -64,6 +64,26 @@
           "path": "mycode/2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.cpp",
           "sha": "1af8f69b715cfb216a8b2b8307e36d6af684b1a8",
           "lastSyncedAt": "2026-12-21T06:39:13.718Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3665",
+      "title": "Twisted Mirror Path Count",
+      "slug": "twisted-mirror-path-count",
+      "problemName": "3665-twisted-mirror-path-count",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/twisted-mirror-path-count/",
+      "folderPath": "mycode/3665-twisted-mirror-path-count/",
+      "readmePath": "mycode/3665-twisted-mirror-path-count/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3665-twisted-mirror-path-count.cpp",
+          "path": "mycode/3665-twisted-mirror-path-count/3665-twisted-mirror-path-count.cpp",
+          "sha": "ab3495973d976654dc62b778edbc2a1e12e1d154",
+          "lastSyncedAt": "2026-12-21T06:48:59.831Z"
         }
       ]
     }
