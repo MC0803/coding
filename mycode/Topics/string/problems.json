@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T06:45:24.886Z",
+  "updatedAt": "2026-12-21T06:45:36.866Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -124,6 +124,26 @@
           "path": "mycode/2124-check-if-all-as-appears-before-all-bs/2124-check-if-all-as-appears-before-all-bs.cpp",
           "sha": "7d0c4ac80e64adc561d64722b33598a3aae6f3c4",
           "lastSyncedAt": "2026-12-21T06:44:30.678Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2243",
+      "title": "Calculate Digit Sum of a String",
+      "slug": "calculate-digit-sum-of-a-string",
+      "problemName": "2243-calculate-digit-sum-of-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/calculate-digit-sum-of-a-string/",
+      "folderPath": "mycode/2243-calculate-digit-sum-of-a-string/",
+      "readmePath": "mycode/2243-calculate-digit-sum-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2243-calculate-digit-sum-of-a-string.cpp",
+          "path": "mycode/2243-calculate-digit-sum-of-a-string/2243-calculate-digit-sum-of-a-string.cpp",
+          "sha": "95ad0391f54dfb01984560aeb94087d02e5cfa36",
+          "lastSyncedAt": "2026-12-21T06:45:36.866Z"
         }
       ]
     },
