@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T06:56:10.991Z",
+  "updatedAt": "2026-12-21T06:57:10.098Z",
   "problems": [
+    {
+      "frontendId": "73",
+      "title": "Set Matrix Zeroes",
+      "slug": "set-matrix-zeroes",
+      "problemName": "0073-set-matrix-zeroes",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/set-matrix-zeroes/",
+      "folderPath": "mycode/0073-set-matrix-zeroes/",
+      "readmePath": "mycode/0073-set-matrix-zeroes/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0073-set-matrix-zeroes.cpp",
+          "path": "mycode/0073-set-matrix-zeroes/0073-set-matrix-zeroes.cpp",
+          "sha": "407e38b8ae531a89c1073509b99605b65b64072a",
+          "lastSyncedAt": "2026-12-21T06:57:10.098Z"
+        }
+      ]
+    },
     {
       "frontendId": "121",
       "title": "Best Time to Buy and Sell Stock",
