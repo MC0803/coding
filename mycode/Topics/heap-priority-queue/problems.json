@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "heap-priority-queue",
+    "name": "Heap (Priority Queue)",
+    "tagId": "61050"
+  },
+  "updatedAt": "2026-12-21T06:42:59.203Z",
+  "problems": [
+    {
+      "frontendId": "3947",
+      "title": "Maximum Number of Items From Sale II",
+      "slug": "maximum-number-of-items-from-sale-ii",
+      "problemName": "3947-maximum-number-of-items-from-sale-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/",
+      "folderPath": "mycode/3947-maximum-number-of-items-from-sale-ii/",
+      "readmePath": "mycode/3947-maximum-number-of-items-from-sale-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3947-maximum-number-of-items-from-sale-ii.cpp",
+          "path": "mycode/3947-maximum-number-of-items-from-sale-ii/3947-maximum-number-of-items-from-sale-ii.cpp",
+          "sha": "5b63124a65efa79d222d43fd73e538dfb1870fbe",
+          "lastSyncedAt": "2026-12-21T06:42:59.203Z"
+        }
+      ]
+    }
+  ]
+}
