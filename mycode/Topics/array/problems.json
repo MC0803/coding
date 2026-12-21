@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T06:46:38.887Z",
+  "updatedAt": "2026-12-21T06:46:54.783Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -404,6 +404,26 @@
           "path": "mycode/3500-minimum-cost-to-divide-array-into-subarrays/3500-minimum-cost-to-divide-array-into-subarrays.cpp",
           "sha": "ed07f8164db4b5d410a49082af3cb5d311eb5f34",
           "lastSyncedAt": "2026-12-21T06:38:41.275Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3693",
+      "title": "Climbing Stairs II",
+      "slug": "climbing-stairs-ii",
+      "problemName": "3693-climbing-stairs-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/climbing-stairs-ii/",
+      "folderPath": "mycode/3693-climbing-stairs-ii/",
+      "readmePath": "mycode/3693-climbing-stairs-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3693-climbing-stairs-ii.cpp",
+          "path": "mycode/3693-climbing-stairs-ii/3693-climbing-stairs-ii.cpp",
+          "sha": "7ecf56fd463f3c4de0ed022be659dd566fb4e199",
+          "lastSyncedAt": "2026-12-21T06:46:54.783Z"
         }
       ]
     },
