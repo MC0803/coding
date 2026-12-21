@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-21T06:57:00.683Z",
+  "updatedAt": "2026-12-21T06:59:30.664Z",
   "problems": [
     {
       "frontendId": "50",
@@ -204,6 +204,26 @@
           "path": "mycode/2409-count-days-spent-together/2409-count-days-spent-together.cpp",
           "sha": "db4b86afc0b2834ca04a9508bd4ec78efd404f74",
           "lastSyncedAt": "2026-12-21T06:50:39.562Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2965",
+      "title": "Find Missing and Repeated Values",
+      "slug": "find-missing-and-repeated-values",
+      "problemName": "2965-find-missing-and-repeated-values",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-missing-and-repeated-values/",
+      "folderPath": "mycode/2965-find-missing-and-repeated-values/",
+      "readmePath": "mycode/2965-find-missing-and-repeated-values/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2965-find-missing-and-repeated-values.cpp",
+          "path": "mycode/2965-find-missing-and-repeated-values/2965-find-missing-and-repeated-values.cpp",
+          "sha": "81b0546079a08bf48e864b30091c14b22e00e05d",
+          "lastSyncedAt": "2026-12-21T06:59:30.664Z"
         }
       ]
     },
