@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-21T07:06:00.460Z",
+  "updatedAt": "2026-12-21T07:08:00.066Z",
   "problems": [
     {
       "frontendId": "73",
@@ -244,6 +244,26 @@
           "path": "mycode/2402-meeting-rooms-iii/2402-meeting-rooms-iii.cpp",
           "sha": "c389bbfa16902a7fe2bb131eed06d089630e3589",
           "lastSyncedAt": "2026-12-21T07:01:42.077Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2418",
+      "title": "Sort the People",
+      "slug": "sort-the-people",
+      "problemName": "2418-sort-the-people",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-the-people/",
+      "folderPath": "mycode/2418-sort-the-people/",
+      "readmePath": "mycode/2418-sort-the-people/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2418-sort-the-people.cpp",
+          "path": "mycode/2418-sort-the-people/2418-sort-the-people.cpp",
+          "sha": "71450adde711c84643b96aa3af906cc8fafb46d1",
+          "lastSyncedAt": "2026-12-21T07:08:00.066Z"
         }
       ]
     },
