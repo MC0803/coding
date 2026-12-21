@@ -5,8 +5,28 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-21T06:55:51.319Z",
+  "updatedAt": "2026-12-21T06:56:34.845Z",
   "problems": [
+    {
+      "frontendId": "206",
+      "title": "Reverse Linked List",
+      "slug": "reverse-linked-list",
+      "problemName": "0206-reverse-linked-list",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-linked-list/",
+      "folderPath": "mycode/0206-reverse-linked-list/",
+      "readmePath": "mycode/0206-reverse-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0206-reverse-linked-list.cpp",
+          "path": "mycode/0206-reverse-linked-list/0206-reverse-linked-list.cpp",
+          "sha": "4ed8e930b091063d0ecf0eed677b87048b6bdaeb",
+          "lastSyncedAt": "2026-12-21T06:56:34.845Z"
+        }
+      ]
+    },
     {
       "frontendId": "234",
       "title": "Palindrome Linked List",
