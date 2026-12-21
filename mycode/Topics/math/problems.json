@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-21T06:51:16.190Z",
+  "updatedAt": "2026-12-21T06:51:40.986Z",
   "problems": [
     {
       "frontendId": "453",
@@ -104,6 +104,26 @@
           "path": "mycode/1524-number-of-sub-arrays-with-odd-sum/1524-number-of-sub-arrays-with-odd-sum.cpp",
           "sha": "4a78436eb417941c4aaee36f42b18ccccdc61fd5",
           "lastSyncedAt": "2026-12-21T06:45:47.294Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1569",
+      "title": "Number of Ways to Reorder Array to Get Same BST",
+      "slug": "number-of-ways-to-reorder-array-to-get-same-bst",
+      "problemName": "1569-number-of-ways-to-reorder-array-to-get-same-bst",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-ways-to-reorder-array-to-get-same-bst/",
+      "folderPath": "mycode/1569-number-of-ways-to-reorder-array-to-get-same-bst/",
+      "readmePath": "mycode/1569-number-of-ways-to-reorder-array-to-get-same-bst/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1569-number-of-ways-to-reorder-array-to-get-same-bst.cpp",
+          "path": "mycode/1569-number-of-ways-to-reorder-array-to-get-same-bst/1569-number-of-ways-to-reorder-array-to-get-same-bst.cpp",
+          "sha": "cdda33a5ea036942bd603930c782a998fc1be274",
+          "lastSyncedAt": "2026-12-21T06:51:40.986Z"
         }
       ]
     },
