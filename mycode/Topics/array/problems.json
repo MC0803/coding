@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T07:06:12.500Z",
+  "updatedAt": "2026-12-21T07:06:24.582Z",
   "problems": [
     {
       "frontendId": "11",
@@ -264,6 +264,26 @@
           "path": "mycode/0169-majority-element/0169-majority-element.cpp",
           "sha": "c9f2dc36d95ff91bcf96b5e3b6ad7aa189689e9a",
           "lastSyncedAt": "2026-12-21T06:59:47.877Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "240",
+      "title": "Search a 2D Matrix II",
+      "slug": "search-a-2d-matrix-ii",
+      "problemName": "0240-search-a-2d-matrix-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/search-a-2d-matrix-ii/",
+      "folderPath": "mycode/0240-search-a-2d-matrix-ii/",
+      "readmePath": "mycode/0240-search-a-2d-matrix-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0240-search-a-2d-matrix-ii.cpp",
+          "path": "mycode/0240-search-a-2d-matrix-ii/0240-search-a-2d-matrix-ii.cpp",
+          "sha": "7d335df8dc44ec61e03a20a3e012597660e2d3af",
+          "lastSyncedAt": "2026-12-21T07:06:24.582Z"
         }
       ]
     },
