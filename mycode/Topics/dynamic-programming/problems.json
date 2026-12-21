@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "dynamic-programming",
+    "name": "Dynamic Programming",
+    "tagId": "13"
+  },
+  "updatedAt": "2026-12-21T06:35:04.780Z",
+  "problems": [
+    {
+      "frontendId": "2060",
+      "title": "Check if an Original String Exists Given Two Encoded Strings",
+      "slug": "check-if-an-original-string-exists-given-two-encoded-strings",
+      "problemName": "2060-check-if-an-original-string-exists-given-two-encoded-strings",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/",
+      "folderPath": "mycode/2060-check-if-an-original-string-exists-given-two-encoded-strings/",
+      "readmePath": "mycode/2060-check-if-an-original-string-exists-given-two-encoded-strings/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2060-check-if-an-original-string-exists-given-two-encoded-strings.cpp",
+          "path": "mycode/2060-check-if-an-original-string-exists-given-two-encoded-strings/2060-check-if-an-original-string-exists-given-two-encoded-strings.cpp",
+          "sha": "9be44ae3721aeeb9bc85d4c625cf04a060c08d61",
+          "lastSyncedAt": "2026-12-21T06:35:04.780Z"
+        }
+      ]
+    }
+  ]
+}
