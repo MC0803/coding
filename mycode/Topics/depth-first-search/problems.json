@@ -5,8 +5,28 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-21T06:54:26.688Z",
+  "updatedAt": "2026-12-21T06:54:51.784Z",
   "problems": [
+    {
+      "frontendId": "112",
+      "title": "Path Sum",
+      "slug": "path-sum",
+      "problemName": "0112-path-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/path-sum/",
+      "folderPath": "mycode/0112-path-sum/",
+      "readmePath": "mycode/0112-path-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0112-path-sum.cpp",
+          "path": "mycode/0112-path-sum/0112-path-sum.cpp",
+          "sha": "fc04f3dfc69b6b3690193d0735511cfabd13c319",
+          "lastSyncedAt": "2026-12-21T06:54:51.784Z"
+        }
+      ]
+    },
     {
       "frontendId": "235",
       "title": "Lowest Common Ancestor of a Binary Search Tree",
