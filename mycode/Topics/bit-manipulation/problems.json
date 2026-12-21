@@ -5,8 +5,28 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-21T06:50:48.253Z",
+  "updatedAt": "2026-12-21T06:53:17.078Z",
   "problems": [
+    {
+      "frontendId": "2897",
+      "title": "Apply Operations on Array to Maximize Sum of Squares",
+      "slug": "apply-operations-on-array-to-maximize-sum-of-squares",
+      "problemName": "2897-apply-operations-on-array-to-maximize-sum-of-squares",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/",
+      "folderPath": "mycode/2897-apply-operations-on-array-to-maximize-sum-of-squares/",
+      "readmePath": "mycode/2897-apply-operations-on-array-to-maximize-sum-of-squares/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2897-apply-operations-on-array-to-maximize-sum-of-squares.cpp",
+          "path": "mycode/2897-apply-operations-on-array-to-maximize-sum-of-squares/2897-apply-operations-on-array-to-maximize-sum-of-squares.cpp",
+          "sha": "55edbffd5f250625fc69380e2d29978714d17f20",
+          "lastSyncedAt": "2026-12-21T06:53:17.078Z"
+        }
+      ]
+    },
     {
       "frontendId": "3644",
       "title": "Maximum K to Sort a Permutation",
