@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-21T06:54:11.051Z",
+  "updatedAt": "2026-12-21T07:09:41.447Z",
   "problems": [
     {
       "frontendId": "22",
@@ -24,6 +24,26 @@
           "path": "mycode/0022-generate-parentheses/0022-generate-parentheses.cpp",
           "sha": "ddd63986ded1008ab0e6560c083249b774363809",
           "lastSyncedAt": "2026-12-21T06:54:11.051Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2014",
+      "title": "Longest Subsequence Repeated k Times",
+      "slug": "longest-subsequence-repeated-k-times",
+      "problemName": "2014-longest-subsequence-repeated-k-times",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-subsequence-repeated-k-times/",
+      "folderPath": "mycode/2014-longest-subsequence-repeated-k-times/",
+      "readmePath": "mycode/2014-longest-subsequence-repeated-k-times/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2014-longest-subsequence-repeated-k-times.cpp",
+          "path": "mycode/2014-longest-subsequence-repeated-k-times/2014-longest-subsequence-repeated-k-times.cpp",
+          "sha": "e892e60f28f0ab39100f0e4301a733e618f68b93",
+          "lastSyncedAt": "2026-12-21T07:09:41.447Z"
         }
       ]
     }
