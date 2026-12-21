@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-21T06:47:49.976Z",
+  "updatedAt": "2026-12-21T06:48:17.210Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -124,6 +124,26 @@
           "path": "mycode/3331-find-subtree-sizes-after-changes/3331-find-subtree-sizes-after-changes.cpp",
           "sha": "bad08b89fd1b1fadd1aec8d195c064b29a02d4da",
           "lastSyncedAt": "2026-12-21T06:44:37.991Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3505",
+      "title": "Minimum Operations to Make Elements Within K Subarrays Equal",
+      "slug": "minimum-operations-to-make-elements-within-k-subarrays-equal",
+      "problemName": "3505-minimum-operations-to-make-elements-within-k-subarrays-equal",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/",
+      "folderPath": "mycode/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/",
+      "readmePath": "mycode/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3505-minimum-operations-to-make-elements-within-k-subarrays-equal.cpp",
+          "path": "mycode/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.cpp",
+          "sha": "9f41656237b783fca930ce8bd99e1cf059b9e988",
+          "lastSyncedAt": "2026-12-21T06:48:17.210Z"
         }
       ]
     },
