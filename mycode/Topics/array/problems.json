@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T07:09:28.219Z",
+  "updatedAt": "2026-12-21T07:10:18.191Z",
   "problems": [
     {
       "frontendId": "11",
@@ -904,6 +904,26 @@
           "path": "mycode/2022-convert-1d-array-into-2d-array/2022-convert-1d-array-into-2d-array.cpp",
           "sha": "58b2118c426c6ec6de7301d80eb30087c7519c16",
           "lastSyncedAt": "2026-12-21T07:05:12.319Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2040",
+      "title": "Kth Smallest Product of Two Sorted Arrays",
+      "slug": "kth-smallest-product-of-two-sorted-arrays",
+      "problemName": "2040-kth-smallest-product-of-two-sorted-arrays",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-smallest-product-of-two-sorted-arrays/",
+      "folderPath": "mycode/2040-kth-smallest-product-of-two-sorted-arrays/",
+      "readmePath": "mycode/2040-kth-smallest-product-of-two-sorted-arrays/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2040-kth-smallest-product-of-two-sorted-arrays.cpp",
+          "path": "mycode/2040-kth-smallest-product-of-two-sorted-arrays/2040-kth-smallest-product-of-two-sorted-arrays.cpp",
+          "sha": "4a7eaf9bef1b65c40713f1111afeaecda344ada6",
+          "lastSyncedAt": "2026-12-21T07:10:18.191Z"
         }
       ]
     },
