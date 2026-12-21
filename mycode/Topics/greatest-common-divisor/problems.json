@@ -5,7 +5,7 @@
     "name": "Greatest Common Divisor",
     "tagId": "98781"
   },
-  "updatedAt": "2026-12-21T06:42:01.463Z",
+  "updatedAt": "2026-12-21T06:55:20.429Z",
   "problems": [
     {
       "frontendId": "1201",
@@ -24,6 +24,26 @@
           "path": "mycode/1201-ugly-number-iii/1201-ugly-number-iii.cpp",
           "sha": "be6ac9887cff409a6767e48702f32b2e81c31e1b",
           "lastSyncedAt": "2026-12-21T06:42:01.463Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1250",
+      "title": "Check If It Is a Good Array",
+      "slug": "check-if-it-is-a-good-array",
+      "problemName": "1250-check-if-it-is-a-good-array",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-it-is-a-good-array/",
+      "folderPath": "mycode/1250-check-if-it-is-a-good-array/",
+      "readmePath": "mycode/1250-check-if-it-is-a-good-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1250-check-if-it-is-a-good-array.cpp",
+          "path": "mycode/1250-check-if-it-is-a-good-array/1250-check-if-it-is-a-good-array.cpp",
+          "sha": "d46d410a2699a653465658e68a50cca3d88b7c1b",
+          "lastSyncedAt": "2026-12-21T06:55:20.429Z"
         }
       ]
     }
