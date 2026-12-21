@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-21T06:38:57.597Z",
+  "updatedAt": "2026-12-21T06:39:13.718Z",
   "problems": [
     {
       "frontendId": "2060",
@@ -43,7 +43,7 @@
           "filename": "2088-count-fertile-pyramids-in-a-land.cpp",
           "path": "mycode/2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.cpp",
           "sha": "1af8f69b715cfb216a8b2b8307e36d6af684b1a8",
-          "lastSyncedAt": "2026-12-21T06:36:41.911Z"
+          "lastSyncedAt": "2026-12-21T06:39:13.718Z"
         }
       ]
     },
