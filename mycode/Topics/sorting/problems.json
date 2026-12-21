@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-21T07:02:51.304Z",
+  "updatedAt": "2026-12-21T07:03:35.011Z",
   "problems": [
     {
       "frontendId": "15",
@@ -184,6 +184,26 @@
           "path": "mycode/1385-find-the-distance-value-between-two-arrays/1385-find-the-distance-value-between-two-arrays.cpp",
           "sha": "4be9e211f75e746a67e1a2dc0edd993abd036adb",
           "lastSyncedAt": "2026-12-21T06:48:04.082Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1657",
+      "title": "Determine if Two Strings Are Close",
+      "slug": "determine-if-two-strings-are-close",
+      "problemName": "1657-determine-if-two-strings-are-close",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/determine-if-two-strings-are-close/",
+      "folderPath": "mycode/1657-determine-if-two-strings-are-close/",
+      "readmePath": "mycode/1657-determine-if-two-strings-are-close/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1657-determine-if-two-strings-are-close.cpp",
+          "path": "mycode/1657-determine-if-two-strings-are-close/1657-determine-if-two-strings-are-close.cpp",
+          "sha": "68e4279f4faa9280cb79118fbb2550834ff60ddf",
+          "lastSyncedAt": "2026-12-21T07:03:35.011Z"
         }
       ]
     },
