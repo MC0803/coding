@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T06:49:26.336Z",
+  "updatedAt": "2026-12-21T06:50:39.562Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -164,6 +164,26 @@
           "path": "mycode/2301-match-substring-after-replacement/2301-match-substring-after-replacement.cpp",
           "sha": "259357d153e62f39bacdf1564b1263c1386f06ca",
           "lastSyncedAt": "2026-12-21T06:39:56.583Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2409",
+      "title": "Count Days Spent Together",
+      "slug": "count-days-spent-together",
+      "problemName": "2409-count-days-spent-together",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-days-spent-together/",
+      "folderPath": "mycode/2409-count-days-spent-together/",
+      "readmePath": "mycode/2409-count-days-spent-together/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2409-count-days-spent-together.cpp",
+          "path": "mycode/2409-count-days-spent-together/2409-count-days-spent-together.cpp",
+          "sha": "db4b86afc0b2834ca04a9508bd4ec78efd404f74",
+          "lastSyncedAt": "2026-12-21T06:50:39.562Z"
         }
       ]
     },
