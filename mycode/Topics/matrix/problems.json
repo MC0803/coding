@@ -5,8 +5,28 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-21T06:59:30.664Z",
+  "updatedAt": "2026-12-21T07:04:55.256Z",
   "problems": [
+    {
+      "frontendId": "48",
+      "title": "Rotate Image",
+      "slug": "rotate-image",
+      "problemName": "0048-rotate-image",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-image/",
+      "folderPath": "mycode/0048-rotate-image/",
+      "readmePath": "mycode/0048-rotate-image/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0048-rotate-image.cpp",
+          "path": "mycode/0048-rotate-image/0048-rotate-image.cpp",
+          "sha": "234915014abb03256381d72c7798d06eb5eb3a9a",
+          "lastSyncedAt": "2026-12-21T07:04:55.256Z"
+        }
+      ]
+    },
     {
       "frontendId": "73",
       "title": "Set Matrix Zeroes",
