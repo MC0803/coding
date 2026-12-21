@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-21T06:39:02.358Z",
+  "updatedAt": "2026-12-21T06:40:31.744Z",
   "problems": [
     {
       "frontendId": "1992",
@@ -24,6 +24,26 @@
           "path": "mycode/1992-find-all-groups-of-farmland/1992-find-all-groups-of-farmland.cpp",
           "sha": "5898a8191e273f269a1b1f752dc3c057fa4094f6",
           "lastSyncedAt": "2026-12-21T06:39:02.358Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2097",
+      "title": "Valid Arrangement of Pairs",
+      "slug": "valid-arrangement-of-pairs",
+      "problemName": "2097-valid-arrangement-of-pairs",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
+      "folderPath": "mycode/2097-valid-arrangement-of-pairs/",
+      "readmePath": "mycode/2097-valid-arrangement-of-pairs/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2097-valid-arrangement-of-pairs.cpp",
+          "path": "mycode/2097-valid-arrangement-of-pairs/2097-valid-arrangement-of-pairs.cpp",
+          "sha": "36339773264c246239b5c118da069c3d56006860",
+          "lastSyncedAt": "2026-12-21T06:40:31.744Z"
         }
       ]
     }
