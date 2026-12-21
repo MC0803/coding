@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-21T07:08:57.294Z",
+  "updatedAt": "2026-12-21T07:09:41.447Z",
   "problems": [
     {
       "frontendId": "169",
@@ -104,6 +104,26 @@
           "path": "mycode/1657-determine-if-two-strings-are-close/1657-determine-if-two-strings-are-close.cpp",
           "sha": "68e4279f4faa9280cb79118fbb2550834ff60ddf",
           "lastSyncedAt": "2026-12-21T07:03:35.011Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2014",
+      "title": "Longest Subsequence Repeated k Times",
+      "slug": "longest-subsequence-repeated-k-times",
+      "problemName": "2014-longest-subsequence-repeated-k-times",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-subsequence-repeated-k-times/",
+      "folderPath": "mycode/2014-longest-subsequence-repeated-k-times/",
+      "readmePath": "mycode/2014-longest-subsequence-repeated-k-times/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2014-longest-subsequence-repeated-k-times.cpp",
+          "path": "mycode/2014-longest-subsequence-repeated-k-times/2014-longest-subsequence-repeated-k-times.cpp",
+          "sha": "e892e60f28f0ab39100f0e4301a733e618f68b93",
+          "lastSyncedAt": "2026-12-21T07:09:41.447Z"
         }
       ]
     }
