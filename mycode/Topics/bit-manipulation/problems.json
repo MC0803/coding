@@ -5,8 +5,28 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-21T06:49:53.378Z",
+  "updatedAt": "2026-12-21T06:50:48.253Z",
   "problems": [
+    {
+      "frontendId": "3644",
+      "title": "Maximum K to Sort a Permutation",
+      "slug": "maximum-k-to-sort-a-permutation",
+      "problemName": "3644-maximum-k-to-sort-a-permutation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-k-to-sort-a-permutation/",
+      "folderPath": "mycode/3644-maximum-k-to-sort-a-permutation/",
+      "readmePath": "mycode/3644-maximum-k-to-sort-a-permutation/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3644-maximum-k-to-sort-a-permutation.cpp",
+          "path": "mycode/3644-maximum-k-to-sort-a-permutation/3644-maximum-k-to-sort-a-permutation.cpp",
+          "sha": "050611ad89a83abcbbb20890a444e48e11af489f",
+          "lastSyncedAt": "2026-12-21T06:50:48.253Z"
+        }
+      ]
+    },
     {
       "frontendId": "3841",
       "title": "Palindromic Path Queries in a Tree",
