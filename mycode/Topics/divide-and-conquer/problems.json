@@ -5,8 +5,28 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-21T06:49:26.336Z",
+  "updatedAt": "2026-12-21T06:51:40.986Z",
   "problems": [
+    {
+      "frontendId": "1569",
+      "title": "Number of Ways to Reorder Array to Get Same BST",
+      "slug": "number-of-ways-to-reorder-array-to-get-same-bst",
+      "problemName": "1569-number-of-ways-to-reorder-array-to-get-same-bst",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-ways-to-reorder-array-to-get-same-bst/",
+      "folderPath": "mycode/1569-number-of-ways-to-reorder-array-to-get-same-bst/",
+      "readmePath": "mycode/1569-number-of-ways-to-reorder-array-to-get-same-bst/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1569-number-of-ways-to-reorder-array-to-get-same-bst.cpp",
+          "path": "mycode/1569-number-of-ways-to-reorder-array-to-get-same-bst/1569-number-of-ways-to-reorder-array-to-get-same-bst.cpp",
+          "sha": "cdda33a5ea036942bd603930c782a998fc1be274",
+          "lastSyncedAt": "2026-12-21T06:51:40.986Z"
+        }
+      ]
+    },
     {
       "frontendId": "3841",
       "title": "Palindromic Path Queries in a Tree",
