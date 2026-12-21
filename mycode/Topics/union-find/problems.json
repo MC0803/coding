@@ -5,7 +5,7 @@
     "name": "Union-Find",
     "tagId": "23"
   },
-  "updatedAt": "2026-12-21T06:50:26.822Z",
+  "updatedAt": "2026-12-21T06:51:40.986Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -64,6 +64,26 @@
           "path": "mycode/1267-count-servers-that-communicate/1267-count-servers-that-communicate.cpp",
           "sha": "c130040b79953060535e5c655d2f7bc517dac17c",
           "lastSyncedAt": "2026-12-21T06:47:19.879Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1569",
+      "title": "Number of Ways to Reorder Array to Get Same BST",
+      "slug": "number-of-ways-to-reorder-array-to-get-same-bst",
+      "problemName": "1569-number-of-ways-to-reorder-array-to-get-same-bst",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-ways-to-reorder-array-to-get-same-bst/",
+      "folderPath": "mycode/1569-number-of-ways-to-reorder-array-to-get-same-bst/",
+      "readmePath": "mycode/1569-number-of-ways-to-reorder-array-to-get-same-bst/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1569-number-of-ways-to-reorder-array-to-get-same-bst.cpp",
+          "path": "mycode/1569-number-of-ways-to-reorder-array-to-get-same-bst/1569-number-of-ways-to-reorder-array-to-get-same-bst.cpp",
+          "sha": "cdda33a5ea036942bd603930c782a998fc1be274",
+          "lastSyncedAt": "2026-12-21T06:51:40.986Z"
         }
       ]
     },
