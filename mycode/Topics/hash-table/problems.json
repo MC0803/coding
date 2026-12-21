@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-21T07:08:57.294Z",
+  "updatedAt": "2026-12-21T07:09:28.219Z",
   "problems": [
     {
       "frontendId": "73",
@@ -204,6 +204,26 @@
           "path": "mycode/1865-finding-pairs-with-a-certain-sum/1865-finding-pairs-with-a-certain-sum.cpp",
           "sha": "7d481a9f8006ad7323dda13703adb38a1546804a",
           "lastSyncedAt": "2026-12-21T07:05:41.629Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2099",
+      "title": "Find Subsequence of Length K With the Largest Sum",
+      "slug": "find-subsequence-of-length-k-with-the-largest-sum",
+      "problemName": "2099-find-subsequence-of-length-k-with-the-largest-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-subsequence-of-length-k-with-the-largest-sum/",
+      "folderPath": "mycode/2099-find-subsequence-of-length-k-with-the-largest-sum/",
+      "readmePath": "mycode/2099-find-subsequence-of-length-k-with-the-largest-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2099-find-subsequence-of-length-k-with-the-largest-sum.cpp",
+          "path": "mycode/2099-find-subsequence-of-length-k-with-the-largest-sum/2099-find-subsequence-of-length-k-with-the-largest-sum.cpp",
+          "sha": "c0f5ca2ab56a91602841b2d36702416e410b080e",
+          "lastSyncedAt": "2026-12-21T07:09:28.219Z"
         }
       ]
     },
