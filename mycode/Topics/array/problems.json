@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T06:53:29.968Z",
+  "updatedAt": "2026-12-21T06:53:38.771Z",
   "problems": [
     {
       "frontendId": "453",
@@ -444,6 +444,26 @@
           "path": "mycode/2301-match-substring-after-replacement/2301-match-substring-after-replacement.cpp",
           "sha": "259357d153e62f39bacdf1564b1263c1386f06ca",
           "lastSyncedAt": "2026-12-21T06:39:56.583Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2333",
+      "title": "Minimum Sum of Squared Difference",
+      "slug": "minimum-sum-of-squared-difference",
+      "problemName": "2333-minimum-sum-of-squared-difference",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-sum-of-squared-difference/",
+      "folderPath": "mycode/2333-minimum-sum-of-squared-difference/",
+      "readmePath": "mycode/2333-minimum-sum-of-squared-difference/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2333-minimum-sum-of-squared-difference.cpp",
+          "path": "mycode/2333-minimum-sum-of-squared-difference/2333-minimum-sum-of-squared-difference.cpp",
+          "sha": "b0917fe545a911e7b5d29efe79fd572eb4303866",
+          "lastSyncedAt": "2026-12-21T06:53:38.771Z"
         }
       ]
     },
