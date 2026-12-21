@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T06:45:18.937Z",
+  "updatedAt": "2026-12-21T06:45:24.886Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -144,6 +144,26 @@
           "path": "mycode/2301-match-substring-after-replacement/2301-match-substring-after-replacement.cpp",
           "sha": "259357d153e62f39bacdf1564b1263c1386f06ca",
           "lastSyncedAt": "2026-12-21T06:39:56.583Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2911",
+      "title": "Minimum Changes to Make K Semi-palindromes",
+      "slug": "minimum-changes-to-make-k-semi-palindromes",
+      "problemName": "2911-minimum-changes-to-make-k-semi-palindromes",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-changes-to-make-k-semi-palindromes/",
+      "folderPath": "mycode/2911-minimum-changes-to-make-k-semi-palindromes/",
+      "readmePath": "mycode/2911-minimum-changes-to-make-k-semi-palindromes/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2911-minimum-changes-to-make-k-semi-palindromes.cpp",
+          "path": "mycode/2911-minimum-changes-to-make-k-semi-palindromes/2911-minimum-changes-to-make-k-semi-palindromes.cpp",
+          "sha": "27b015034cb1c0f718213be216bad686feec5213",
+          "lastSyncedAt": "2026-12-21T06:45:24.886Z"
         }
       ]
     },
