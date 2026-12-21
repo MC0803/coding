@@ -5,8 +5,28 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-21T06:45:36.866Z",
+  "updatedAt": "2026-12-21T06:47:04.716Z",
   "problems": [
+    {
+      "frontendId": "1606",
+      "title": "Find Servers That Handled Most Number of Requests",
+      "slug": "find-servers-that-handled-most-number-of-requests",
+      "problemName": "1606-find-servers-that-handled-most-number-of-requests",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/",
+      "folderPath": "mycode/1606-find-servers-that-handled-most-number-of-requests/",
+      "readmePath": "mycode/1606-find-servers-that-handled-most-number-of-requests/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1606-find-servers-that-handled-most-number-of-requests.cpp",
+          "path": "mycode/1606-find-servers-that-handled-most-number-of-requests/1606-find-servers-that-handled-most-number-of-requests.cpp",
+          "sha": "85b97e20543fd0ed2989bea369558614e3e73504",
+          "lastSyncedAt": "2026-12-21T06:47:04.716Z"
+        }
+      ]
+    },
     {
       "frontendId": "2243",
       "title": "Calculate Digit Sum of a String",
