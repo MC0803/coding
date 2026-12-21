@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-21T06:49:11.086Z",
+  "updatedAt": "2026-12-21T07:10:51.373Z",
   "problems": [
     {
       "frontendId": "1203",
@@ -64,6 +64,26 @@
           "path": "mycode/2097-valid-arrangement-of-pairs/2097-valid-arrangement-of-pairs.cpp",
           "sha": "36339773264c246239b5c118da069c3d56006860",
           "lastSyncedAt": "2026-12-21T06:40:31.744Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2359",
+      "title": "Find Closest Node to Given Two Nodes",
+      "slug": "find-closest-node-to-given-two-nodes",
+      "problemName": "2359-find-closest-node-to-given-two-nodes",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-closest-node-to-given-two-nodes/",
+      "folderPath": "mycode/2359-find-closest-node-to-given-two-nodes/",
+      "readmePath": "mycode/2359-find-closest-node-to-given-two-nodes/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2359-find-closest-node-to-given-two-nodes.cpp",
+          "path": "mycode/2359-find-closest-node-to-given-two-nodes/2359-find-closest-node-to-given-two-nodes.cpp",
+          "sha": "8410533abeb496427eec4bc4e805f5290940204c",
+          "lastSyncedAt": "2026-12-21T07:10:51.373Z"
         }
       ]
     },
