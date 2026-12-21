@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T07:03:21.082Z",
+  "updatedAt": "2026-12-21T07:03:35.011Z",
   "problems": [
     {
       "frontendId": "20",
@@ -164,6 +164,26 @@
           "path": "mycode/1541-minimum-insertions-to-balance-a-parentheses-string/1541-minimum-insertions-to-balance-a-parentheses-string.cpp",
           "sha": "84d4b0e602b359ce822f639cd1b68556b8fe58ee",
           "lastSyncedAt": "2026-12-21T06:53:54.613Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1657",
+      "title": "Determine if Two Strings Are Close",
+      "slug": "determine-if-two-strings-are-close",
+      "problemName": "1657-determine-if-two-strings-are-close",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/determine-if-two-strings-are-close/",
+      "folderPath": "mycode/1657-determine-if-two-strings-are-close/",
+      "readmePath": "mycode/1657-determine-if-two-strings-are-close/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1657-determine-if-two-strings-are-close.cpp",
+          "path": "mycode/1657-determine-if-two-strings-are-close/1657-determine-if-two-strings-are-close.cpp",
+          "sha": "68e4279f4faa9280cb79118fbb2550834ff60ddf",
+          "lastSyncedAt": "2026-12-21T07:03:35.011Z"
         }
       ]
     },
