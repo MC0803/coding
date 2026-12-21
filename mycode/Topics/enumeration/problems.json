@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-21T06:53:29.968Z",
+  "updatedAt": "2026-12-21T07:02:21.900Z",
   "problems": [
     {
       "frontendId": "2778",
@@ -44,6 +44,26 @@
           "path": "mycode/3411-maximum-subarray-with-equal-products/3411-maximum-subarray-with-equal-products.cpp",
           "sha": "e3710a7acbbf0818c2b14a6c086c285d102dd373",
           "lastSyncedAt": "2026-12-21T06:43:56.487Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3440",
+      "title": "Reschedule Meetings for Maximum Free Time II",
+      "slug": "reschedule-meetings-for-maximum-free-time-ii",
+      "problemName": "3440-reschedule-meetings-for-maximum-free-time-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reschedule-meetings-for-maximum-free-time-ii/",
+      "folderPath": "mycode/3440-reschedule-meetings-for-maximum-free-time-ii/",
+      "readmePath": "mycode/3440-reschedule-meetings-for-maximum-free-time-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3440-reschedule-meetings-for-maximum-free-time-ii.cpp",
+          "path": "mycode/3440-reschedule-meetings-for-maximum-free-time-ii/3440-reschedule-meetings-for-maximum-free-time-ii.cpp",
+          "sha": "bb3f97a7ccb6033e46813950632f8b403164a7c7",
+          "lastSyncedAt": "2026-12-21T07:02:21.900Z"
         }
       ]
     },
