@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-21T06:58:06.627Z",
+  "updatedAt": "2026-12-21T07:01:01.234Z",
   "problems": [
     {
       "frontendId": "22",
@@ -204,6 +204,26 @@
           "path": "mycode/3041-maximize-consecutive-elements-in-an-array-after-modification/3041-maximize-consecutive-elements-in-an-array-after-modification.cpp",
           "sha": "9669c655934723e3c0af7665cb8e944ea32e1f42",
           "lastSyncedAt": "2026-12-21T06:44:56.383Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3201",
+      "title": "Find the Maximum Length of Valid Subsequence I",
+      "slug": "find-the-maximum-length-of-valid-subsequence-i",
+      "problemName": "3201-find-the-maximum-length-of-valid-subsequence-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-maximum-length-of-valid-subsequence-i/",
+      "folderPath": "mycode/3201-find-the-maximum-length-of-valid-subsequence-i/",
+      "readmePath": "mycode/3201-find-the-maximum-length-of-valid-subsequence-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3201-find-the-maximum-length-of-valid-subsequence-i.cpp",
+          "path": "mycode/3201-find-the-maximum-length-of-valid-subsequence-i/3201-find-the-maximum-length-of-valid-subsequence-i.cpp",
+          "sha": "4cd814745b739b48e4b98525e467c910cef83583",
+          "lastSyncedAt": "2026-12-21T07:01:01.234Z"
         }
       ]
     },
