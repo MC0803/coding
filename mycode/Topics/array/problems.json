@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T07:00:11.805Z",
+  "updatedAt": "2026-12-21T07:00:36.298Z",
   "problems": [
     {
       "frontendId": "11",
@@ -664,6 +664,26 @@
           "path": "mycode/2333-minimum-sum-of-squared-difference/2333-minimum-sum-of-squared-difference.cpp",
           "sha": "b0917fe545a911e7b5d29efe79fd572eb4303866",
           "lastSyncedAt": "2026-12-21T06:53:38.771Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2527",
+      "title": "Find Xor-Beauty of Array",
+      "slug": "find-xor-beauty-of-array",
+      "problemName": "2527-find-xor-beauty-of-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-xor-beauty-of-array/",
+      "folderPath": "mycode/2527-find-xor-beauty-of-array/",
+      "readmePath": "mycode/2527-find-xor-beauty-of-array/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "2527-find-xor-beauty-of-array.py",
+          "path": "mycode/2527-find-xor-beauty-of-array/2527-find-xor-beauty-of-array.py",
+          "sha": "334189e26c68f303a194932f10bec76ba59b1e54",
+          "lastSyncedAt": "2026-12-21T07:00:36.298Z"
         }
       ]
     },
