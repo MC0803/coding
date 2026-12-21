@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T07:11:21.227Z",
+  "updatedAt": "2026-12-21T07:11:47.043Z",
   "problems": [
     {
       "frontendId": "20",
@@ -604,6 +604,26 @@
           "path": "mycode/3333-find-the-original-typed-string-ii/3333-find-the-original-typed-string-ii.cpp",
           "sha": "c55c67d2aff028514efba4cf251395bd98f5c79c",
           "lastSyncedAt": "2026-12-21T07:07:46.532Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3335",
+      "title": "Total Characters in String After Transformations I",
+      "slug": "total-characters-in-string-after-transformations-i",
+      "problemName": "3335-total-characters-in-string-after-transformations-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/total-characters-in-string-after-transformations-i/",
+      "folderPath": "mycode/3335-total-characters-in-string-after-transformations-i/",
+      "readmePath": "mycode/3335-total-characters-in-string-after-transformations-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3335-total-characters-in-string-after-transformations-i.cpp",
+          "path": "mycode/3335-total-characters-in-string-after-transformations-i/3335-total-characters-in-string-after-transformations-i.cpp",
+          "sha": "6d0d0fe5efa10e7911bfe0ef51e0e32a0cbfb1f6",
+          "lastSyncedAt": "2026-12-21T07:11:47.043Z"
         }
       ]
     },
