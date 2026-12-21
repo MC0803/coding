@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T06:49:11.086Z",
+  "updatedAt": "2026-12-21T06:49:26.336Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -244,6 +244,26 @@
           "path": "mycode/3561-resulting-string-after-adjacent-removals/3561-resulting-string-after-adjacent-removals.cpp",
           "sha": "dfea9a92d0a51791eb7881e0642b5508b3868e74",
           "lastSyncedAt": "2026-12-21T06:40:56.764Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3841",
+      "title": "Palindromic Path Queries in a Tree",
+      "slug": "palindromic-path-queries-in-a-tree",
+      "problemName": "3841-palindromic-path-queries-in-a-tree",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/palindromic-path-queries-in-a-tree/",
+      "folderPath": "mycode/3841-palindromic-path-queries-in-a-tree/",
+      "readmePath": "mycode/3841-palindromic-path-queries-in-a-tree/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3841-palindromic-path-queries-in-a-tree.cpp",
+          "path": "mycode/3841-palindromic-path-queries-in-a-tree/3841-palindromic-path-queries-in-a-tree.cpp",
+          "sha": "cd1362191de298804837f9922d3263cb27285ba5",
+          "lastSyncedAt": "2026-12-21T06:49:26.336Z"
         }
       ]
     },
