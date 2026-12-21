@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T07:06:24.582Z",
+  "updatedAt": "2026-12-21T07:06:39.769Z",
   "problems": [
     {
       "frontendId": "11",
@@ -1184,6 +1184,26 @@
           "path": "mycode/3201-find-the-maximum-length-of-valid-subsequence-i/3201-find-the-maximum-length-of-valid-subsequence-i.cpp",
           "sha": "4cd814745b739b48e4b98525e467c910cef83583",
           "lastSyncedAt": "2026-12-21T07:01:01.234Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3248",
+      "title": "Snake in Matrix",
+      "slug": "snake-in-matrix",
+      "problemName": "3248-snake-in-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/snake-in-matrix/",
+      "folderPath": "mycode/3248-snake-in-matrix/",
+      "readmePath": "mycode/3248-snake-in-matrix/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3248-snake-in-matrix.cpp",
+          "path": "mycode/3248-snake-in-matrix/3248-snake-in-matrix.cpp",
+          "sha": "02707cb2e499052f37902e7d626b2da76d86e53f",
+          "lastSyncedAt": "2026-12-21T07:06:39.769Z"
         }
       ]
     },
