@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T06:44:37.991Z",
+  "updatedAt": "2026-12-21T06:45:18.937Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -144,6 +144,26 @@
           "path": "mycode/2301-match-substring-after-replacement/2301-match-substring-after-replacement.cpp",
           "sha": "259357d153e62f39bacdf1564b1263c1386f06ca",
           "lastSyncedAt": "2026-12-21T06:39:56.583Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2914",
+      "title": "Minimum Number of Changes to Make Binary String Beautiful",
+      "slug": "minimum-number-of-changes-to-make-binary-string-beautiful",
+      "problemName": "2914-minimum-number-of-changes-to-make-binary-string-beautiful",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/",
+      "folderPath": "mycode/2914-minimum-number-of-changes-to-make-binary-string-beautiful/",
+      "readmePath": "mycode/2914-minimum-number-of-changes-to-make-binary-string-beautiful/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2914-minimum-number-of-changes-to-make-binary-string-beautiful.cpp",
+          "path": "mycode/2914-minimum-number-of-changes-to-make-binary-string-beautiful/2914-minimum-number-of-changes-to-make-binary-string-beautiful.cpp",
+          "sha": "b76fb4352c9a4cfe70e882b5bdf450709cbdf397",
+          "lastSyncedAt": "2026-12-21T06:45:18.937Z"
         }
       ]
     },
