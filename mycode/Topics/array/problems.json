@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T07:03:49.549Z",
+  "updatedAt": "2026-12-21T07:04:06.039Z",
   "problems": [
     {
       "frontendId": "11",
@@ -444,6 +444,26 @@
           "path": "mycode/1524-number-of-sub-arrays-with-odd-sum/1524-number-of-sub-arrays-with-odd-sum.cpp",
           "sha": "4a78436eb417941c4aaee36f42b18ccccdc61fd5",
           "lastSyncedAt": "2026-12-21T06:45:47.294Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1528",
+      "title": "Shuffle String",
+      "slug": "shuffle-string",
+      "problemName": "1528-shuffle-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/shuffle-string/",
+      "folderPath": "mycode/1528-shuffle-string/",
+      "readmePath": "mycode/1528-shuffle-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1528-shuffle-string.cpp",
+          "path": "mycode/1528-shuffle-string/1528-shuffle-string.cpp",
+          "sha": "78534d1f1661eb4ccc4b34f9e0f6d5dc9f657c13",
+          "lastSyncedAt": "2026-12-21T07:04:06.039Z"
         }
       ]
     },
