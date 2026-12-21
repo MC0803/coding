@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-21T06:48:17.210Z",
+  "updatedAt": "2026-12-21T06:49:11.086Z",
   "problems": [
     {
       "frontendId": "1606",
@@ -84,6 +84,26 @@
           "path": "mycode/3947-maximum-number-of-items-from-sale-ii/3947-maximum-number-of-items-from-sale-ii.cpp",
           "sha": "5b63124a65efa79d222d43fd73e538dfb1870fbe",
           "lastSyncedAt": "2026-12-21T06:42:59.203Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3970",
+      "title": "Shortest Path With At Most K Consecutive Identical Characters",
+      "slug": "shortest-path-with-at-most-k-consecutive-identical-characters",
+      "problemName": "3970-shortest-path-with-at-most-k-consecutive-identical-characters",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters/",
+      "folderPath": "mycode/3970-shortest-path-with-at-most-k-consecutive-identical-characters/",
+      "readmePath": "mycode/3970-shortest-path-with-at-most-k-consecutive-identical-characters/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3970-shortest-path-with-at-most-k-consecutive-identical-characters.cpp",
+          "path": "mycode/3970-shortest-path-with-at-most-k-consecutive-identical-characters/3970-shortest-path-with-at-most-k-consecutive-identical-characters.cpp",
+          "sha": "4f84f062943166cec1af19bda6aa146126360565",
+          "lastSyncedAt": "2026-12-21T06:49:11.086Z"
         }
       ]
     }
