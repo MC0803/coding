@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T07:05:12.319Z",
+  "updatedAt": "2026-12-21T07:05:30.108Z",
   "problems": [
     {
       "frontendId": "11",
@@ -44,6 +44,26 @@
           "path": "mycode/0015-3sum/0015-3sum.cpp",
           "sha": "b11b95ae2508240a4722272db91c143b34fd4bc4",
           "lastSyncedAt": "2026-12-21T06:57:24.598Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "33",
+      "title": "Search in Rotated Sorted Array",
+      "slug": "search-in-rotated-sorted-array",
+      "problemName": "0033-search-in-rotated-sorted-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+      "folderPath": "mycode/0033-search-in-rotated-sorted-array/",
+      "readmePath": "mycode/0033-search-in-rotated-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0033-search-in-rotated-sorted-array.cpp",
+          "path": "mycode/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.cpp",
+          "sha": "58da8377af843f4f9bd279a7b02847f925dd293d",
+          "lastSyncedAt": "2026-12-21T07:05:30.108Z"
         }
       ]
     },
