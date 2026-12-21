@@ -5,8 +5,28 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-21T06:46:12.588Z",
+  "updatedAt": "2026-12-21T06:53:54.613Z",
   "problems": [
+    {
+      "frontendId": "1541",
+      "title": "Minimum Insertions to Balance a Parentheses String",
+      "slug": "minimum-insertions-to-balance-a-parentheses-string",
+      "problemName": "1541-minimum-insertions-to-balance-a-parentheses-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-insertions-to-balance-a-parentheses-string/",
+      "folderPath": "mycode/1541-minimum-insertions-to-balance-a-parentheses-string/",
+      "readmePath": "mycode/1541-minimum-insertions-to-balance-a-parentheses-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1541-minimum-insertions-to-balance-a-parentheses-string.cpp",
+          "path": "mycode/1541-minimum-insertions-to-balance-a-parentheses-string/1541-minimum-insertions-to-balance-a-parentheses-string.cpp",
+          "sha": "84d4b0e602b359ce822f639cd1b68556b8fe58ee",
+          "lastSyncedAt": "2026-12-21T06:53:54.613Z"
+        }
+      ]
+    },
     {
       "frontendId": "2104",
       "title": "Sum of Subarray Ranges",
