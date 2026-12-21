@@ -5,8 +5,28 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-21T06:39:02.358Z",
+  "updatedAt": "2026-12-21T06:41:16.446Z",
   "problems": [
+    {
+      "frontendId": "1203",
+      "title": "Sort Items by Groups Respecting Dependencies",
+      "slug": "sort-items-by-groups-respecting-dependencies",
+      "problemName": "1203-sort-items-by-groups-respecting-dependencies",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/",
+      "folderPath": "mycode/1203-sort-items-by-groups-respecting-dependencies/",
+      "readmePath": "mycode/1203-sort-items-by-groups-respecting-dependencies/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1203-sort-items-by-groups-respecting-dependencies.cpp",
+          "path": "mycode/1203-sort-items-by-groups-respecting-dependencies/1203-sort-items-by-groups-respecting-dependencies.cpp",
+          "sha": "f95308a519a26a4223be1a01b1e8710b9df53dab",
+          "lastSyncedAt": "2026-12-21T06:41:16.446Z"
+        }
+      ]
+    },
     {
       "frontendId": "1992",
       "title": "Find All Groups of Farmland",
