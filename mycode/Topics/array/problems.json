@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T06:46:12.588Z",
+  "updatedAt": "2026-12-21T06:46:38.887Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -284,6 +284,26 @@
           "path": "mycode/3041-maximize-consecutive-elements-in-an-array-after-modification/3041-maximize-consecutive-elements-in-an-array-after-modification.cpp",
           "sha": "9669c655934723e3c0af7665cb8e944ea32e1f42",
           "lastSyncedAt": "2026-12-21T06:44:56.383Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3105",
+      "title": "Longest Strictly Increasing or Strictly Decreasing Subarray",
+      "slug": "longest-strictly-increasing-or-strictly-decreasing-subarray",
+      "problemName": "3105-longest-strictly-increasing-or-strictly-decreasing-subarray",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-strictly-increasing-or-strictly-decreasing-subarray/",
+      "folderPath": "mycode/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/",
+      "readmePath": "mycode/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3105-longest-strictly-increasing-or-strictly-decreasing-subarray.cpp",
+          "path": "mycode/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/3105-longest-strictly-increasing-or-strictly-decreasing-subarray.cpp",
+          "sha": "b567aa333d2e5492c7142a300d96149d1fcba8b9",
+          "lastSyncedAt": "2026-12-21T06:46:38.887Z"
         }
       ]
     },
