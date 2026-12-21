@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T06:36:41.911Z",
+  "updatedAt": "2026-12-21T06:37:00.566Z",
   "problems": [
     {
       "frontendId": "1961",
@@ -104,6 +104,26 @@
           "path": "mycode/3500-minimum-cost-to-divide-array-into-subarrays/3500-minimum-cost-to-divide-array-into-subarrays.cpp",
           "sha": "ed07f8164db4b5d410a49082af3cb5d311eb5f34",
           "lastSyncedAt": "2026-12-21T06:35:49.196Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3732",
+      "title": "Maximum Product of Three Elements After One Replacement",
+      "slug": "maximum-product-of-three-elements-after-one-replacement",
+      "problemName": "3732-maximum-product-of-three-elements-after-one-replacement",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/",
+      "folderPath": "mycode/3732-maximum-product-of-three-elements-after-one-replacement/",
+      "readmePath": "mycode/3732-maximum-product-of-three-elements-after-one-replacement/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3732-maximum-product-of-three-elements-after-one-replacement.cpp",
+          "path": "mycode/3732-maximum-product-of-three-elements-after-one-replacement/3732-maximum-product-of-three-elements-after-one-replacement.cpp",
+          "sha": "b467e7966c7bb76e96846ee4e0844fa26cd068fb",
+          "lastSyncedAt": "2026-12-21T06:37:00.566Z"
         }
       ]
     },
