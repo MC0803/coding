@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-21T07:11:37.238Z",
+  "updatedAt": "2026-12-21T07:11:47.043Z",
   "problems": [
     {
       "frontendId": "29",
@@ -384,6 +384,26 @@
           "path": "mycode/3307-find-the-k-th-character-in-string-game-ii/3307-find-the-k-th-character-in-string-game-ii.py",
           "sha": "59e999c03daecad2d9f7b87e705e525ffd2bd07d",
           "lastSyncedAt": "2026-12-21T07:07:22.398Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3335",
+      "title": "Total Characters in String After Transformations I",
+      "slug": "total-characters-in-string-after-transformations-i",
+      "problemName": "3335-total-characters-in-string-after-transformations-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/total-characters-in-string-after-transformations-i/",
+      "folderPath": "mycode/3335-total-characters-in-string-after-transformations-i/",
+      "readmePath": "mycode/3335-total-characters-in-string-after-transformations-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3335-total-characters-in-string-after-transformations-i.cpp",
+          "path": "mycode/3335-total-characters-in-string-after-transformations-i/3335-total-characters-in-string-after-transformations-i.cpp",
+          "sha": "6d0d0fe5efa10e7911bfe0ef51e0e32a0cbfb1f6",
+          "lastSyncedAt": "2026-12-21T07:11:47.043Z"
         }
       ]
     },
