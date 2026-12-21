@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T06:45:47.294Z",
+  "updatedAt": "2026-12-21T06:46:01.955Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -304,6 +304,26 @@
           "path": "mycode/3331-find-subtree-sizes-after-changes/3331-find-subtree-sizes-after-changes.cpp",
           "sha": "bad08b89fd1b1fadd1aec8d195c064b29a02d4da",
           "lastSyncedAt": "2026-12-21T06:44:37.991Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3364",
+      "title": "Minimum Positive Sum Subarray ",
+      "slug": "minimum-positive-sum-subarray",
+      "problemName": "3364-minimum-positive-sum-subarray",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-positive-sum-subarray/",
+      "folderPath": "mycode/3364-minimum-positive-sum-subarray/",
+      "readmePath": "mycode/3364-minimum-positive-sum-subarray/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3364-minimum-positive-sum-subarray.cpp",
+          "path": "mycode/3364-minimum-positive-sum-subarray/3364-minimum-positive-sum-subarray.cpp",
+          "sha": "3f618f4f6402cfe7bc07d62c09bcbca998d581d0",
+          "lastSyncedAt": "2026-12-21T06:46:01.955Z"
         }
       ]
     },
