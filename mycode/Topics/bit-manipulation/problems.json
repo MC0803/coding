@@ -5,8 +5,28 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-21T06:57:54.834Z",
+  "updatedAt": "2026-12-21T07:00:25.714Z",
   "problems": [
+    {
+      "frontendId": "29",
+      "title": "Divide Two Integers",
+      "slug": "divide-two-integers",
+      "problemName": "0029-divide-two-integers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/divide-two-integers/",
+      "folderPath": "mycode/0029-divide-two-integers/",
+      "readmePath": "mycode/0029-divide-two-integers/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0029-divide-two-integers.cpp",
+          "path": "mycode/0029-divide-two-integers/0029-divide-two-integers.cpp",
+          "sha": "92ad1612f8bcd842cfb68d485e411f689b8e0502",
+          "lastSyncedAt": "2026-12-21T07:00:25.714Z"
+        }
+      ]
+    },
     {
       "frontendId": "190",
       "title": "Reverse Bits",
