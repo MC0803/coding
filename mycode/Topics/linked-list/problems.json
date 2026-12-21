@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-21T06:56:34.845Z",
+  "updatedAt": "2026-12-21T07:01:12.990Z",
   "problems": [
     {
       "frontendId": "206",
@@ -64,6 +64,26 @@
           "path": "mycode/0876-middle-of-the-linked-list/0876-middle-of-the-linked-list.cpp",
           "sha": "c7436bb9d6bbff45dbb2475952a01f48409d8da9",
           "lastSyncedAt": "2026-12-21T06:56:23.704Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1290",
+      "title": "Convert Binary Number in a Linked List to Integer",
+      "slug": "convert-binary-number-in-a-linked-list-to-integer",
+      "problemName": "1290-convert-binary-number-in-a-linked-list-to-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/",
+      "folderPath": "mycode/1290-convert-binary-number-in-a-linked-list-to-integer/",
+      "readmePath": "mycode/1290-convert-binary-number-in-a-linked-list-to-integer/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1290-convert-binary-number-in-a-linked-list-to-integer.cpp",
+          "path": "mycode/1290-convert-binary-number-in-a-linked-list-to-integer/1290-convert-binary-number-in-a-linked-list-to-integer.cpp",
+          "sha": "57c72d9679642b1f328d04b1ad692a6aeb360b68",
+          "lastSyncedAt": "2026-12-21T07:01:12.990Z"
         }
       ]
     }
