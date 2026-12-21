@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T07:04:27.693Z",
+  "updatedAt": "2026-12-21T07:06:39.769Z",
   "problems": [
     {
       "frontendId": "20",
@@ -444,6 +444,26 @@
           "path": "mycode/2914-minimum-number-of-changes-to-make-binary-string-beautiful/2914-minimum-number-of-changes-to-make-binary-string-beautiful.cpp",
           "sha": "b76fb4352c9a4cfe70e882b5bdf450709cbdf397",
           "lastSyncedAt": "2026-12-21T06:45:18.937Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3248",
+      "title": "Snake in Matrix",
+      "slug": "snake-in-matrix",
+      "problemName": "3248-snake-in-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/snake-in-matrix/",
+      "folderPath": "mycode/3248-snake-in-matrix/",
+      "readmePath": "mycode/3248-snake-in-matrix/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3248-snake-in-matrix.cpp",
+          "path": "mycode/3248-snake-in-matrix/3248-snake-in-matrix.cpp",
+          "sha": "02707cb2e499052f37902e7d626b2da76d86e53f",
+          "lastSyncedAt": "2026-12-21T07:06:39.769Z"
         }
       ]
     },
