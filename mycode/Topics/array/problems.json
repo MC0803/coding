@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T07:04:37.883Z",
+  "updatedAt": "2026-12-21T07:04:55.256Z",
   "problems": [
     {
       "frontendId": "11",
@@ -44,6 +44,26 @@
           "path": "mycode/0015-3sum/0015-3sum.cpp",
           "sha": "b11b95ae2508240a4722272db91c143b34fd4bc4",
           "lastSyncedAt": "2026-12-21T06:57:24.598Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "48",
+      "title": "Rotate Image",
+      "slug": "rotate-image",
+      "problemName": "0048-rotate-image",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-image/",
+      "folderPath": "mycode/0048-rotate-image/",
+      "readmePath": "mycode/0048-rotate-image/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0048-rotate-image.cpp",
+          "path": "mycode/0048-rotate-image/0048-rotate-image.cpp",
+          "sha": "234915014abb03256381d72c7798d06eb5eb3a9a",
+          "lastSyncedAt": "2026-12-21T07:04:55.256Z"
         }
       ]
     },
