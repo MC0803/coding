@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T06:39:56.583Z",
+  "updatedAt": "2026-12-21T06:40:11.802Z",
   "problems": [
     {
       "frontendId": "1961",
@@ -84,6 +84,26 @@
           "path": "mycode/2104-sum-of-subarray-ranges/2104-sum-of-subarray-ranges.cpp",
           "sha": "cfc34bf531a1d8351cd92ac273e486f6e3ad148a",
           "lastSyncedAt": "2026-12-21T06:38:24.614Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2256",
+      "title": "Minimum Average Difference",
+      "slug": "minimum-average-difference",
+      "problemName": "2256-minimum-average-difference",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-average-difference/",
+      "folderPath": "mycode/2256-minimum-average-difference/",
+      "readmePath": "mycode/2256-minimum-average-difference/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2256-minimum-average-difference.cpp",
+          "path": "mycode/2256-minimum-average-difference/2256-minimum-average-difference.cpp",
+          "sha": "0a6cc1452f56a7a1e7587eeaf7bcdd2cf4e2ccb6",
+          "lastSyncedAt": "2026-12-21T06:40:11.802Z"
         }
       ]
     },
