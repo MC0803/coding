@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-21T07:09:28.219Z",
+  "updatedAt": "2026-12-21T07:09:41.447Z",
   "problems": [
     {
       "frontendId": "73",
@@ -204,6 +204,26 @@
           "path": "mycode/1865-finding-pairs-with-a-certain-sum/1865-finding-pairs-with-a-certain-sum.cpp",
           "sha": "7d481a9f8006ad7323dda13703adb38a1546804a",
           "lastSyncedAt": "2026-12-21T07:05:41.629Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2014",
+      "title": "Longest Subsequence Repeated k Times",
+      "slug": "longest-subsequence-repeated-k-times",
+      "problemName": "2014-longest-subsequence-repeated-k-times",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-subsequence-repeated-k-times/",
+      "folderPath": "mycode/2014-longest-subsequence-repeated-k-times/",
+      "readmePath": "mycode/2014-longest-subsequence-repeated-k-times/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2014-longest-subsequence-repeated-k-times.cpp",
+          "path": "mycode/2014-longest-subsequence-repeated-k-times/2014-longest-subsequence-repeated-k-times.cpp",
+          "sha": "e892e60f28f0ab39100f0e4301a733e618f68b93",
+          "lastSyncedAt": "2026-12-21T07:09:41.447Z"
         }
       ]
     },
