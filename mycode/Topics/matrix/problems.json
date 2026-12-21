@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-21T06:48:59.831Z",
+  "updatedAt": "2026-12-21T06:49:53.378Z",
   "problems": [
     {
       "frontendId": "1267",
@@ -84,6 +84,26 @@
           "path": "mycode/3665-twisted-mirror-path-count/3665-twisted-mirror-path-count.cpp",
           "sha": "ab3495973d976654dc62b778edbc2a1e12e1d154",
           "lastSyncedAt": "2026-12-21T06:48:59.831Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3882",
+      "title": "Minimum XOR Path in a Grid",
+      "slug": "minimum-xor-path-in-a-grid",
+      "problemName": "3882-minimum-xor-path-in-a-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-xor-path-in-a-grid/",
+      "folderPath": "mycode/3882-minimum-xor-path-in-a-grid/",
+      "readmePath": "mycode/3882-minimum-xor-path-in-a-grid/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3882-minimum-xor-path-in-a-grid.cpp",
+          "path": "mycode/3882-minimum-xor-path-in-a-grid/3882-minimum-xor-path-in-a-grid.cpp",
+          "sha": "8ccf82fada813a5172f53e3b5f279c997463e23c",
+          "lastSyncedAt": "2026-12-21T06:49:53.378Z"
         }
       ]
     }
