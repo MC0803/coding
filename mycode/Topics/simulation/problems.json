@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-21T07:06:12.500Z",
+  "updatedAt": "2026-12-21T07:06:39.769Z",
   "problems": [
     {
       "frontendId": "67",
@@ -144,6 +144,26 @@
           "path": "mycode/2402-meeting-rooms-iii/2402-meeting-rooms-iii.cpp",
           "sha": "c389bbfa16902a7fe2bb131eed06d089630e3589",
           "lastSyncedAt": "2026-12-21T07:01:42.077Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3248",
+      "title": "Snake in Matrix",
+      "slug": "snake-in-matrix",
+      "problemName": "3248-snake-in-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/snake-in-matrix/",
+      "folderPath": "mycode/3248-snake-in-matrix/",
+      "readmePath": "mycode/3248-snake-in-matrix/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3248-snake-in-matrix.cpp",
+          "path": "mycode/3248-snake-in-matrix/3248-snake-in-matrix.cpp",
+          "sha": "02707cb2e499052f37902e7d626b2da76d86e53f",
+          "lastSyncedAt": "2026-12-21T07:06:39.769Z"
         }
       ]
     },
