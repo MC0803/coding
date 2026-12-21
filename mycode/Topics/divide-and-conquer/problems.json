@@ -5,8 +5,28 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-21T06:51:40.986Z",
+  "updatedAt": "2026-12-21T06:57:54.834Z",
   "problems": [
+    {
+      "frontendId": "190",
+      "title": "Reverse Bits",
+      "slug": "reverse-bits",
+      "problemName": "0190-reverse-bits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-bits/",
+      "folderPath": "mycode/0190-reverse-bits/",
+      "readmePath": "mycode/0190-reverse-bits/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0190-reverse-bits.cpp",
+          "path": "mycode/0190-reverse-bits/0190-reverse-bits.cpp",
+          "sha": "bd1984f01df337997f2f18aa03c70dc423a25a21",
+          "lastSyncedAt": "2026-12-21T06:57:54.834Z"
+        }
+      ]
+    },
     {
       "frontendId": "1569",
       "title": "Number of Ways to Reorder Array to Get Same BST",
