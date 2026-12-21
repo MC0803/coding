@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-21T06:47:04.716Z",
+  "updatedAt": "2026-12-21T07:01:42.077Z",
   "problems": [
     {
       "frontendId": "1606",
@@ -64,6 +64,26 @@
           "path": "mycode/2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.cpp",
           "sha": "1347148598bc35af5098c58811019e40ca972234",
           "lastSyncedAt": "2026-12-21T06:39:41.538Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2402",
+      "title": "Meeting Rooms III",
+      "slug": "meeting-rooms-iii",
+      "problemName": "2402-meeting-rooms-iii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/meeting-rooms-iii/",
+      "folderPath": "mycode/2402-meeting-rooms-iii/",
+      "readmePath": "mycode/2402-meeting-rooms-iii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2402-meeting-rooms-iii.cpp",
+          "path": "mycode/2402-meeting-rooms-iii/2402-meeting-rooms-iii.cpp",
+          "sha": "c389bbfa16902a7fe2bb131eed06d089630e3589",
+          "lastSyncedAt": "2026-12-21T07:01:42.077Z"
         }
       ]
     },
