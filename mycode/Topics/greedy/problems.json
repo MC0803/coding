@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-21T06:52:57.075Z",
+  "updatedAt": "2026-12-21T06:53:07.045Z",
   "problems": [
     {
       "frontendId": "2086",
@@ -64,6 +64,26 @@
           "path": "mycode/3723-maximize-sum-of-squares-of-digits/3723-maximize-sum-of-squares-of-digits.cpp",
           "sha": "83b545d46269d61bfd35346f09783439140c9e3d",
           "lastSyncedAt": "2026-12-21T06:52:57.075Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3727",
+      "title": "Maximum Alternating Sum of Squares",
+      "slug": "maximum-alternating-sum-of-squares",
+      "problemName": "3727-maximum-alternating-sum-of-squares",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-alternating-sum-of-squares/",
+      "folderPath": "mycode/3727-maximum-alternating-sum-of-squares/",
+      "readmePath": "mycode/3727-maximum-alternating-sum-of-squares/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3727-maximum-alternating-sum-of-squares.cpp",
+          "path": "mycode/3727-maximum-alternating-sum-of-squares/3727-maximum-alternating-sum-of-squares.cpp",
+          "sha": "dbb15a0eaf25bf672b4c94c2f20a7dcf6a6437b8",
+          "lastSyncedAt": "2026-12-21T06:53:07.045Z"
         }
       ]
     },
