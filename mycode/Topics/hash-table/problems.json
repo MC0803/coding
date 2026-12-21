@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-21T07:03:35.011Z",
+  "updatedAt": "2026-12-21T07:05:41.629Z",
   "problems": [
     {
       "frontendId": "73",
@@ -144,6 +144,26 @@
           "path": "mycode/1657-determine-if-two-strings-are-close/1657-determine-if-two-strings-are-close.cpp",
           "sha": "68e4279f4faa9280cb79118fbb2550834ff60ddf",
           "lastSyncedAt": "2026-12-21T07:03:35.011Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1865",
+      "title": "Finding Pairs With a Certain Sum",
+      "slug": "finding-pairs-with-a-certain-sum",
+      "problemName": "1865-finding-pairs-with-a-certain-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/finding-pairs-with-a-certain-sum/",
+      "folderPath": "mycode/1865-finding-pairs-with-a-certain-sum/",
+      "readmePath": "mycode/1865-finding-pairs-with-a-certain-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1865-finding-pairs-with-a-certain-sum.cpp",
+          "path": "mycode/1865-finding-pairs-with-a-certain-sum/1865-finding-pairs-with-a-certain-sum.cpp",
+          "sha": "7d481a9f8006ad7323dda13703adb38a1546804a",
+          "lastSyncedAt": "2026-12-21T07:05:41.629Z"
         }
       ]
     },
