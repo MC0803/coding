@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "number-theory",
+    "name": "Number Theory",
+    "tagId": "61067"
+  },
+  "updatedAt": "2026-12-21T06:42:01.463Z",
+  "problems": [
+    {
+      "frontendId": "1201",
+      "title": "Ugly Number III",
+      "slug": "ugly-number-iii",
+      "problemName": "1201-ugly-number-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/ugly-number-iii/",
+      "folderPath": "mycode/1201-ugly-number-iii/",
+      "readmePath": "mycode/1201-ugly-number-iii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1201-ugly-number-iii.cpp",
+          "path": "mycode/1201-ugly-number-iii/1201-ugly-number-iii.cpp",
+          "sha": "be6ac9887cff409a6767e48702f32b2e81c31e1b",
+          "lastSyncedAt": "2026-12-21T06:42:01.463Z"
+        }
+      ]
+    }
+  ]
+}
