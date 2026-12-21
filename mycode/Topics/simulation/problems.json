@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-21T07:07:11.552Z",
+  "updatedAt": "2026-12-21T07:07:34.285Z",
   "problems": [
     {
       "frontendId": "54",
@@ -204,6 +204,26 @@
           "path": "mycode/3248-snake-in-matrix/3248-snake-in-matrix.cpp",
           "sha": "02707cb2e499052f37902e7d626b2da76d86e53f",
           "lastSyncedAt": "2026-12-21T07:06:39.769Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3304",
+      "title": "Find the K-th Character in String Game I",
+      "slug": "find-the-k-th-character-in-string-game-i",
+      "problemName": "3304-find-the-k-th-character-in-string-game-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-k-th-character-in-string-game-i/",
+      "folderPath": "mycode/3304-find-the-k-th-character-in-string-game-i/",
+      "readmePath": "mycode/3304-find-the-k-th-character-in-string-game-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3304-find-the-k-th-character-in-string-game-i.cpp",
+          "path": "mycode/3304-find-the-k-th-character-in-string-game-i/3304-find-the-k-th-character-in-string-game-i.cpp",
+          "sha": "1990f4a70a7b69359d3e8ba14aed6b9c38201b4b",
+          "lastSyncedAt": "2026-12-21T07:07:34.285Z"
         }
       ]
     },
