@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-21T07:01:42.077Z",
+  "updatedAt": "2026-12-21T07:02:51.304Z",
   "problems": [
     {
       "frontendId": "15",
@@ -124,6 +124,26 @@
           "path": "mycode/0462-minimum-moves-to-equal-array-elements-ii/0462-minimum-moves-to-equal-array-elements-ii.cpp",
           "sha": "d00fe91c2d3a0fbb1860c14fb5fc697dfd18bffe",
           "lastSyncedAt": "2026-12-21T06:48:41.791Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "645",
+      "title": "Set Mismatch",
+      "slug": "set-mismatch",
+      "problemName": "0645-set-mismatch",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/set-mismatch/",
+      "folderPath": "mycode/0645-set-mismatch/",
+      "readmePath": "mycode/0645-set-mismatch/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0645-set-mismatch.cpp",
+          "path": "mycode/0645-set-mismatch/0645-set-mismatch.cpp",
+          "sha": "0d2fcf1cecb7d6d61d6c2f83e463e8281c7da98b",
+          "lastSyncedAt": "2026-12-21T07:02:51.304Z"
         }
       ]
     },
