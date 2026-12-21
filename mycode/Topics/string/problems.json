@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T07:06:39.769Z",
+  "updatedAt": "2026-12-21T07:07:46.532Z",
   "problems": [
     {
       "frontendId": "20",
@@ -484,6 +484,26 @@
           "path": "mycode/3331-find-subtree-sizes-after-changes/3331-find-subtree-sizes-after-changes.cpp",
           "sha": "bad08b89fd1b1fadd1aec8d195c064b29a02d4da",
           "lastSyncedAt": "2026-12-21T06:44:37.991Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3333",
+      "title": "Find the Original Typed String II",
+      "slug": "find-the-original-typed-string-ii",
+      "problemName": "3333-find-the-original-typed-string-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-original-typed-string-ii/",
+      "folderPath": "mycode/3333-find-the-original-typed-string-ii/",
+      "readmePath": "mycode/3333-find-the-original-typed-string-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3333-find-the-original-typed-string-ii.cpp",
+          "path": "mycode/3333-find-the-original-typed-string-ii/3333-find-the-original-typed-string-ii.cpp",
+          "sha": "c55c67d2aff028514efba4cf251395bd98f5c79c",
+          "lastSyncedAt": "2026-12-21T07:07:46.532Z"
         }
       ]
     },
