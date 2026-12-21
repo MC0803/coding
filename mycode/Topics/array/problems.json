@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T07:11:37.238Z",
+  "updatedAt": "2026-12-21T07:12:03.128Z",
   "problems": [
     {
       "frontendId": "11",
@@ -784,6 +784,26 @@
           "path": "mycode/1528-shuffle-string/1528-shuffle-string.cpp",
           "sha": "78534d1f1661eb4ccc4b34f9e0f6d5dc9f657c13",
           "lastSyncedAt": "2026-12-21T07:04:06.039Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1550",
+      "title": "Three Consecutive Odds",
+      "slug": "three-consecutive-odds",
+      "problemName": "1550-three-consecutive-odds",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/three-consecutive-odds/",
+      "folderPath": "mycode/1550-three-consecutive-odds/",
+      "readmePath": "mycode/1550-three-consecutive-odds/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1550-three-consecutive-odds.cpp",
+          "path": "mycode/1550-three-consecutive-odds/1550-three-consecutive-odds.cpp",
+          "sha": "5b45bc5355c3e06864b2a62e8c3a4c0e829680d2",
+          "lastSyncedAt": "2026-12-21T07:12:03.128Z"
         }
       ]
     },
