@@ -5,8 +5,28 @@
     "name": "Bracket Sequences",
     "tagId": "122055"
   },
-  "updatedAt": "2026-12-21T06:53:54.613Z",
+  "updatedAt": "2026-12-21T06:54:11.051Z",
   "problems": [
+    {
+      "frontendId": "22",
+      "title": "Generate Parentheses",
+      "slug": "generate-parentheses",
+      "problemName": "0022-generate-parentheses",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/generate-parentheses/",
+      "folderPath": "mycode/0022-generate-parentheses/",
+      "readmePath": "mycode/0022-generate-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0022-generate-parentheses.cpp",
+          "path": "mycode/0022-generate-parentheses/0022-generate-parentheses.cpp",
+          "sha": "ddd63986ded1008ab0e6560c083249b774363809",
+          "lastSyncedAt": "2026-12-21T06:54:11.051Z"
+        }
+      ]
+    },
     {
       "frontendId": "1541",
       "title": "Minimum Insertions to Balance a Parentheses String",
