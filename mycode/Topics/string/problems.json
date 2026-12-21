@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T07:09:41.447Z",
+  "updatedAt": "2026-12-21T07:10:02.084Z",
   "problems": [
     {
       "frontendId": "20",
@@ -404,6 +404,26 @@
           "path": "mycode/2301-match-substring-after-replacement/2301-match-substring-after-replacement.cpp",
           "sha": "259357d153e62f39bacdf1564b1263c1386f06ca",
           "lastSyncedAt": "2026-12-21T06:39:56.583Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2311",
+      "title": "Longest Binary Subsequence Less Than or Equal to K",
+      "slug": "longest-binary-subsequence-less-than-or-equal-to-k",
+      "problemName": "2311-longest-binary-subsequence-less-than-or-equal-to-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-binary-subsequence-less-than-or-equal-to-k/",
+      "folderPath": "mycode/2311-longest-binary-subsequence-less-than-or-equal-to-k/",
+      "readmePath": "mycode/2311-longest-binary-subsequence-less-than-or-equal-to-k/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2311-longest-binary-subsequence-less-than-or-equal-to-k.cpp",
+          "path": "mycode/2311-longest-binary-subsequence-less-than-or-equal-to-k/2311-longest-binary-subsequence-less-than-or-equal-to-k.cpp",
+          "sha": "1b2c1ef5562b7d7be1e8e1412a7f9e504e29375b",
+          "lastSyncedAt": "2026-12-21T07:10:02.084Z"
         }
       ]
     },
