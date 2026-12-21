@@ -5,8 +5,28 @@
     "name": "Monotonic Stack",
     "tagId": "61054"
   },
-  "updatedAt": "2026-12-21T06:46:12.588Z",
+  "updatedAt": "2026-12-21T07:08:41.496Z",
   "problems": [
+    {
+      "frontendId": "42",
+      "title": "Trapping Rain Water",
+      "slug": "trapping-rain-water",
+      "problemName": "0042-trapping-rain-water",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/trapping-rain-water/",
+      "folderPath": "mycode/0042-trapping-rain-water/",
+      "readmePath": "mycode/0042-trapping-rain-water/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0042-trapping-rain-water.cpp",
+          "path": "mycode/0042-trapping-rain-water/0042-trapping-rain-water.cpp",
+          "sha": "41326f69394887a42d8c2116a56e617c522a7e37",
+          "lastSyncedAt": "2026-12-21T07:08:41.496Z"
+        }
+      ]
+    },
     {
       "frontendId": "2104",
       "title": "Sum of Subarray Ranges",
