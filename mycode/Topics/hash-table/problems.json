@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-21T06:42:36.266Z",
+  "updatedAt": "2026-12-21T06:43:34.120Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -84,6 +84,26 @@
           "path": "mycode/2301-match-substring-after-replacement/2301-match-substring-after-replacement.cpp",
           "sha": "259357d153e62f39bacdf1564b1263c1386f06ca",
           "lastSyncedAt": "2026-12-21T06:39:56.583Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3934",
+      "title": "Smallest Unique Subarray",
+      "slug": "smallest-unique-subarray",
+      "problemName": "3934-smallest-unique-subarray",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-unique-subarray/",
+      "folderPath": "mycode/3934-smallest-unique-subarray/",
+      "readmePath": "mycode/3934-smallest-unique-subarray/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3934-smallest-unique-subarray.cpp",
+          "path": "mycode/3934-smallest-unique-subarray/3934-smallest-unique-subarray.cpp",
+          "sha": "5452ed7870100b8e1b542f5f665d1aeee2e5fc7f",
+          "lastSyncedAt": "2026-12-21T06:43:34.120Z"
         }
       ]
     }
