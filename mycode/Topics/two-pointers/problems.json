@@ -5,8 +5,28 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-21T06:56:23.704Z",
+  "updatedAt": "2026-12-21T06:57:24.598Z",
   "problems": [
+    {
+      "frontendId": "15",
+      "title": "3Sum",
+      "slug": "3sum",
+      "problemName": "0015-3sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/3sum/",
+      "folderPath": "mycode/0015-3sum/",
+      "readmePath": "mycode/0015-3sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0015-3sum.cpp",
+          "path": "mycode/0015-3sum/0015-3sum.cpp",
+          "sha": "b11b95ae2508240a4722272db91c143b34fd4bc4",
+          "lastSyncedAt": "2026-12-21T06:57:24.598Z"
+        }
+      ]
+    },
     {
       "frontendId": "234",
       "title": "Palindrome Linked List",
