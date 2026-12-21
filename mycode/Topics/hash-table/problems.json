@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-21T07:05:41.629Z",
+  "updatedAt": "2026-12-21T07:06:00.460Z",
   "problems": [
     {
       "frontendId": "73",
@@ -124,6 +124,26 @@
           "path": "mycode/1357-apply-discount-every-n-orders/1357-apply-discount-every-n-orders.cpp",
           "sha": "21c2bd3e89b4b440f78bdbbeb1f7baf279cade91",
           "lastSyncedAt": "2026-12-21T06:42:36.266Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1394",
+      "title": "Find Lucky Integer in an Array",
+      "slug": "find-lucky-integer-in-an-array",
+      "problemName": "1394-find-lucky-integer-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-lucky-integer-in-an-array/",
+      "folderPath": "mycode/1394-find-lucky-integer-in-an-array/",
+      "readmePath": "mycode/1394-find-lucky-integer-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1394-find-lucky-integer-in-an-array.cpp",
+          "path": "mycode/1394-find-lucky-integer-in-an-array/1394-find-lucky-integer-in-an-array.cpp",
+          "sha": "1053b95adf729d31e8b1fd751a7be93b109ea82a",
+          "lastSyncedAt": "2026-12-21T07:06:00.460Z"
         }
       ]
     },
