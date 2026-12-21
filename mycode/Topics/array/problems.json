@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T06:55:20.429Z",
+  "updatedAt": "2026-12-21T06:56:10.991Z",
   "problems": [
+    {
+      "frontendId": "121",
+      "title": "Best Time to Buy and Sell Stock",
+      "slug": "best-time-to-buy-and-sell-stock",
+      "problemName": "0121-best-time-to-buy-and-sell-stock",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+      "folderPath": "mycode/0121-best-time-to-buy-and-sell-stock/",
+      "readmePath": "mycode/0121-best-time-to-buy-and-sell-stock/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0121-best-time-to-buy-and-sell-stock.cpp",
+          "path": "mycode/0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.cpp",
+          "sha": "e9d8109b11c4e9750a0e22f1aad8f4bbfbb0c6a4",
+          "lastSyncedAt": "2026-12-21T06:56:10.991Z"
+        }
+      ]
+    },
     {
       "frontendId": "453",
       "title": "Minimum Moves to Equal Array Elements",
