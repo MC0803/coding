@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T06:51:40.986Z",
+  "updatedAt": "2026-12-21T06:52:18.008Z",
   "problems": [
     {
       "frontendId": "453",
@@ -644,6 +644,26 @@
           "path": "mycode/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.cpp",
           "sha": "9f41656237b783fca930ce8bd99e1cf059b9e988",
           "lastSyncedAt": "2026-12-21T06:48:17.210Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3551",
+      "title": "Minimum Swaps to Sort by Digit Sum",
+      "slug": "minimum-swaps-to-sort-by-digit-sum",
+      "problemName": "3551-minimum-swaps-to-sort-by-digit-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-swaps-to-sort-by-digit-sum/",
+      "folderPath": "mycode/3551-minimum-swaps-to-sort-by-digit-sum/",
+      "readmePath": "mycode/3551-minimum-swaps-to-sort-by-digit-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3551-minimum-swaps-to-sort-by-digit-sum.cpp",
+          "path": "mycode/3551-minimum-swaps-to-sort-by-digit-sum/3551-minimum-swaps-to-sort-by-digit-sum.cpp",
+          "sha": "a41fd7fc41e180efabad43f4b23fddc0cb235674",
+          "lastSyncedAt": "2026-12-21T06:52:18.008Z"
         }
       ]
     },
