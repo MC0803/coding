@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-21T06:43:34.120Z",
+  "updatedAt": "2026-12-21T06:48:04.082Z",
   "problems": [
     {
       "frontendId": "1201",
@@ -24,6 +24,26 @@
           "path": "mycode/1201-ugly-number-iii/1201-ugly-number-iii.cpp",
           "sha": "be6ac9887cff409a6767e48702f32b2e81c31e1b",
           "lastSyncedAt": "2026-12-21T06:42:01.463Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1385",
+      "title": "Find the Distance Value Between Two Arrays",
+      "slug": "find-the-distance-value-between-two-arrays",
+      "problemName": "1385-find-the-distance-value-between-two-arrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-distance-value-between-two-arrays/",
+      "folderPath": "mycode/1385-find-the-distance-value-between-two-arrays/",
+      "readmePath": "mycode/1385-find-the-distance-value-between-two-arrays/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1385-find-the-distance-value-between-two-arrays.cpp",
+          "path": "mycode/1385-find-the-distance-value-between-two-arrays/1385-find-the-distance-value-between-two-arrays.cpp",
+          "sha": "4be9e211f75e746a67e1a2dc0edd993abd036adb",
+          "lastSyncedAt": "2026-12-21T06:48:04.082Z"
         }
       ]
     },
