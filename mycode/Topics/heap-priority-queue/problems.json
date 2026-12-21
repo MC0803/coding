@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-21T07:04:37.883Z",
+  "updatedAt": "2026-12-21T07:09:28.219Z",
   "problems": [
     {
       "frontendId": "1353",
@@ -64,6 +64,26 @@
           "path": "mycode/1882-process-tasks-using-servers/1882-process-tasks-using-servers.cpp",
           "sha": "78ba190cf512f833930fbabded554cb4d8515a64",
           "lastSyncedAt": "2026-12-21T06:47:41.925Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2099",
+      "title": "Find Subsequence of Length K With the Largest Sum",
+      "slug": "find-subsequence-of-length-k-with-the-largest-sum",
+      "problemName": "2099-find-subsequence-of-length-k-with-the-largest-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-subsequence-of-length-k-with-the-largest-sum/",
+      "folderPath": "mycode/2099-find-subsequence-of-length-k-with-the-largest-sum/",
+      "readmePath": "mycode/2099-find-subsequence-of-length-k-with-the-largest-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2099-find-subsequence-of-length-k-with-the-largest-sum.cpp",
+          "path": "mycode/2099-find-subsequence-of-length-k-with-the-largest-sum/2099-find-subsequence-of-length-k-with-the-largest-sum.cpp",
+          "sha": "c0f5ca2ab56a91602841b2d36702416e410b080e",
+          "lastSyncedAt": "2026-12-21T07:09:28.219Z"
         }
       ]
     },
