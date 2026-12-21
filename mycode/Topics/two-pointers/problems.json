@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-21T07:08:41.496Z",
+  "updatedAt": "2026-12-21T07:09:15.140Z",
   "problems": [
     {
       "frontendId": "11",
@@ -224,6 +224,26 @@
           "path": "mycode/1385-find-the-distance-value-between-two-arrays/1385-find-the-distance-value-between-two-arrays.cpp",
           "sha": "4be9e211f75e746a67e1a2dc0edd993abd036adb",
           "lastSyncedAt": "2026-12-21T06:48:04.082Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1498",
+      "title": "Number of Subsequences That Satisfy the Given Sum Condition",
+      "slug": "number-of-subsequences-that-satisfy-the-given-sum-condition",
+      "problemName": "1498-number-of-subsequences-that-satisfy-the-given-sum-condition",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-subsequences-that-satisfy-the-given-sum-condition/",
+      "folderPath": "mycode/1498-number-of-subsequences-that-satisfy-the-given-sum-condition/",
+      "readmePath": "mycode/1498-number-of-subsequences-that-satisfy-the-given-sum-condition/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1498-number-of-subsequences-that-satisfy-the-given-sum-condition.cpp",
+          "path": "mycode/1498-number-of-subsequences-that-satisfy-the-given-sum-condition/1498-number-of-subsequences-that-satisfy-the-given-sum-condition.cpp",
+          "sha": "2ec80f959ac66916a896f9d3498203e647c246ba",
+          "lastSyncedAt": "2026-12-21T07:09:15.140Z"
         }
       ]
     },
