@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-21T06:36:15.022Z",
+  "updatedAt": "2026-12-21T06:36:41.911Z",
   "problems": [
     {
       "frontendId": "2060",
@@ -24,6 +24,26 @@
           "path": "mycode/2060-check-if-an-original-string-exists-given-two-encoded-strings/2060-check-if-an-original-string-exists-given-two-encoded-strings.cpp",
           "sha": "9be44ae3721aeeb9bc85d4c625cf04a060c08d61",
           "lastSyncedAt": "2026-12-21T06:35:13.738Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2088",
+      "title": "Count Fertile Pyramids in a Land",
+      "slug": "count-fertile-pyramids-in-a-land",
+      "problemName": "2088-count-fertile-pyramids-in-a-land",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/",
+      "folderPath": "mycode/2088-count-fertile-pyramids-in-a-land/",
+      "readmePath": "mycode/2088-count-fertile-pyramids-in-a-land/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2088-count-fertile-pyramids-in-a-land.cpp",
+          "path": "mycode/2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.cpp",
+          "sha": "1af8f69b715cfb216a8b2b8307e36d6af684b1a8",
+          "lastSyncedAt": "2026-12-21T06:36:41.911Z"
         }
       ]
     },
