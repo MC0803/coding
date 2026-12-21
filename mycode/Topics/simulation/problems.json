@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-21T06:39:41.538Z",
+  "updatedAt": "2026-12-21T06:40:56.764Z",
   "problems": [
     {
       "frontendId": "2295",
@@ -24,6 +24,26 @@
           "path": "mycode/2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.cpp",
           "sha": "1347148598bc35af5098c58811019e40ca972234",
           "lastSyncedAt": "2026-12-21T06:39:41.538Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3561",
+      "title": "Resulting String After Adjacent Removals",
+      "slug": "resulting-string-after-adjacent-removals",
+      "problemName": "3561-resulting-string-after-adjacent-removals",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/resulting-string-after-adjacent-removals/",
+      "folderPath": "mycode/3561-resulting-string-after-adjacent-removals/",
+      "readmePath": "mycode/3561-resulting-string-after-adjacent-removals/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3561-resulting-string-after-adjacent-removals.cpp",
+          "path": "mycode/3561-resulting-string-after-adjacent-removals/3561-resulting-string-after-adjacent-removals.cpp",
+          "sha": "dfea9a92d0a51791eb7881e0642b5508b3868e74",
+          "lastSyncedAt": "2026-12-21T06:40:56.764Z"
         }
       ]
     }
