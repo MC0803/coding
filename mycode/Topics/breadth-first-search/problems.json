@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-21T06:50:11.178Z",
+  "updatedAt": "2026-12-21T06:50:26.822Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -44,6 +44,26 @@
           "path": "mycode/1203-sort-items-by-groups-respecting-dependencies/1203-sort-items-by-groups-respecting-dependencies.cpp",
           "sha": "f95308a519a26a4223be1a01b1e8710b9df53dab",
           "lastSyncedAt": "2026-12-21T06:41:16.446Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1254",
+      "title": "Number of Closed Islands",
+      "slug": "number-of-closed-islands",
+      "problemName": "1254-number-of-closed-islands",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-closed-islands/",
+      "folderPath": "mycode/1254-number-of-closed-islands/",
+      "readmePath": "mycode/1254-number-of-closed-islands/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1254-number-of-closed-islands.cpp",
+          "path": "mycode/1254-number-of-closed-islands/1254-number-of-closed-islands.cpp",
+          "sha": "132cb3091932efbdf047c10ed9f1064a9d60d402",
+          "lastSyncedAt": "2026-12-21T06:50:26.822Z"
         }
       ]
     },
