@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-21T07:13:03.637Z",
+  "updatedAt": "2026-12-21T07:13:12.272Z",
   "problems": [
     {
       "frontendId": "11",
@@ -144,6 +144,26 @@
           "path": "mycode/0027-remove-element/0027-remove-element.cpp",
           "sha": "cfc2d278538c7ed36f6c00d6eedacdbcec4a70fc",
           "lastSyncedAt": "2026-12-21T07:12:32.079Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "28",
+      "title": "Find the Index of the First Occurrence in a String",
+      "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+      "problemName": "0028-find-the-index-of-the-first-occurrence-in-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/",
+      "folderPath": "mycode/0028-find-the-index-of-the-first-occurrence-in-a-string/",
+      "readmePath": "mycode/0028-find-the-index-of-the-first-occurrence-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0028-find-the-index-of-the-first-occurrence-in-a-string.cpp",
+          "path": "mycode/0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.cpp",
+          "sha": "c2bd015ca661bdb19e0de1fea0c0e4fc4e722669",
+          "lastSyncedAt": "2026-12-21T07:13:12.272Z"
         }
       ]
     },
