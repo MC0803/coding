@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T06:53:17.078Z",
+  "updatedAt": "2026-12-21T06:53:29.968Z",
   "problems": [
     {
       "frontendId": "453",
@@ -484,6 +484,26 @@
           "path": "mycode/2747-count-zero-request-servers/2747-count-zero-request-servers.cpp",
           "sha": "2d4c0640310b23418e46b5570f4c014a1959dd4b",
           "lastSyncedAt": "2026-12-21T06:47:49.976Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2778",
+      "title": "Sum of Squares of Special Elements ",
+      "slug": "sum-of-squares-of-special-elements",
+      "problemName": "2778-sum-of-squares-of-special-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-squares-of-special-elements/",
+      "folderPath": "mycode/2778-sum-of-squares-of-special-elements/",
+      "readmePath": "mycode/2778-sum-of-squares-of-special-elements/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2778-sum-of-squares-of-special-elements.cpp",
+          "path": "mycode/2778-sum-of-squares-of-special-elements/2778-sum-of-squares-of-special-elements.cpp",
+          "sha": "897b48e411ea89a72300c5a647ed793565bf5fb4",
+          "lastSyncedAt": "2026-12-21T06:53:29.968Z"
         }
       ]
     },
