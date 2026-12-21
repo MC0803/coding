@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "union-find",
+    "name": "Union-Find",
+    "tagId": "23"
+  },
+  "updatedAt": "2026-12-21T06:41:36.276Z",
+  "problems": [
+    {
+      "frontendId": "1202",
+      "title": "Smallest String With Swaps",
+      "slug": "smallest-string-with-swaps",
+      "problemName": "1202-smallest-string-with-swaps",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-string-with-swaps/",
+      "folderPath": "mycode/1202-smallest-string-with-swaps/",
+      "readmePath": "mycode/1202-smallest-string-with-swaps/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1202-smallest-string-with-swaps.cpp",
+          "path": "mycode/1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.cpp",
+          "sha": "a8734048d80eaf6df4287265f6dc72d57cd55ccc",
+          "lastSyncedAt": "2026-12-21T06:41:36.276Z"
+        }
+      ]
+    }
+  ]
+}
