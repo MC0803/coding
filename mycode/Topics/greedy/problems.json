@@ -5,8 +5,28 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-21T06:39:23.098Z",
+  "updatedAt": "2026-12-21T06:40:20.379Z",
   "problems": [
+    {
+      "frontendId": "2086",
+      "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+      "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+      "problemName": "2086-minimum-number-of-food-buckets-to-feed-the-hamsters",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/",
+      "folderPath": "mycode/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/",
+      "readmePath": "mycode/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2086-minimum-number-of-food-buckets-to-feed-the-hamsters.cpp",
+          "path": "mycode/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.cpp",
+          "sha": "a77b721707c12469839e857a3bf7f989a82a758d",
+          "lastSyncedAt": "2026-12-21T06:40:20.379Z"
+        }
+      ]
+    },
     {
       "frontendId": "3732",
       "title": "Maximum Product of Three Elements After One Replacement",
