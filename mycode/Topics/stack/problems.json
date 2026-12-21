@@ -5,8 +5,28 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-21T06:53:54.613Z",
+  "updatedAt": "2026-12-21T06:55:51.319Z",
   "problems": [
+    {
+      "frontendId": "234",
+      "title": "Palindrome Linked List",
+      "slug": "palindrome-linked-list",
+      "problemName": "0234-palindrome-linked-list",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/palindrome-linked-list/",
+      "folderPath": "mycode/0234-palindrome-linked-list/",
+      "readmePath": "mycode/0234-palindrome-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0234-palindrome-linked-list.cpp",
+          "path": "mycode/0234-palindrome-linked-list/0234-palindrome-linked-list.cpp",
+          "sha": "85b798a0fd2a11dae8fb96edd160a5b149e962d6",
+          "lastSyncedAt": "2026-12-21T06:55:51.319Z"
+        }
+      ]
+    },
     {
       "frontendId": "1541",
       "title": "Minimum Insertions to Balance a Parentheses String",
