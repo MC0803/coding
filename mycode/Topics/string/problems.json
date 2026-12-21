@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T07:03:35.011Z",
+  "updatedAt": "2026-12-21T07:04:06.039Z",
   "problems": [
     {
       "frontendId": "20",
@@ -144,6 +144,26 @@
           "path": "mycode/1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.cpp",
           "sha": "a8734048d80eaf6df4287265f6dc72d57cd55ccc",
           "lastSyncedAt": "2026-12-21T06:41:36.276Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1528",
+      "title": "Shuffle String",
+      "slug": "shuffle-string",
+      "problemName": "1528-shuffle-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/shuffle-string/",
+      "folderPath": "mycode/1528-shuffle-string/",
+      "readmePath": "mycode/1528-shuffle-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1528-shuffle-string.cpp",
+          "path": "mycode/1528-shuffle-string/1528-shuffle-string.cpp",
+          "sha": "78534d1f1661eb4ccc4b34f9e0f6d5dc9f657c13",
+          "lastSyncedAt": "2026-12-21T07:04:06.039Z"
         }
       ]
     },
