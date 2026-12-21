@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-21T06:43:13.685Z",
+  "updatedAt": "2026-12-21T06:44:56.383Z",
   "problems": [
     {
       "frontendId": "2060",
@@ -64,6 +64,26 @@
           "path": "mycode/2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.cpp",
           "sha": "1af8f69b715cfb216a8b2b8307e36d6af684b1a8",
           "lastSyncedAt": "2026-12-21T06:39:13.718Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3041",
+      "title": "Maximize Consecutive Elements in an Array After Modification",
+      "slug": "maximize-consecutive-elements-in-an-array-after-modification",
+      "problemName": "3041-maximize-consecutive-elements-in-an-array-after-modification",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/",
+      "folderPath": "mycode/3041-maximize-consecutive-elements-in-an-array-after-modification/",
+      "readmePath": "mycode/3041-maximize-consecutive-elements-in-an-array-after-modification/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3041-maximize-consecutive-elements-in-an-array-after-modification.cpp",
+          "path": "mycode/3041-maximize-consecutive-elements-in-an-array-after-modification/3041-maximize-consecutive-elements-in-an-array-after-modification.cpp",
+          "sha": "9669c655934723e3c0af7665cb8e944ea32e1f42",
+          "lastSyncedAt": "2026-12-21T06:44:56.383Z"
         }
       ]
     },
