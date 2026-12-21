@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-21T07:01:25.094Z",
+  "updatedAt": "2026-12-21T07:02:21.900Z",
   "problems": [
     {
       "frontendId": "11",
@@ -144,6 +144,26 @@
           "path": "mycode/2897-apply-operations-on-array-to-maximize-sum-of-squares/2897-apply-operations-on-array-to-maximize-sum-of-squares.cpp",
           "sha": "55edbffd5f250625fc69380e2d29978714d17f20",
           "lastSyncedAt": "2026-12-21T06:53:17.078Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3440",
+      "title": "Reschedule Meetings for Maximum Free Time II",
+      "slug": "reschedule-meetings-for-maximum-free-time-ii",
+      "problemName": "3440-reschedule-meetings-for-maximum-free-time-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reschedule-meetings-for-maximum-free-time-ii/",
+      "folderPath": "mycode/3440-reschedule-meetings-for-maximum-free-time-ii/",
+      "readmePath": "mycode/3440-reschedule-meetings-for-maximum-free-time-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3440-reschedule-meetings-for-maximum-free-time-ii.cpp",
+          "path": "mycode/3440-reschedule-meetings-for-maximum-free-time-ii/3440-reschedule-meetings-for-maximum-free-time-ii.cpp",
+          "sha": "bb3f97a7ccb6033e46813950632f8b403164a7c7",
+          "lastSyncedAt": "2026-12-21T07:02:21.900Z"
         }
       ]
     },
