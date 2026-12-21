@@ -5,8 +5,28 @@
     "name": "Quicksort",
     "tagId": "68362"
   },
-  "updatedAt": "2026-12-21T06:58:36.116Z",
+  "updatedAt": "2026-12-21T07:00:11.805Z",
   "problems": [
+    {
+      "frontendId": "56",
+      "title": "Merge Intervals",
+      "slug": "merge-intervals",
+      "problemName": "0056-merge-intervals",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-intervals/",
+      "folderPath": "mycode/0056-merge-intervals/",
+      "readmePath": "mycode/0056-merge-intervals/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0056-merge-intervals.cpp",
+          "path": "mycode/0056-merge-intervals/0056-merge-intervals.cpp",
+          "sha": "c99755905405b582f402275fa20e235c54560cf9",
+          "lastSyncedAt": "2026-12-21T07:00:11.805Z"
+        }
+      ]
+    },
     {
       "frontendId": "75",
       "title": "Sort Colors",
