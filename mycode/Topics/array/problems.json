@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T06:50:56.643Z",
+  "updatedAt": "2026-12-21T06:51:02.872Z",
   "problems": [
     {
       "frontendId": "453",
@@ -824,6 +824,26 @@
           "path": "mycode/3934-smallest-unique-subarray/3934-smallest-unique-subarray.cpp",
           "sha": "5452ed7870100b8e1b542f5f665d1aeee2e5fc7f",
           "lastSyncedAt": "2026-12-21T06:43:34.120Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3942",
+      "title": "Minimum Operations to Sort a Permutation",
+      "slug": "minimum-operations-to-sort-a-permutation",
+      "problemName": "3942-minimum-operations-to-sort-a-permutation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-sort-a-permutation/",
+      "folderPath": "mycode/3942-minimum-operations-to-sort-a-permutation/",
+      "readmePath": "mycode/3942-minimum-operations-to-sort-a-permutation/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3942-minimum-operations-to-sort-a-permutation.cpp",
+          "path": "mycode/3942-minimum-operations-to-sort-a-permutation/3942-minimum-operations-to-sort-a-permutation.cpp",
+          "sha": "e46c2bdb998c13859934359d9450d058a5b32c7f",
+          "lastSyncedAt": "2026-12-21T06:51:02.872Z"
         }
       ]
     },
