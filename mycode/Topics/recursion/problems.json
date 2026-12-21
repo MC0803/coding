@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-21T06:57:00.683Z",
+  "updatedAt": "2026-12-21T07:07:22.398Z",
   "problems": [
     {
       "frontendId": "50",
@@ -64,6 +64,26 @@
           "path": "mycode/0234-palindrome-linked-list/0234-palindrome-linked-list.cpp",
           "sha": "85b798a0fd2a11dae8fb96edd160a5b149e962d6",
           "lastSyncedAt": "2026-12-21T06:55:51.319Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3307",
+      "title": "Find the K-th Character in String Game II",
+      "slug": "find-the-k-th-character-in-string-game-ii",
+      "problemName": "3307-find-the-k-th-character-in-string-game-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-k-th-character-in-string-game-ii/",
+      "folderPath": "mycode/3307-find-the-k-th-character-in-string-game-ii/",
+      "readmePath": "mycode/3307-find-the-k-th-character-in-string-game-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "3307-find-the-k-th-character-in-string-game-ii.py",
+          "path": "mycode/3307-find-the-k-th-character-in-string-game-ii/3307-find-the-k-th-character-in-string-game-ii.py",
+          "sha": "59e999c03daecad2d9f7b87e705e525ffd2bd07d",
+          "lastSyncedAt": "2026-12-21T07:07:22.398Z"
         }
       ]
     }
