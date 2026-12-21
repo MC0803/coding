@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T06:39:19.559Z",
+  "updatedAt": "2026-12-21T06:39:33.903Z",
   "problems": [
     {
       "frontendId": "1844",
@@ -64,6 +64,26 @@
           "path": "mycode/2060-check-if-an-original-string-exists-given-two-encoded-strings/2060-check-if-an-original-string-exists-given-two-encoded-strings.cpp",
           "sha": "9be44ae3721aeeb9bc85d4c625cf04a060c08d61",
           "lastSyncedAt": "2026-12-21T06:38:18.029Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3983",
+      "title": "Subsequence After One Replacement",
+      "slug": "subsequence-after-one-replacement",
+      "problemName": "3983-subsequence-after-one-replacement",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsequence-after-one-replacement/",
+      "folderPath": "mycode/3983-subsequence-after-one-replacement/",
+      "readmePath": "mycode/3983-subsequence-after-one-replacement/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3983-subsequence-after-one-replacement.cpp",
+          "path": "mycode/3983-subsequence-after-one-replacement/3983-subsequence-after-one-replacement.cpp",
+          "sha": "6133c1039bfe2161001f9648bb1259031d1c032c",
+          "lastSyncedAt": "2026-12-21T06:39:33.903Z"
         }
       ]
     }
