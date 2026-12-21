@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "prefix-sum",
+    "name": "Prefix Sum",
+    "tagId": "61068"
+  },
+  "updatedAt": "2026-12-21T06:35:49.196Z",
+  "problems": [
+    {
+      "frontendId": "3500",
+      "title": "Minimum Cost to Divide Array Into Subarrays",
+      "slug": "minimum-cost-to-divide-array-into-subarrays",
+      "problemName": "3500-minimum-cost-to-divide-array-into-subarrays",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/",
+      "folderPath": "mycode/3500-minimum-cost-to-divide-array-into-subarrays/",
+      "readmePath": "mycode/3500-minimum-cost-to-divide-array-into-subarrays/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3500-minimum-cost-to-divide-array-into-subarrays.cpp",
+          "path": "mycode/3500-minimum-cost-to-divide-array-into-subarrays/3500-minimum-cost-to-divide-array-into-subarrays.cpp",
+          "sha": "ed07f8164db4b5d410a49082af3cb5d311eb5f34",
+          "lastSyncedAt": "2026-12-21T06:35:49.196Z"
+        }
+      ]
+    }
+  ]
+}
