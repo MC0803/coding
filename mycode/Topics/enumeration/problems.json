@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-21T06:43:56.487Z",
+  "updatedAt": "2026-12-21T06:51:16.190Z",
   "problems": [
     {
       "frontendId": "3411",
@@ -44,6 +44,26 @@
           "path": "mycode/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/3872-longest-arithmetic-sequence-after-changing-at-most-one-element.cpp",
           "sha": "cf0d04b6c9819445d8e1846182f047f1c6d1fa8e",
           "lastSyncedAt": "2026-12-21T06:38:51.988Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3886",
+      "title": "Sum of Sortable Integers",
+      "slug": "sum-of-sortable-integers",
+      "problemName": "3886-sum-of-sortable-integers",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-sortable-integers/",
+      "folderPath": "mycode/3886-sum-of-sortable-integers/",
+      "readmePath": "mycode/3886-sum-of-sortable-integers/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3886-sum-of-sortable-integers.cpp",
+          "path": "mycode/3886-sum-of-sortable-integers/3886-sum-of-sortable-integers.cpp",
+          "sha": "c948cbe6b0ee6275f77290d0882797fc63dcbe0a",
+          "lastSyncedAt": "2026-12-21T06:51:16.190Z"
         }
       ]
     }
