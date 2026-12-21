@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T07:05:30.108Z",
+  "updatedAt": "2026-12-21T07:05:41.629Z",
   "problems": [
     {
       "frontendId": "11",
@@ -604,6 +604,26 @@
           "path": "mycode/1752-check-if-array-is-sorted-and-rotated/1752-check-if-array-is-sorted-and-rotated.cpp",
           "sha": "283809ea3f24296232f89b23e3f076387a3a0549",
           "lastSyncedAt": "2026-12-21T06:50:56.643Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1865",
+      "title": "Finding Pairs With a Certain Sum",
+      "slug": "finding-pairs-with-a-certain-sum",
+      "problemName": "1865-finding-pairs-with-a-certain-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/finding-pairs-with-a-certain-sum/",
+      "folderPath": "mycode/1865-finding-pairs-with-a-certain-sum/",
+      "readmePath": "mycode/1865-finding-pairs-with-a-certain-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1865-finding-pairs-with-a-certain-sum.cpp",
+          "path": "mycode/1865-finding-pairs-with-a-certain-sum/1865-finding-pairs-with-a-certain-sum.cpp",
+          "sha": "7d481a9f8006ad7323dda13703adb38a1546804a",
+          "lastSyncedAt": "2026-12-21T07:05:41.629Z"
         }
       ]
     },
