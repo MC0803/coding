@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-21T06:48:04.082Z",
+  "updatedAt": "2026-12-21T06:51:29.837Z",
   "problems": [
     {
       "frontendId": "1201",
@@ -44,6 +44,26 @@
           "path": "mycode/1385-find-the-distance-value-between-two-arrays/1385-find-the-distance-value-between-two-arrays.cpp",
           "sha": "4be9e211f75e746a67e1a2dc0edd993abd036adb",
           "lastSyncedAt": "2026-12-21T06:48:04.082Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2089",
+      "title": "Find Target Indices After Sorting Array",
+      "slug": "find-target-indices-after-sorting-array",
+      "problemName": "2089-find-target-indices-after-sorting-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-target-indices-after-sorting-array/",
+      "folderPath": "mycode/2089-find-target-indices-after-sorting-array/",
+      "readmePath": "mycode/2089-find-target-indices-after-sorting-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2089-find-target-indices-after-sorting-array.cpp",
+          "path": "mycode/2089-find-target-indices-after-sorting-array/2089-find-target-indices-after-sorting-array.cpp",
+          "sha": "d039b64e51d7a029ec92cd91dd0c9bb8b93ad7e5",
+          "lastSyncedAt": "2026-12-21T06:51:29.837Z"
         }
       ]
     },
