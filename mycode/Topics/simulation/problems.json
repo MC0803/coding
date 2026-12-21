@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-21T07:07:34.285Z",
+  "updatedAt": "2026-12-21T07:08:21.616Z",
   "problems": [
     {
       "frontendId": "54",
@@ -124,6 +124,26 @@
           "path": "mycode/2022-convert-1d-array-into-2d-array/2022-convert-1d-array-into-2d-array.cpp",
           "sha": "58b2118c426c6ec6de7301d80eb30087c7519c16",
           "lastSyncedAt": "2026-12-21T07:05:12.319Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2161",
+      "title": "Partition Array According to Given Pivot",
+      "slug": "partition-array-according-to-given-pivot",
+      "problemName": "2161-partition-array-according-to-given-pivot",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/partition-array-according-to-given-pivot/",
+      "folderPath": "mycode/2161-partition-array-according-to-given-pivot/",
+      "readmePath": "mycode/2161-partition-array-according-to-given-pivot/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2161-partition-array-according-to-given-pivot.cpp",
+          "path": "mycode/2161-partition-array-according-to-given-pivot/2161-partition-array-according-to-given-pivot.cpp",
+          "sha": "51f76fb1b100ab6c30d2ffc4979103d1ed2f1bbc",
+          "lastSyncedAt": "2026-12-21T07:08:21.616Z"
         }
       ]
     },
