@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-21T06:37:00.566Z",
+  "updatedAt": "2026-12-21T06:39:23.098Z",
   "problems": [
     {
       "frontendId": "3732",
@@ -23,7 +23,7 @@
           "filename": "3732-maximum-product-of-three-elements-after-one-replacement.cpp",
           "path": "mycode/3732-maximum-product-of-three-elements-after-one-replacement/3732-maximum-product-of-three-elements-after-one-replacement.cpp",
           "sha": "b467e7966c7bb76e96846ee4e0844fa26cd068fb",
-          "lastSyncedAt": "2026-12-21T06:37:00.566Z"
+          "lastSyncedAt": "2026-12-21T06:39:23.098Z"
         }
       ]
     }
