@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-21T06:44:56.383Z",
+  "updatedAt": "2026-12-21T06:45:24.886Z",
   "problems": [
     {
       "frontendId": "2060",
@@ -64,6 +64,26 @@
           "path": "mycode/2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.cpp",
           "sha": "1af8f69b715cfb216a8b2b8307e36d6af684b1a8",
           "lastSyncedAt": "2026-12-21T06:39:13.718Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2911",
+      "title": "Minimum Changes to Make K Semi-palindromes",
+      "slug": "minimum-changes-to-make-k-semi-palindromes",
+      "problemName": "2911-minimum-changes-to-make-k-semi-palindromes",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-changes-to-make-k-semi-palindromes/",
+      "folderPath": "mycode/2911-minimum-changes-to-make-k-semi-palindromes/",
+      "readmePath": "mycode/2911-minimum-changes-to-make-k-semi-palindromes/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2911-minimum-changes-to-make-k-semi-palindromes.cpp",
+          "path": "mycode/2911-minimum-changes-to-make-k-semi-palindromes/2911-minimum-changes-to-make-k-semi-palindromes.cpp",
+          "sha": "27b015034cb1c0f718213be216bad686feec5213",
+          "lastSyncedAt": "2026-12-21T06:45:24.886Z"
         }
       ]
     },
