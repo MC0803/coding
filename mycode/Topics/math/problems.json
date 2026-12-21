@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-21T07:07:22.398Z",
+  "updatedAt": "2026-12-21T07:07:34.285Z",
   "problems": [
     {
       "frontendId": "29",
@@ -324,6 +324,26 @@
           "path": "mycode/2965-find-missing-and-repeated-values/2965-find-missing-and-repeated-values.cpp",
           "sha": "81b0546079a08bf48e864b30091c14b22e00e05d",
           "lastSyncedAt": "2026-12-21T06:59:30.664Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3304",
+      "title": "Find the K-th Character in String Game I",
+      "slug": "find-the-k-th-character-in-string-game-i",
+      "problemName": "3304-find-the-k-th-character-in-string-game-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-k-th-character-in-string-game-i/",
+      "folderPath": "mycode/3304-find-the-k-th-character-in-string-game-i/",
+      "readmePath": "mycode/3304-find-the-k-th-character-in-string-game-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3304-find-the-k-th-character-in-string-game-i.cpp",
+          "path": "mycode/3304-find-the-k-th-character-in-string-game-i/3304-find-the-k-th-character-in-string-game-i.cpp",
+          "sha": "1990f4a70a7b69359d3e8ba14aed6b9c38201b4b",
+          "lastSyncedAt": "2026-12-21T07:07:34.285Z"
         }
       ]
     },
