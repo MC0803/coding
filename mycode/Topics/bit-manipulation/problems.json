@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-21T07:00:50.879Z",
+  "updatedAt": "2026-12-21T07:02:04.573Z",
   "problems": [
     {
       "frontendId": "29",
@@ -24,6 +24,26 @@
           "path": "mycode/0029-divide-two-integers/0029-divide-two-integers.cpp",
           "sha": "92ad1612f8bcd842cfb68d485e411f689b8e0502",
           "lastSyncedAt": "2026-12-21T07:00:25.714Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "67",
+      "title": "Add Binary",
+      "slug": "add-binary",
+      "problemName": "0067-add-binary",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/add-binary/",
+      "folderPath": "mycode/0067-add-binary/",
+      "readmePath": "mycode/0067-add-binary/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0067-add-binary.cpp",
+          "path": "mycode/0067-add-binary/0067-add-binary.cpp",
+          "sha": "19c88f4bad4016b59ff6dc13f6e72e0c5eca249b",
+          "lastSyncedAt": "2026-12-21T07:02:04.573Z"
         }
       ]
     },
