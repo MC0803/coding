@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T07:08:00.066Z",
+  "updatedAt": "2026-12-21T07:08:15.694Z",
   "problems": [
     {
       "frontendId": "20",
@@ -484,6 +484,26 @@
           "path": "mycode/3248-snake-in-matrix/3248-snake-in-matrix.cpp",
           "sha": "02707cb2e499052f37902e7d626b2da76d86e53f",
           "lastSyncedAt": "2026-12-21T07:06:39.769Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3330",
+      "title": "Find the Original Typed String I",
+      "slug": "find-the-original-typed-string-i",
+      "problemName": "3330-find-the-original-typed-string-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-original-typed-string-i/",
+      "folderPath": "mycode/3330-find-the-original-typed-string-i/",
+      "readmePath": "mycode/3330-find-the-original-typed-string-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3330-find-the-original-typed-string-i.cpp",
+          "path": "mycode/3330-find-the-original-typed-string-i/3330-find-the-original-typed-string-i.cpp",
+          "sha": "02ef858c1d3d1aefaa1e1e3ebc3f2a690cb41ab8",
+          "lastSyncedAt": "2026-12-21T07:08:15.694Z"
         }
       ]
     },
