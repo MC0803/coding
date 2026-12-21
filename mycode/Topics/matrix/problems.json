@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-21T06:58:20.258Z",
+  "updatedAt": "2026-12-21T06:59:30.664Z",
   "problems": [
     {
       "frontendId": "73",
@@ -124,6 +124,26 @@
           "path": "mycode/2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.cpp",
           "sha": "1af8f69b715cfb216a8b2b8307e36d6af684b1a8",
           "lastSyncedAt": "2026-12-21T06:39:13.718Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2965",
+      "title": "Find Missing and Repeated Values",
+      "slug": "find-missing-and-repeated-values",
+      "problemName": "2965-find-missing-and-repeated-values",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-missing-and-repeated-values/",
+      "folderPath": "mycode/2965-find-missing-and-repeated-values/",
+      "readmePath": "mycode/2965-find-missing-and-repeated-values/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2965-find-missing-and-repeated-values.cpp",
+          "path": "mycode/2965-find-missing-and-repeated-values/2965-find-missing-and-repeated-values.cpp",
+          "sha": "81b0546079a08bf48e864b30091c14b22e00e05d",
+          "lastSyncedAt": "2026-12-21T06:59:30.664Z"
         }
       ]
     },
