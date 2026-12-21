@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-21T06:48:34.218Z",
+  "updatedAt": "2026-12-21T06:48:41.791Z",
   "problems": [
+    {
+      "frontendId": "462",
+      "title": "Minimum Moves to Equal Array Elements II",
+      "slug": "minimum-moves-to-equal-array-elements-ii",
+      "problemName": "0462-minimum-moves-to-equal-array-elements-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/",
+      "folderPath": "mycode/0462-minimum-moves-to-equal-array-elements-ii/",
+      "readmePath": "mycode/0462-minimum-moves-to-equal-array-elements-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0462-minimum-moves-to-equal-array-elements-ii.cpp",
+          "path": "mycode/0462-minimum-moves-to-equal-array-elements-ii/0462-minimum-moves-to-equal-array-elements-ii.cpp",
+          "sha": "d00fe91c2d3a0fbb1860c14fb5fc697dfd18bffe",
+          "lastSyncedAt": "2026-12-21T06:48:41.791Z"
+        }
+      ]
+    },
     {
       "frontendId": "1201",
       "title": "Ugly Number III",
