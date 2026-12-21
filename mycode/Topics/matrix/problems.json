@@ -5,8 +5,28 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-21T06:39:13.718Z",
+  "updatedAt": "2026-12-21T06:47:19.879Z",
   "problems": [
+    {
+      "frontendId": "1267",
+      "title": "Count Servers that Communicate",
+      "slug": "count-servers-that-communicate",
+      "problemName": "1267-count-servers-that-communicate",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-servers-that-communicate/",
+      "folderPath": "mycode/1267-count-servers-that-communicate/",
+      "readmePath": "mycode/1267-count-servers-that-communicate/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1267-count-servers-that-communicate.cpp",
+          "path": "mycode/1267-count-servers-that-communicate/1267-count-servers-that-communicate.cpp",
+          "sha": "c130040b79953060535e5c655d2f7bc517dac17c",
+          "lastSyncedAt": "2026-12-21T06:47:19.879Z"
+        }
+      ]
+    },
     {
       "frontendId": "1992",
       "title": "Find All Groups of Farmland",
