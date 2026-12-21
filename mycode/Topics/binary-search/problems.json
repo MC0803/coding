@@ -5,8 +5,28 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-21T06:53:38.771Z",
+  "updatedAt": "2026-12-21T06:56:44.788Z",
   "problems": [
+    {
+      "frontendId": "69",
+      "title": "Sqrt(x)",
+      "slug": "sqrtx",
+      "problemName": "0069-sqrtx",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sqrtx/",
+      "folderPath": "mycode/0069-sqrtx/",
+      "readmePath": "mycode/0069-sqrtx/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0069-sqrtx.cpp",
+          "path": "mycode/0069-sqrtx/0069-sqrtx.cpp",
+          "sha": "bdfdccca03a10b1d913dcc91ed47ff915205331b",
+          "lastSyncedAt": "2026-12-21T06:56:44.788Z"
+        }
+      ]
+    },
     {
       "frontendId": "1201",
       "title": "Ugly Number III",
