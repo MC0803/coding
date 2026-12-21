@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-21T06:51:40.986Z",
+  "updatedAt": "2026-12-21T06:52:57.075Z",
   "problems": [
     {
       "frontendId": "453",
@@ -204,6 +204,26 @@
           "path": "mycode/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.cpp",
           "sha": "9f41656237b783fca930ce8bd99e1cf059b9e988",
           "lastSyncedAt": "2026-12-21T06:48:17.210Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3723",
+      "title": "Maximize Sum of Squares of Digits",
+      "slug": "maximize-sum-of-squares-of-digits",
+      "problemName": "3723-maximize-sum-of-squares-of-digits",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximize-sum-of-squares-of-digits/",
+      "folderPath": "mycode/3723-maximize-sum-of-squares-of-digits/",
+      "readmePath": "mycode/3723-maximize-sum-of-squares-of-digits/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3723-maximize-sum-of-squares-of-digits.cpp",
+          "path": "mycode/3723-maximize-sum-of-squares-of-digits/3723-maximize-sum-of-squares-of-digits.cpp",
+          "sha": "83b545d46269d61bfd35346f09783439140c9e3d",
+          "lastSyncedAt": "2026-12-21T06:52:57.075Z"
         }
       ]
     },
