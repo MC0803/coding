@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-21T07:01:42.077Z",
+  "updatedAt": "2026-12-21T07:02:51.304Z",
   "problems": [
     {
       "frontendId": "73",
@@ -64,6 +64,26 @@
           "path": "mycode/0242-valid-anagram/0242-valid-anagram.cpp",
           "sha": "989dd6280caac56f35bf23061d4f1fb054fdd2f7",
           "lastSyncedAt": "2026-12-21T06:57:39.997Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "645",
+      "title": "Set Mismatch",
+      "slug": "set-mismatch",
+      "problemName": "0645-set-mismatch",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/set-mismatch/",
+      "folderPath": "mycode/0645-set-mismatch/",
+      "readmePath": "mycode/0645-set-mismatch/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0645-set-mismatch.cpp",
+          "path": "mycode/0645-set-mismatch/0645-set-mismatch.cpp",
+          "sha": "0d2fcf1cecb7d6d61d6c2f83e463e8281c7da98b",
+          "lastSyncedAt": "2026-12-21T07:02:51.304Z"
         }
       ]
     },
