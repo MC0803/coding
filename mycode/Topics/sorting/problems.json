@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-21T06:58:36.116Z",
+  "updatedAt": "2026-12-21T06:59:47.877Z",
   "problems": [
     {
       "frontendId": "15",
@@ -44,6 +44,26 @@
           "path": "mycode/0075-sort-colors/0075-sort-colors.cpp",
           "sha": "f8b9f1fd26932d60a608c35a249e5bbff2063acb",
           "lastSyncedAt": "2026-12-21T06:58:36.116Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "mycode/0169-majority-element/",
+      "readmePath": "mycode/0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0169-majority-element.cpp",
+          "path": "mycode/0169-majority-element/0169-majority-element.cpp",
+          "sha": "c9f2dc36d95ff91bcf96b5e3b6ad7aa189689e9a",
+          "lastSyncedAt": "2026-12-21T06:59:47.877Z"
         }
       ]
     },
