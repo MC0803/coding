@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T06:39:41.538Z",
+  "updatedAt": "2026-12-21T06:39:56.583Z",
   "problems": [
     {
       "frontendId": "1961",
@@ -104,6 +104,26 @@
           "path": "mycode/2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.cpp",
           "sha": "1347148598bc35af5098c58811019e40ca972234",
           "lastSyncedAt": "2026-12-21T06:39:41.538Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2301",
+      "title": "Match Substring After Replacement",
+      "slug": "match-substring-after-replacement",
+      "problemName": "2301-match-substring-after-replacement",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/match-substring-after-replacement/",
+      "folderPath": "mycode/2301-match-substring-after-replacement/",
+      "readmePath": "mycode/2301-match-substring-after-replacement/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2301-match-substring-after-replacement.cpp",
+          "path": "mycode/2301-match-substring-after-replacement/2301-match-substring-after-replacement.cpp",
+          "sha": "259357d153e62f39bacdf1564b1263c1386f06ca",
+          "lastSyncedAt": "2026-12-21T06:39:56.583Z"
         }
       ]
     },
