@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T06:42:36.266Z",
+  "updatedAt": "2026-12-21T06:42:59.203Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -284,6 +284,26 @@
           "path": "mycode/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/3872-longest-arithmetic-sequence-after-changing-at-most-one-element.cpp",
           "sha": "cf0d04b6c9819445d8e1846182f047f1c6d1fa8e",
           "lastSyncedAt": "2026-12-21T06:38:51.988Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3947",
+      "title": "Maximum Number of Items From Sale II",
+      "slug": "maximum-number-of-items-from-sale-ii",
+      "problemName": "3947-maximum-number-of-items-from-sale-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/",
+      "folderPath": "mycode/3947-maximum-number-of-items-from-sale-ii/",
+      "readmePath": "mycode/3947-maximum-number-of-items-from-sale-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3947-maximum-number-of-items-from-sale-ii.cpp",
+          "path": "mycode/3947-maximum-number-of-items-from-sale-ii/3947-maximum-number-of-items-from-sale-ii.cpp",
+          "sha": "5b63124a65efa79d222d43fd73e538dfb1870fbe",
+          "lastSyncedAt": "2026-12-21T06:42:59.203Z"
         }
       ]
     }
