@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-21T07:04:55.256Z",
+  "updatedAt": "2026-12-21T07:07:22.398Z",
   "problems": [
     {
       "frontendId": "29",
@@ -324,6 +324,26 @@
           "path": "mycode/2965-find-missing-and-repeated-values/2965-find-missing-and-repeated-values.cpp",
           "sha": "81b0546079a08bf48e864b30091c14b22e00e05d",
           "lastSyncedAt": "2026-12-21T06:59:30.664Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3307",
+      "title": "Find the K-th Character in String Game II",
+      "slug": "find-the-k-th-character-in-string-game-ii",
+      "problemName": "3307-find-the-k-th-character-in-string-game-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-k-th-character-in-string-game-ii/",
+      "folderPath": "mycode/3307-find-the-k-th-character-in-string-game-ii/",
+      "readmePath": "mycode/3307-find-the-k-th-character-in-string-game-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "3307-find-the-k-th-character-in-string-game-ii.py",
+          "path": "mycode/3307-find-the-k-th-character-in-string-game-ii/3307-find-the-k-th-character-in-string-game-ii.py",
+          "sha": "59e999c03daecad2d9f7b87e705e525ffd2bd07d",
+          "lastSyncedAt": "2026-12-21T07:07:22.398Z"
         }
       ]
     },
