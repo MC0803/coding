@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-22T16:03:50.860Z",
+  "updatedAt": "2026-12-22T16:06:50.201Z",
   "problems": [
     {
       "frontendId": "22",
@@ -523,7 +523,7 @@
           "filename": "3946-maximum-number-of-items-from-sale-i.cpp",
           "path": "mycode/3946-maximum-number-of-items-from-sale-i/3946-maximum-number-of-items-from-sale-i.cpp",
           "sha": "ae34651402a4fd13b8d429416cbf4a39b942cbf0",
-          "lastSyncedAt": "2026-12-21T06:43:13.685Z"
+          "lastSyncedAt": "2026-12-22T16:06:50.201Z"
         }
       ]
     }
