@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-22T16:09:11.976Z",
+  "updatedAt": "2026-12-22T16:12:09.623Z",
   "problems": [
     {
       "frontendId": "11",
@@ -343,7 +343,7 @@
           "filename": "1385-find-the-distance-value-between-two-arrays.cpp",
           "path": "mycode/1385-find-the-distance-value-between-two-arrays/1385-find-the-distance-value-between-two-arrays.cpp",
           "sha": "4be9e211f75e746a67e1a2dc0edd993abd036adb",
-          "lastSyncedAt": "2026-12-21T06:48:04.082Z"
+          "lastSyncedAt": "2026-12-22T16:12:09.623Z"
         }
       ]
     },
