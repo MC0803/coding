@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-22T16:11:43.124Z",
+  "updatedAt": "2026-12-22T16:12:33.334Z",
   "problems": [
     {
       "frontendId": "73",
@@ -503,7 +503,7 @@
           "filename": "3505-minimum-operations-to-make-elements-within-k-subarrays-equal.cpp",
           "path": "mycode/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.cpp",
           "sha": "9f41656237b783fca930ce8bd99e1cf059b9e988",
-          "lastSyncedAt": "2026-12-21T06:48:17.210Z"
+          "lastSyncedAt": "2026-12-22T16:12:33.334Z"
         }
       ]
     },
