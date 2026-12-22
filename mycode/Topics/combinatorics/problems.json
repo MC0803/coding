@@ -5,7 +5,7 @@
     "name": "Combinatorics",
     "tagId": "61056"
   },
-  "updatedAt": "2026-12-21T06:51:40.986Z",
+  "updatedAt": "2026-12-22T16:05:39.625Z",
   "problems": [
     {
       "frontendId": "1201",
@@ -23,7 +23,7 @@
           "filename": "1201-ugly-number-iii.cpp",
           "path": "mycode/1201-ugly-number-iii/1201-ugly-number-iii.cpp",
           "sha": "be6ac9887cff409a6767e48702f32b2e81c31e1b",
-          "lastSyncedAt": "2026-12-21T06:42:01.463Z"
+          "lastSyncedAt": "2026-12-22T16:05:39.625Z"
         }
       ]
     },
