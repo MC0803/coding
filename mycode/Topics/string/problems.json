@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-23T07:22:02.893Z",
+  "updatedAt": "2026-12-23T07:22:38.426Z",
   "problems": [
     {
       "frontendId": "20",
@@ -404,6 +404,26 @@
           "path": "mycode/2243-calculate-digit-sum-of-a-string/2243-calculate-digit-sum-of-a-string.cpp",
           "sha": "95ad0391f54dfb01984560aeb94087d02e5cfa36",
           "lastSyncedAt": "2026-12-22T16:09:24.310Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2262",
+      "title": "Total Appeal of A String",
+      "slug": "total-appeal-of-a-string",
+      "problemName": "2262-total-appeal-of-a-string",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/total-appeal-of-a-string/",
+      "folderPath": "mycode/2262-total-appeal-of-a-string/",
+      "readmePath": "mycode/2262-total-appeal-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2262-total-appeal-of-a-string.cpp",
+          "path": "mycode/2262-total-appeal-of-a-string/2262-total-appeal-of-a-string.cpp",
+          "sha": "e9f15e40b947b4d5eb1426e951f4ddaee24961db",
+          "lastSyncedAt": "2026-12-23T07:22:38.426Z"
         }
       ]
     },
