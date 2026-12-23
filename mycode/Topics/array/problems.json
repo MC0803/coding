@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-23T07:20:23.125Z",
+  "updatedAt": "2026-12-23T07:20:34.412Z",
   "problems": [
     {
       "frontendId": "11",
@@ -1063,7 +1063,7 @@
           "filename": "1961-check-if-string-is-a-prefix-of-array.cpp",
           "path": "mycode/1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.cpp",
           "sha": "04bc10c476b4b8c2173fb8ac85d6a15b844648e6",
-          "lastSyncedAt": "2026-12-22T16:00:08.457Z"
+          "lastSyncedAt": "2026-12-23T07:20:34.412Z"
         }
       ]
     },
