@@ -5,7 +5,7 @@
     "name": "Li Chao Tree",
     "tagId": "122042"
   },
-  "updatedAt": "2026-12-22T16:00:26.636Z",
+  "updatedAt": "2026-12-23T07:20:43.577Z",
   "problems": [
     {
       "frontendId": "3500",
@@ -23,7 +23,7 @@
           "filename": "3500-minimum-cost-to-divide-array-into-subarrays.cpp",
           "path": "mycode/3500-minimum-cost-to-divide-array-into-subarrays/3500-minimum-cost-to-divide-array-into-subarrays.cpp",
           "sha": "ed07f8164db4b5d410a49082af3cb5d311eb5f34",
-          "lastSyncedAt": "2026-12-22T16:00:26.636Z"
+          "lastSyncedAt": "2026-12-23T07:20:43.577Z"
         }
       ]
     }
