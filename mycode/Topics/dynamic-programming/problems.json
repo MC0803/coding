@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-23T07:21:33.237Z",
+  "updatedAt": "2026-12-23T07:22:38.426Z",
   "problems": [
     {
       "frontendId": "22",
@@ -244,6 +244,26 @@
           "path": "mycode/2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.cpp",
           "sha": "1af8f69b715cfb216a8b2b8307e36d6af684b1a8",
           "lastSyncedAt": "2026-12-23T07:21:33.237Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2262",
+      "title": "Total Appeal of A String",
+      "slug": "total-appeal-of-a-string",
+      "problemName": "2262-total-appeal-of-a-string",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/total-appeal-of-a-string/",
+      "folderPath": "mycode/2262-total-appeal-of-a-string/",
+      "readmePath": "mycode/2262-total-appeal-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2262-total-appeal-of-a-string.cpp",
+          "path": "mycode/2262-total-appeal-of-a-string/2262-total-appeal-of-a-string.cpp",
+          "sha": "e9f15e40b947b4d5eb1426e951f4ddaee24961db",
+          "lastSyncedAt": "2026-12-23T07:22:38.426Z"
         }
       ]
     },
