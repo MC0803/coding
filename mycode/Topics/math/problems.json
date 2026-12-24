@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-23T07:21:45.481Z",
+  "updatedAt": "2026-12-24T05:36:42.313Z",
   "problems": [
     {
       "frontendId": "29",
@@ -124,6 +124,26 @@
           "path": "mycode/0069-sqrtx/0069-sqrtx.cpp",
           "sha": "bdfdccca03a10b1d913dcc91ed47ff915205331b",
           "lastSyncedAt": "2026-12-21T06:56:44.788Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "319",
+      "title": "Bulb Switcher",
+      "slug": "bulb-switcher",
+      "problemName": "0319-bulb-switcher",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/bulb-switcher/",
+      "folderPath": "mycode/0319-bulb-switcher/",
+      "readmePath": "mycode/0319-bulb-switcher/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0319-bulb-switcher.cpp",
+          "path": "mycode/0319-bulb-switcher/0319-bulb-switcher.cpp",
+          "sha": "9082042fe191414a54bfb978d2146ca1522ae76f",
+          "lastSyncedAt": "2026-12-24T05:36:42.313Z"
         }
       ]
     },
