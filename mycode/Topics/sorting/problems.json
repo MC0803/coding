@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-24T05:44:40.032Z",
+  "updatedAt": "2026-12-24T05:45:01.449Z",
   "problems": [
     {
       "frontendId": "15",
@@ -483,7 +483,7 @@
           "filename": "2567-minimum-score-by-changing-two-elements.cpp",
           "path": "mycode/2567-minimum-score-by-changing-two-elements/2567-minimum-score-by-changing-two-elements.cpp",
           "sha": "95a2f6fb8cc89e148550803385631b3977e32fe4",
-          "lastSyncedAt": "2026-12-22T16:08:54.981Z"
+          "lastSyncedAt": "2026-12-24T05:45:01.449Z"
         }
       ]
     },
