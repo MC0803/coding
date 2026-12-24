@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-24T05:44:25.126Z",
+  "updatedAt": "2026-12-24T05:44:54.547Z",
   "problems": [
     {
       "frontendId": "112",
@@ -223,7 +223,7 @@
           "filename": "3331-find-subtree-sizes-after-changes.cpp",
           "path": "mycode/3331-find-subtree-sizes-after-changes/3331-find-subtree-sizes-after-changes.cpp",
           "sha": "bad08b89fd1b1fadd1aec8d195c064b29a02d4da",
-          "lastSyncedAt": "2026-12-24T05:44:25.126Z"
+          "lastSyncedAt": "2026-12-24T05:44:54.547Z"
         }
       ]
     },
