@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-24T05:46:39.552Z",
+  "updatedAt": "2026-12-24T05:46:42.620Z",
   "problems": [
     {
       "frontendId": "29",
@@ -563,7 +563,7 @@
           "filename": "3789-minimum-cost-to-acquire-required-items.cpp",
           "path": "mycode/3789-minimum-cost-to-acquire-required-items/3789-minimum-cost-to-acquire-required-items.cpp",
           "sha": "f0092b7ecb7cee89a7f2a5278e9f52754e182115",
-          "lastSyncedAt": "2026-12-24T05:46:39.552Z"
+          "lastSyncedAt": "2026-12-24T05:46:42.620Z"
         }
       ]
     },
