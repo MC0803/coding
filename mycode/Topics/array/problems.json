@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-24T05:39:00.669Z",
+  "updatedAt": "2026-12-24T05:39:14.464Z",
   "problems": [
     {
       "frontendId": "11",
@@ -1803,7 +1803,7 @@
           "filename": "3500-minimum-cost-to-divide-array-into-subarrays.cpp",
           "path": "mycode/3500-minimum-cost-to-divide-array-into-subarrays/3500-minimum-cost-to-divide-array-into-subarrays.cpp",
           "sha": "ed07f8164db4b5d410a49082af3cb5d311eb5f34",
-          "lastSyncedAt": "2026-12-24T05:37:12.803Z"
+          "lastSyncedAt": "2026-12-24T05:39:14.464Z"
         }
       ]
     },
