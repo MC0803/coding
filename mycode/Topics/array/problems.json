@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-24T05:43:38.517Z",
+  "updatedAt": "2026-12-24T05:43:52.075Z",
   "problems": [
     {
       "frontendId": "11",
@@ -2103,7 +2103,7 @@
           "filename": "3934-smallest-unique-subarray.cpp",
           "path": "mycode/3934-smallest-unique-subarray/3934-smallest-unique-subarray.cpp",
           "sha": "5452ed7870100b8e1b542f5f665d1aeee2e5fc7f",
-          "lastSyncedAt": "2026-12-24T05:43:21.867Z"
+          "lastSyncedAt": "2026-12-24T05:43:52.075Z"
         }
       ]
     },
