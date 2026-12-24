@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-24T05:45:55.724Z",
+  "updatedAt": "2026-12-24T05:45:56.224Z",
   "problems": [
     {
       "frontendId": "11",
@@ -1703,7 +1703,7 @@
           "filename": "3364-minimum-positive-sum-subarray.cpp",
           "path": "mycode/3364-minimum-positive-sum-subarray/3364-minimum-positive-sum-subarray.cpp",
           "sha": "3f618f4f6402cfe7bc07d62c09bcbca998d581d0",
-          "lastSyncedAt": "2026-12-22T16:09:49.173Z"
+          "lastSyncedAt": "2026-12-24T05:45:56.224Z"
         }
       ]
     },
