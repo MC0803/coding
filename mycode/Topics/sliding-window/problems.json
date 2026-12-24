@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-24T05:43:38.517Z",
+  "updatedAt": "2026-12-24T05:44:08.510Z",
   "problems": [
     {
       "frontendId": "594",
@@ -83,7 +83,7 @@
           "filename": "3411-maximum-subarray-with-equal-products.cpp",
           "path": "mycode/3411-maximum-subarray-with-equal-products/3411-maximum-subarray-with-equal-products.cpp",
           "sha": "e3710a7acbbf0818c2b14a6c086c285d102dd373",
-          "lastSyncedAt": "2026-12-24T05:43:38.517Z"
+          "lastSyncedAt": "2026-12-24T05:44:08.510Z"
         }
       ]
     },
