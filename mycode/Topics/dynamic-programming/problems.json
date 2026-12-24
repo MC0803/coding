@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-24T05:45:42.286Z",
+  "updatedAt": "2026-12-24T05:45:42.401Z",
   "problems": [
     {
       "frontendId": "22",
@@ -143,7 +143,7 @@
           "filename": "1524-number-of-sub-arrays-with-odd-sum.cpp",
           "path": "mycode/1524-number-of-sub-arrays-with-odd-sum/1524-number-of-sub-arrays-with-odd-sum.cpp",
           "sha": "4a78436eb417941c4aaee36f42b18ccccdc61fd5",
-          "lastSyncedAt": "2026-12-22T16:09:32.141Z"
+          "lastSyncedAt": "2026-12-24T05:45:42.401Z"
         }
       ]
     },
