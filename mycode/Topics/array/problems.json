@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-24T05:46:11.706Z",
+  "updatedAt": "2026-12-24T05:46:35.119Z",
   "problems": [
     {
       "frontendId": "11",
@@ -1623,7 +1623,7 @@
           "filename": "3105-longest-strictly-increasing-or-strictly-decreasing-subarray.cpp",
           "path": "mycode/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/3105-longest-strictly-increasing-or-strictly-decreasing-subarray.cpp",
           "sha": "b567aa333d2e5492c7142a300d96149d1fcba8b9",
-          "lastSyncedAt": "2026-12-22T16:10:25.692Z"
+          "lastSyncedAt": "2026-12-24T05:46:35.119Z"
         }
       ]
     },
