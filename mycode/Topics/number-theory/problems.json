@@ -5,7 +5,7 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-24T05:42:47.028Z",
+  "updatedAt": "2026-12-24T05:43:38.517Z",
   "problems": [
     {
       "frontendId": "1201",
@@ -63,7 +63,7 @@
           "filename": "3411-maximum-subarray-with-equal-products.cpp",
           "path": "mycode/3411-maximum-subarray-with-equal-products/3411-maximum-subarray-with-equal-products.cpp",
           "sha": "e3710a7acbbf0818c2b14a6c086c285d102dd373",
-          "lastSyncedAt": "2026-12-22T16:07:35.039Z"
+          "lastSyncedAt": "2026-12-24T05:43:38.517Z"
         }
       ]
     }
