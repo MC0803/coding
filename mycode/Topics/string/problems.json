@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-24T05:26:24.723Z",
+  "updatedAt": "2026-12-24T05:27:51.784Z",
   "problems": [
     {
       "frontendId": "20",
@@ -343,7 +343,7 @@
           "filename": "2060-check-if-an-original-string-exists-given-two-encoded-strings.cpp",
           "path": "mycode/2060-check-if-an-original-string-exists-given-two-encoded-strings/2060-check-if-an-original-string-exists-given-two-encoded-strings.cpp",
           "sha": "9be44ae3721aeeb9bc85d4c625cf04a060c08d61",
-          "lastSyncedAt": "2026-12-23T07:23:11.590Z"
+          "lastSyncedAt": "2026-12-24T05:27:51.784Z"
         }
       ]
     },
