@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-24T05:44:40.032Z",
+  "updatedAt": "2026-12-24T05:45:11.948Z",
   "problems": [
     {
       "frontendId": "22",
@@ -343,7 +343,7 @@
           "filename": "3041-maximize-consecutive-elements-in-an-array-after-modification.cpp",
           "path": "mycode/3041-maximize-consecutive-elements-in-an-array-after-modification/3041-maximize-consecutive-elements-in-an-array-after-modification.cpp",
           "sha": "9669c655934723e3c0af7665cb8e944ea32e1f42",
-          "lastSyncedAt": "2026-12-24T05:44:40.032Z"
+          "lastSyncedAt": "2026-12-24T05:45:11.948Z"
         }
       ]
     },
