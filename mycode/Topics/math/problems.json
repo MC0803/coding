@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-24T05:44:08.510Z",
+  "updatedAt": "2026-12-24T05:44:26.493Z",
   "problems": [
     {
       "frontendId": "29",
@@ -263,7 +263,7 @@
           "filename": "1352-product-of-the-last-k-numbers.cpp",
           "path": "mycode/1352-product-of-the-last-k-numbers/1352-product-of-the-last-k-numbers.cpp",
           "sha": "9a6e6e1d48a950437458a235096ad1eb20c01f1a",
-          "lastSyncedAt": "2026-12-24T05:43:57.518Z"
+          "lastSyncedAt": "2026-12-24T05:44:26.493Z"
         }
       ]
     },
