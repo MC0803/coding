@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-24T05:42:29.261Z",
+  "updatedAt": "2026-12-24T05:43:08.198Z",
   "problems": [
     {
       "frontendId": "73",
@@ -163,7 +163,7 @@
           "filename": "1357-apply-discount-every-n-orders.cpp",
           "path": "mycode/1357-apply-discount-every-n-orders/1357-apply-discount-every-n-orders.cpp",
           "sha": "21c2bd3e89b4b440f78bdbbeb1f7baf279cade91",
-          "lastSyncedAt": "2026-12-24T05:42:29.261Z"
+          "lastSyncedAt": "2026-12-24T05:43:08.198Z"
         }
       ]
     },
