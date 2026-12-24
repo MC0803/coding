@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-24T05:46:06.337Z",
+  "updatedAt": "2026-12-24T05:46:14.948Z",
   "problems": [
     {
       "frontendId": "594",
@@ -103,7 +103,7 @@
           "filename": "3420-count-non-decreasing-subarrays-after-k-operations.cpp",
           "path": "mycode/3420-count-non-decreasing-subarrays-after-k-operations/3420-count-non-decreasing-subarrays-after-k-operations.cpp",
           "sha": "45cb10c1c6c4307dd421467b8551c6520a0f456e",
-          "lastSyncedAt": "2026-12-22T16:10:00.158Z"
+          "lastSyncedAt": "2026-12-24T05:46:14.948Z"
         }
       ]
     },
