@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-24T05:46:38.053Z",
+  "updatedAt": "2026-12-26T15:00:02.070Z",
   "problems": [
     {
       "frontendId": "11",
@@ -2024,6 +2024,26 @@
           "path": "mycode/3841-palindromic-path-queries-in-a-tree/3841-palindromic-path-queries-in-a-tree.cpp",
           "sha": "cd1362191de298804837f9922d3263cb27285ba5",
           "lastSyncedAt": "2026-12-22T16:13:49.980Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "problemName": "3842-toggle-light-bulbs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+      "folderPath": "mycode/3842-toggle-light-bulbs/",
+      "readmePath": "mycode/3842-toggle-light-bulbs/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3842-toggle-light-bulbs.cpp",
+          "path": "mycode/3842-toggle-light-bulbs/3842-toggle-light-bulbs.cpp",
+          "sha": "1060ae3ab553d9280882cc6b9ae86c921e18377d",
+          "lastSyncedAt": "2026-12-26T15:00:02.070Z"
         }
       ]
     },
