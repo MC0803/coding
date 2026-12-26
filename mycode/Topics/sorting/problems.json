@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-24T05:45:23.771Z",
+  "updatedAt": "2026-12-26T15:00:02.070Z",
   "problems": [
     {
       "frontendId": "15",
@@ -604,6 +604,26 @@
           "path": "mycode/3732-maximum-product-of-three-elements-after-one-replacement/3732-maximum-product-of-three-elements-after-one-replacement.cpp",
           "sha": "b467e7966c7bb76e96846ee4e0844fa26cd068fb",
           "lastSyncedAt": "2026-12-24T05:40:20.420Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "problemName": "3842-toggle-light-bulbs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+      "folderPath": "mycode/3842-toggle-light-bulbs/",
+      "readmePath": "mycode/3842-toggle-light-bulbs/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3842-toggle-light-bulbs.cpp",
+          "path": "mycode/3842-toggle-light-bulbs/3842-toggle-light-bulbs.cpp",
+          "sha": "1060ae3ab553d9280882cc6b9ae86c921e18377d",
+          "lastSyncedAt": "2026-12-26T15:00:02.070Z"
         }
       ]
     },
