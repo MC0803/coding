@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-24T05:44:54.547Z",
+  "updatedAt": "2026-12-26T15:00:02.070Z",
   "problems": [
     {
       "frontendId": "73",
@@ -564,6 +564,26 @@
           "path": "mycode/3551-minimum-swaps-to-sort-by-digit-sum/3551-minimum-swaps-to-sort-by-digit-sum.cpp",
           "sha": "a41fd7fc41e180efabad43f4b23fddc0cb235674",
           "lastSyncedAt": "2026-12-21T06:52:18.008Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "problemName": "3842-toggle-light-bulbs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+      "folderPath": "mycode/3842-toggle-light-bulbs/",
+      "readmePath": "mycode/3842-toggle-light-bulbs/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3842-toggle-light-bulbs.cpp",
+          "path": "mycode/3842-toggle-light-bulbs/3842-toggle-light-bulbs.cpp",
+          "sha": "1060ae3ab553d9280882cc6b9ae86c921e18377d",
+          "lastSyncedAt": "2026-12-26T15:00:02.070Z"
         }
       ]
     },
