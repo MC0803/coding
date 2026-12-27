@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-27T15:30:04.170Z",
+  "updatedAt": "2026-12-27T15:31:11.021Z",
   "problems": [
     {
       "frontendId": "29",
@@ -584,6 +584,26 @@
           "path": "mycode/3886-sum-of-sortable-integers/3886-sum-of-sortable-integers.cpp",
           "sha": "c948cbe6b0ee6275f77290d0882797fc63dcbe0a",
           "lastSyncedAt": "2026-12-21T06:51:16.190Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "problemName": "3894-traffic-signal-color",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/traffic-signal-color/",
+      "folderPath": "mycode/3894-traffic-signal-color/",
+      "readmePath": "mycode/3894-traffic-signal-color/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3894-traffic-signal-color.cpp",
+          "path": "mycode/3894-traffic-signal-color/3894-traffic-signal-color.cpp",
+          "sha": "22d5419a0335ad1d3c6f8aba374c1bcb9c0fe4d4",
+          "lastSyncedAt": "2026-12-27T15:31:11.021Z"
         }
       ]
     }
