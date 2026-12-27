@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-27T15:30:45.522Z",
+  "updatedAt": "2026-12-27T15:31:11.021Z",
   "problems": [
     {
       "frontendId": "54",
@@ -304,6 +304,26 @@
           "path": "mycode/3842-toggle-light-bulbs/3842-toggle-light-bulbs.cpp",
           "sha": "1060ae3ab553d9280882cc6b9ae86c921e18377d",
           "lastSyncedAt": "2026-12-27T15:27:58.861Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "problemName": "3894-traffic-signal-color",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/traffic-signal-color/",
+      "folderPath": "mycode/3894-traffic-signal-color/",
+      "readmePath": "mycode/3894-traffic-signal-color/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3894-traffic-signal-color.cpp",
+          "path": "mycode/3894-traffic-signal-color/3894-traffic-signal-color.cpp",
+          "sha": "22d5419a0335ad1d3c6f8aba374c1bcb9c0fe4d4",
+          "lastSyncedAt": "2026-12-27T15:31:11.021Z"
         }
       ]
     }
