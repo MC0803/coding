@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-22T16:13:49.980Z",
+  "updatedAt": "2026-12-29T11:54:05.109Z",
   "problems": [
     {
       "frontendId": "29",
@@ -184,6 +184,26 @@
           "path": "mycode/3307-find-the-k-th-character-in-string-game-ii/3307-find-the-k-th-character-in-string-game-ii.py",
           "sha": "59e999c03daecad2d9f7b87e705e525ffd2bd07d",
           "lastSyncedAt": "2026-12-21T07:07:22.398Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3530",
+      "title": "Maximum Profit from Valid Topological Order in DAG",
+      "slug": "maximum-profit-from-valid-topological-order-in-dag",
+      "problemName": "3530-maximum-profit-from-valid-topological-order-in-dag",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/",
+      "folderPath": "mycode/3530-maximum-profit-from-valid-topological-order-in-dag/",
+      "readmePath": "mycode/3530-maximum-profit-from-valid-topological-order-in-dag/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3530-maximum-profit-from-valid-topological-order-in-dag.cpp",
+          "path": "mycode/3530-maximum-profit-from-valid-topological-order-in-dag/3530-maximum-profit-from-valid-topological-order-in-dag.cpp",
+          "sha": "831e9808d9681f8889d05866e77d72e764fc61e8",
+          "lastSyncedAt": "2026-12-29T11:54:05.109Z"
         }
       ]
     },
