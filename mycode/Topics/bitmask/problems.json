@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "bitmask",
+    "name": "Bitmask",
+    "tagId": "61078"
+  },
+  "updatedAt": "2026-12-29T11:54:05.109Z",
+  "problems": [
+    {
+      "frontendId": "3530",
+      "title": "Maximum Profit from Valid Topological Order in DAG",
+      "slug": "maximum-profit-from-valid-topological-order-in-dag",
+      "problemName": "3530-maximum-profit-from-valid-topological-order-in-dag",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/",
+      "folderPath": "mycode/3530-maximum-profit-from-valid-topological-order-in-dag/",
+      "readmePath": "mycode/3530-maximum-profit-from-valid-topological-order-in-dag/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3530-maximum-profit-from-valid-topological-order-in-dag.cpp",
+          "path": "mycode/3530-maximum-profit-from-valid-topological-order-in-dag/3530-maximum-profit-from-valid-topological-order-in-dag.cpp",
+          "sha": "831e9808d9681f8889d05866e77d72e764fc61e8",
+          "lastSyncedAt": "2026-12-29T11:54:05.109Z"
+        }
+      ]
+    }
+  ]
+}
