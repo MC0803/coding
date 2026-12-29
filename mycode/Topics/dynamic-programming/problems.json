@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-27T15:31:20.910Z",
+  "updatedAt": "2026-12-29T11:53:46.094Z",
   "problems": [
     {
       "frontendId": "22",
@@ -263,7 +263,7 @@
           "filename": "2262-total-appeal-of-a-string.cpp",
           "path": "mycode/2262-total-appeal-of-a-string/2262-total-appeal-of-a-string.cpp",
           "sha": "e9f15e40b947b4d5eb1426e951f4ddaee24961db",
-          "lastSyncedAt": "2026-12-27T15:28:21.310Z"
+          "lastSyncedAt": "2026-12-29T11:53:46.094Z"
         }
       ]
     },
