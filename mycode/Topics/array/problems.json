@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-28T14:18:41.127Z",
+  "updatedAt": "2026-12-29T11:53:04.882Z",
   "problems": [
     {
       "frontendId": "11",
@@ -2203,7 +2203,7 @@
           "filename": "3964-minimum-lights-to-illuminate-a-road.cpp",
           "path": "mycode/3964-minimum-lights-to-illuminate-a-road/3964-minimum-lights-to-illuminate-a-road.cpp",
           "sha": "18f7549c027b5b82f065a4c2878a656a9449e25b",
-          "lastSyncedAt": "2026-12-28T14:18:15.812Z"
+          "lastSyncedAt": "2026-12-29T11:53:04.882Z"
         }
       ]
     }
