@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T11:54:33.805Z",
+  "updatedAt": "2026-12-29T11:54:47.370Z",
   "problems": [
     {
       "frontendId": "11",
@@ -2083,7 +2083,7 @@
           "filename": "3872-longest-arithmetic-sequence-after-changing-at-most-one-element.cpp",
           "path": "mycode/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/3872-longest-arithmetic-sequence-after-changing-at-most-one-element.cpp",
           "sha": "cf0d04b6c9819445d8e1846182f047f1c6d1fa8e",
-          "lastSyncedAt": "2026-12-27T15:29:19.967Z"
+          "lastSyncedAt": "2026-12-29T11:54:47.370Z"
         }
       ]
     },
