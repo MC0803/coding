@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T16:50:50.287Z",
+  "updatedAt": "2026-12-30T16:51:40.345Z",
   "problems": [
     {
       "frontendId": "11",
@@ -1444,6 +1444,26 @@
           "path": "mycode/2527-find-xor-beauty-of-array/2527-find-xor-beauty-of-array.py",
           "sha": "334189e26c68f303a194932f10bec76ba59b1e54",
           "lastSyncedAt": "2026-12-30T16:41:02.526Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2558",
+      "title": "Take Gifts From the Richest Pile",
+      "slug": "take-gifts-from-the-richest-pile",
+      "problemName": "2558-take-gifts-from-the-richest-pile",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/take-gifts-from-the-richest-pile/",
+      "folderPath": "mycode/2558-take-gifts-from-the-richest-pile/",
+      "readmePath": "mycode/2558-take-gifts-from-the-richest-pile/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2558-take-gifts-from-the-richest-pile.cpp",
+          "path": "mycode/2558-take-gifts-from-the-richest-pile/2558-take-gifts-from-the-richest-pile.cpp",
+          "sha": "0e3ff78c7cd298c3605c5b0416d2d70b67f8f7c9",
+          "lastSyncedAt": "2026-12-30T16:51:40.345Z"
         }
       ]
     },
