@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-30T16:32:59.787Z",
+  "updatedAt": "2026-12-30T16:35:26.916Z",
   "problems": [
     {
       "frontendId": "2014",
@@ -43,7 +43,7 @@
           "filename": "2778-sum-of-squares-of-special-elements.cpp",
           "path": "mycode/2778-sum-of-squares-of-special-elements/2778-sum-of-squares-of-special-elements.cpp",
           "sha": "897b48e411ea89a72300c5a647ed793565bf5fb4",
-          "lastSyncedAt": "2026-12-21T06:53:29.968Z"
+          "lastSyncedAt": "2026-12-30T16:35:26.916Z"
         }
       ]
     },
