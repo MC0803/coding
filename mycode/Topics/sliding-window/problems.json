@@ -5,8 +5,28 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-30T16:47:35.785Z",
+  "updatedAt": "2026-12-30T16:54:09.419Z",
   "problems": [
+    {
+      "frontendId": "3",
+      "title": "Longest Substring Without Repeating Characters",
+      "slug": "longest-substring-without-repeating-characters",
+      "problemName": "0003-longest-substring-without-repeating-characters",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+      "folderPath": "mycode/0003-longest-substring-without-repeating-characters/",
+      "readmePath": "mycode/0003-longest-substring-without-repeating-characters/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0003-longest-substring-without-repeating-characters.cpp",
+          "path": "mycode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.cpp",
+          "sha": "5767b5d2f9c4ea1e95fdc3e24256e375b50ca93c",
+          "lastSyncedAt": "2026-12-30T16:54:09.419Z"
+        }
+      ]
+    },
     {
       "frontendId": "594",
       "title": "Longest Harmonious Subsequence",
