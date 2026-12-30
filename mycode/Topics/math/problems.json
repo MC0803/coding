@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-30T16:44:23.695Z",
+  "updatedAt": "2026-12-30T16:46:11.176Z",
   "problems": [
     {
       "frontendId": "29",
@@ -403,7 +403,7 @@
           "filename": "3307-find-the-k-th-character-in-string-game-ii.py",
           "path": "mycode/3307-find-the-k-th-character-in-string-game-ii/3307-find-the-k-th-character-in-string-game-ii.py",
           "sha": "59e999c03daecad2d9f7b87e705e525ffd2bd07d",
-          "lastSyncedAt": "2026-12-21T07:07:22.398Z"
+          "lastSyncedAt": "2026-12-30T16:46:11.176Z"
         }
       ]
     },
