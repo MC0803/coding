@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-30T16:30:56.262Z",
+  "updatedAt": "2026-12-30T16:49:12.905Z",
   "problems": [
     {
       "frontendId": "1203",
@@ -83,7 +83,7 @@
           "filename": "2359-find-closest-node-to-given-two-nodes.cpp",
           "path": "mycode/2359-find-closest-node-to-given-two-nodes/2359-find-closest-node-to-given-two-nodes.cpp",
           "sha": "8410533abeb496427eec4bc4e805f5290940204c",
-          "lastSyncedAt": "2026-12-21T07:10:51.373Z"
+          "lastSyncedAt": "2026-12-30T16:49:12.905Z"
         }
       ]
     },
