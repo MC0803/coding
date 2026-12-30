@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-30T16:47:04.547Z",
+  "updatedAt": "2026-12-30T16:51:40.345Z",
   "problems": [
     {
       "frontendId": "54",
@@ -204,6 +204,26 @@
           "path": "mycode/2402-meeting-rooms-iii/2402-meeting-rooms-iii.cpp",
           "sha": "c389bbfa16902a7fe2bb131eed06d089630e3589",
           "lastSyncedAt": "2026-12-30T16:41:50.634Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2558",
+      "title": "Take Gifts From the Richest Pile",
+      "slug": "take-gifts-from-the-richest-pile",
+      "problemName": "2558-take-gifts-from-the-richest-pile",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/take-gifts-from-the-richest-pile/",
+      "folderPath": "mycode/2558-take-gifts-from-the-richest-pile/",
+      "readmePath": "mycode/2558-take-gifts-from-the-richest-pile/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2558-take-gifts-from-the-richest-pile.cpp",
+          "path": "mycode/2558-take-gifts-from-the-richest-pile/2558-take-gifts-from-the-richest-pile.cpp",
+          "sha": "0e3ff78c7cd298c3605c5b0416d2d70b67f8f7c9",
+          "lastSyncedAt": "2026-12-30T16:51:40.345Z"
         }
       ]
     },
