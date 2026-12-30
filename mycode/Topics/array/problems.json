@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T16:14:35.872Z",
+  "updatedAt": "2026-12-30T16:18:48.246Z",
   "problems": [
     {
       "frontendId": "11",
@@ -1124,6 +1124,26 @@
           "path": "mycode/2040-kth-smallest-product-of-two-sorted-arrays/2040-kth-smallest-product-of-two-sorted-arrays.cpp",
           "sha": "4a7eaf9bef1b65c40713f1111afeaecda344ada6",
           "lastSyncedAt": "2026-12-21T07:10:18.191Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2053",
+      "title": "Kth Distinct String in an Array",
+      "slug": "kth-distinct-string-in-an-array",
+      "problemName": "2053-kth-distinct-string-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-distinct-string-in-an-array/",
+      "folderPath": "mycode/2053-kth-distinct-string-in-an-array/",
+      "readmePath": "mycode/2053-kth-distinct-string-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2053-kth-distinct-string-in-an-array.cpp",
+          "path": "mycode/2053-kth-distinct-string-in-an-array/2053-kth-distinct-string-in-an-array.cpp",
+          "sha": "35aad0d9af6f281f2d06b8160d242497464f3138",
+          "lastSyncedAt": "2026-12-30T16:18:48.246Z"
         }
       ]
     },
