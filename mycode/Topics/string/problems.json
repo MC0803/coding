@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-30T16:49:56.534Z",
+  "updatedAt": "2026-12-30T16:51:08.341Z",
   "problems": [
     {
       "frontendId": "20",
@@ -63,7 +63,7 @@
           "filename": "0028-find-the-index-of-the-first-occurrence-in-a-string.cpp",
           "path": "mycode/0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.cpp",
           "sha": "c2bd015ca661bdb19e0de1fea0c0e4fc4e722669",
-          "lastSyncedAt": "2026-12-21T07:13:12.272Z"
+          "lastSyncedAt": "2026-12-30T16:51:08.341Z"
         }
       ]
     },
