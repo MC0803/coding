@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T16:32:47.704Z",
+  "updatedAt": "2026-12-30T16:32:51.894Z",
   "problems": [
     {
       "frontendId": "11",
@@ -2183,7 +2183,7 @@
           "filename": "3942-minimum-operations-to-sort-a-permutation.cpp",
           "path": "mycode/3942-minimum-operations-to-sort-a-permutation/3942-minimum-operations-to-sort-a-permutation.cpp",
           "sha": "e46c2bdb998c13859934359d9450d058a5b32c7f",
-          "lastSyncedAt": "2026-12-21T06:51:02.872Z"
+          "lastSyncedAt": "2026-12-30T16:32:51.894Z"
         }
       ]
     },
