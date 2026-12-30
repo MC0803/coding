@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-30T16:32:59.787Z",
+  "updatedAt": "2026-12-30T16:33:16.812Z",
   "problems": [
     {
       "frontendId": "15",
@@ -363,7 +363,7 @@
           "filename": "2089-find-target-indices-after-sorting-array.cpp",
           "path": "mycode/2089-find-target-indices-after-sorting-array/2089-find-target-indices-after-sorting-array.cpp",
           "sha": "d039b64e51d7a029ec92cd91dd0c9bb8b93ad7e5",
-          "lastSyncedAt": "2026-12-21T06:51:29.837Z"
+          "lastSyncedAt": "2026-12-30T16:33:16.812Z"
         }
       ]
     },
