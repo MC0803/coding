@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-30T16:47:51.278Z",
+  "updatedAt": "2026-12-30T16:48:04.825Z",
   "problems": [
     {
       "frontendId": "15",
@@ -383,7 +383,7 @@
           "filename": "2099-find-subsequence-of-length-k-with-the-largest-sum.cpp",
           "path": "mycode/2099-find-subsequence-of-length-k-with-the-largest-sum/2099-find-subsequence-of-length-k-with-the-largest-sum.cpp",
           "sha": "c0f5ca2ab56a91602841b2d36702416e410b080e",
-          "lastSyncedAt": "2026-12-21T07:09:28.219Z"
+          "lastSyncedAt": "2026-12-30T16:48:04.825Z"
         }
       ]
     },
