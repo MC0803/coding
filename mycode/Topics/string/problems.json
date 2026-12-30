@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-30T16:54:09.419Z",
+  "updatedAt": "2026-12-30T16:54:25.441Z",
   "problems": [
     {
       "frontendId": "3",
@@ -204,6 +204,26 @@
           "path": "mycode/0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.cpp",
           "sha": "c2bd015ca661bdb19e0de1fea0c0e4fc4e722669",
           "lastSyncedAt": "2026-12-30T16:51:08.341Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "38",
+      "title": "Count and Say",
+      "slug": "count-and-say",
+      "problemName": "0038-count-and-say",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-and-say/",
+      "folderPath": "mycode/0038-count-and-say/",
+      "readmePath": "mycode/0038-count-and-say/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0038-count-and-say.cpp",
+          "path": "mycode/0038-count-and-say/0038-count-and-say.cpp",
+          "sha": "cf379542f6d81b89d5b8800b4db0eb293d3599d6",
+          "lastSyncedAt": "2026-12-30T16:54:25.441Z"
         }
       ]
     },
