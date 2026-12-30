@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-30T16:52:13.078Z",
+  "updatedAt": "2026-12-30T16:52:40.079Z",
   "problems": [
     {
       "frontendId": "10",
@@ -24,6 +24,26 @@
           "path": "mycode/0010-regular-expression-matching/0010-regular-expression-matching.cpp",
           "sha": "797e271352d1b3587e12aaa069eb680e1ff0b30b",
           "lastSyncedAt": "2026-12-30T16:52:13.078Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "14",
+      "title": "Longest Common Prefix",
+      "slug": "longest-common-prefix",
+      "problemName": "0014-longest-common-prefix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-common-prefix/",
+      "folderPath": "mycode/0014-longest-common-prefix/",
+      "readmePath": "mycode/0014-longest-common-prefix/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0014-longest-common-prefix.cpp",
+          "path": "mycode/0014-longest-common-prefix/0014-longest-common-prefix.cpp",
+          "sha": "e6e05bdf69f2a8dd005166fe80ed6306af673843",
+          "lastSyncedAt": "2026-12-30T16:52:40.079Z"
         }
       ]
     },
