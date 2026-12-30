@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T16:22:11.672Z",
+  "updatedAt": "2026-12-30T16:22:29.966Z",
   "problems": [
     {
       "frontendId": "11",
@@ -1303,7 +1303,7 @@
           "filename": "2256-minimum-average-difference.cpp",
           "path": "mycode/2256-minimum-average-difference/2256-minimum-average-difference.cpp",
           "sha": "0a6cc1452f56a7a1e7587eeaf7bcdd2cf4e2ccb6",
-          "lastSyncedAt": "2026-12-27T15:31:14.758Z"
+          "lastSyncedAt": "2026-12-30T16:22:29.966Z"
         }
       ]
     },
