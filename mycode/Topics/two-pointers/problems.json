@@ -5,8 +5,28 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-30T16:51:08.341Z",
+  "updatedAt": "2026-12-30T16:53:48.646Z",
   "problems": [
+    {
+      "frontendId": "5",
+      "title": "Longest Palindromic Substring",
+      "slug": "longest-palindromic-substring",
+      "problemName": "0005-longest-palindromic-substring",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-palindromic-substring/",
+      "folderPath": "mycode/0005-longest-palindromic-substring/",
+      "readmePath": "mycode/0005-longest-palindromic-substring/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0005-longest-palindromic-substring.cpp",
+          "path": "mycode/0005-longest-palindromic-substring/0005-longest-palindromic-substring.cpp",
+          "sha": "40eb57a9193a936bd75129ae9344345af5986736",
+          "lastSyncedAt": "2026-12-30T16:53:48.646Z"
+        }
+      ]
+    },
     {
       "frontendId": "11",
       "title": "Container With Most Water",
