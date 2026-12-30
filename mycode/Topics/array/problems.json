@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T16:40:25.410Z",
+  "updatedAt": "2026-12-30T16:40:46.239Z",
   "problems": [
     {
       "frontendId": "11",
@@ -283,7 +283,7 @@
           "filename": "0056-merge-intervals.cpp",
           "path": "mycode/0056-merge-intervals/0056-merge-intervals.cpp",
           "sha": "c99755905405b582f402275fa20e235c54560cf9",
-          "lastSyncedAt": "2026-12-21T07:00:11.805Z"
+          "lastSyncedAt": "2026-12-30T16:40:46.239Z"
         }
       ]
     },
