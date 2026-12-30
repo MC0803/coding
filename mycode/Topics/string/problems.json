@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-30T16:27:19.955Z",
+  "updatedAt": "2026-12-30T16:30:56.262Z",
   "problems": [
     {
       "frontendId": "20",
@@ -823,7 +823,7 @@
           "filename": "3970-shortest-path-with-at-most-k-consecutive-identical-characters.cpp",
           "path": "mycode/3970-shortest-path-with-at-most-k-consecutive-identical-characters/3970-shortest-path-with-at-most-k-consecutive-identical-characters.cpp",
           "sha": "4f84f062943166cec1af19bda6aa146126360565",
-          "lastSyncedAt": "2026-12-22T16:13:36.704Z"
+          "lastSyncedAt": "2026-12-30T16:30:56.262Z"
         }
       ]
     },
