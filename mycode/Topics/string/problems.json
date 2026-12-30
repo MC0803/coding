@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-30T16:30:56.262Z",
+  "updatedAt": "2026-12-30T16:31:10.115Z",
   "problems": [
     {
       "frontendId": "20",
@@ -743,7 +743,7 @@
           "filename": "3841-palindromic-path-queries-in-a-tree.cpp",
           "path": "mycode/3841-palindromic-path-queries-in-a-tree/3841-palindromic-path-queries-in-a-tree.cpp",
           "sha": "cd1362191de298804837f9922d3263cb27285ba5",
-          "lastSyncedAt": "2026-12-22T16:13:49.980Z"
+          "lastSyncedAt": "2026-12-30T16:31:10.115Z"
         }
       ]
     },
