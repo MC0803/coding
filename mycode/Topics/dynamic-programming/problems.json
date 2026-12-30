@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-30T16:14:02.472Z",
+  "updatedAt": "2026-12-30T16:14:35.872Z",
   "problems": [
     {
       "frontendId": "22",
@@ -423,7 +423,7 @@
           "filename": "3500-minimum-cost-to-divide-array-into-subarrays.cpp",
           "path": "mycode/3500-minimum-cost-to-divide-array-into-subarrays/3500-minimum-cost-to-divide-array-into-subarrays.cpp",
           "sha": "ed07f8164db4b5d410a49082af3cb5d311eb5f34",
-          "lastSyncedAt": "2026-12-29T11:54:33.805Z"
+          "lastSyncedAt": "2026-12-30T16:14:35.872Z"
         }
       ]
     },
