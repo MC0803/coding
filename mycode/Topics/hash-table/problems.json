@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-30T16:51:56.870Z",
+  "updatedAt": "2026-12-30T16:52:56.097Z",
   "problems": [
+    {
+      "frontendId": "12",
+      "title": "Integer to Roman",
+      "slug": "integer-to-roman",
+      "problemName": "0012-integer-to-roman",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/integer-to-roman/",
+      "folderPath": "mycode/0012-integer-to-roman/",
+      "readmePath": "mycode/0012-integer-to-roman/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0012-integer-to-roman.cpp",
+          "path": "mycode/0012-integer-to-roman/0012-integer-to-roman.cpp",
+          "sha": "d927335b42c4c89827e040fbe3a615cb1b41a3fe",
+          "lastSyncedAt": "2026-12-30T16:52:56.097Z"
+        }
+      ]
+    },
     {
       "frontendId": "73",
       "title": "Set Matrix Zeroes",
