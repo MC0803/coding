@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T16:26:44.482Z",
+  "updatedAt": "2026-12-30T16:26:53.510Z",
   "problems": [
     {
       "frontendId": "11",
@@ -1463,7 +1463,7 @@
           "filename": "2567-minimum-score-by-changing-two-elements.cpp",
           "path": "mycode/2567-minimum-score-by-changing-two-elements/2567-minimum-score-by-changing-two-elements.cpp",
           "sha": "95a2f6fb8cc89e148550803385631b3977e32fe4",
-          "lastSyncedAt": "2026-12-24T05:45:23.771Z"
+          "lastSyncedAt": "2026-12-30T16:26:53.510Z"
         }
       ]
     },
