@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-30T16:42:32.043Z",
+  "updatedAt": "2026-12-30T16:44:08.014Z",
   "problems": [
     {
       "frontendId": "11",
@@ -43,7 +43,7 @@
           "filename": "1353-maximum-number-of-events-that-can-be-attended.cpp",
           "path": "mycode/1353-maximum-number-of-events-that-can-be-attended/1353-maximum-number-of-events-that-can-be-attended.cpp",
           "sha": "9d36d45c3b0eba433d843853199aa8f23c5215d4",
-          "lastSyncedAt": "2026-12-21T07:04:37.883Z"
+          "lastSyncedAt": "2026-12-30T16:44:08.014Z"
         }
       ]
     },
