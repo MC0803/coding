@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T16:41:13.264Z",
+  "updatedAt": "2026-12-30T16:41:20.334Z",
   "problems": [
     {
       "frontendId": "11",
@@ -1663,7 +1663,7 @@
           "filename": "3201-find-the-maximum-length-of-valid-subsequence-i.cpp",
           "path": "mycode/3201-find-the-maximum-length-of-valid-subsequence-i/3201-find-the-maximum-length-of-valid-subsequence-i.cpp",
           "sha": "4cd814745b739b48e4b98525e467c910cef83583",
-          "lastSyncedAt": "2026-12-21T07:01:01.234Z"
+          "lastSyncedAt": "2026-12-30T16:41:20.334Z"
         }
       ]
     },
