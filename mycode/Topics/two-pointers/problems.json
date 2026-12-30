@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-30T16:47:21.996Z",
+  "updatedAt": "2026-12-30T16:47:51.278Z",
   "problems": [
     {
       "frontendId": "11",
@@ -363,7 +363,7 @@
           "filename": "1498-number-of-subsequences-that-satisfy-the-given-sum-condition.cpp",
           "path": "mycode/1498-number-of-subsequences-that-satisfy-the-given-sum-condition/1498-number-of-subsequences-that-satisfy-the-given-sum-condition.cpp",
           "sha": "2ec80f959ac66916a896f9d3498203e647c246ba",
-          "lastSyncedAt": "2026-12-21T07:09:15.140Z"
+          "lastSyncedAt": "2026-12-30T16:47:51.278Z"
         }
       ]
     },
