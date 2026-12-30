@@ -5,7 +5,7 @@
     "name": "Union-Find",
     "tagId": "23"
   },
-  "updatedAt": "2026-12-30T16:23:40.392Z",
+  "updatedAt": "2026-12-30T16:24:43.986Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -103,7 +103,7 @@
           "filename": "2076-process-restricted-friend-requests.cpp",
           "path": "mycode/2076-process-restricted-friend-requests/2076-process-restricted-friend-requests.cpp",
           "sha": "08b074e891c00b3d27d03fd58cf99ba22d702746",
-          "lastSyncedAt": "2026-12-24T05:43:16.786Z"
+          "lastSyncedAt": "2026-12-30T16:24:43.986Z"
         }
       ]
     },
