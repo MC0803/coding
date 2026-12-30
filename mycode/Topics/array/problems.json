@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T16:30:00.631Z",
+  "updatedAt": "2026-12-30T16:30:21.145Z",
   "problems": [
     {
       "frontendId": "11",
@@ -2023,7 +2023,7 @@
           "filename": "3736-minimum-moves-to-equal-array-elements-iii.cpp",
           "path": "mycode/3736-minimum-moves-to-equal-array-elements-iii/3736-minimum-moves-to-equal-array-elements-iii.cpp",
           "sha": "5d14bc57c09055241c731d83932fcfda09262dfa",
-          "lastSyncedAt": "2026-12-22T16:12:54.934Z"
+          "lastSyncedAt": "2026-12-30T16:30:21.145Z"
         }
       ]
     },
