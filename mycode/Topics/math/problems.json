@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-30T16:53:10.669Z",
+  "updatedAt": "2026-12-30T16:54:33.711Z",
   "problems": [
+    {
+      "frontendId": "9",
+      "title": "Palindrome Number",
+      "slug": "palindrome-number",
+      "problemName": "0009-palindrome-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/palindrome-number/",
+      "folderPath": "mycode/0009-palindrome-number/",
+      "readmePath": "mycode/0009-palindrome-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0009-palindrome-number.cpp",
+          "path": "mycode/0009-palindrome-number/0009-palindrome-number.cpp",
+          "sha": "2052896a1c9015fc9cc9183590e411c38cc52582",
+          "lastSyncedAt": "2026-12-30T16:54:33.711Z"
+        }
+      ]
+    },
     {
       "frontendId": "12",
       "title": "Integer to Roman",
