@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-30T16:36:26.585Z",
+  "updatedAt": "2026-12-30T16:36:47.492Z",
   "problems": [
     {
       "frontendId": "112",
@@ -23,7 +23,7 @@
           "filename": "0112-path-sum.cpp",
           "path": "mycode/0112-path-sum/0112-path-sum.cpp",
           "sha": "fc04f3dfc69b6b3690193d0735511cfabd13c319",
-          "lastSyncedAt": "2026-12-21T06:54:51.784Z"
+          "lastSyncedAt": "2026-12-30T16:36:47.492Z"
         }
       ]
     },
